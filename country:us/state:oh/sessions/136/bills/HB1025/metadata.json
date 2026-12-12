@@ -277,10 +277,7 @@
   },
   "_processing": {
     "logs_latest_update": "2026-11-27T20:08:55Z",
-    "text_extraction_unavailable": {
-      "reason": "download_failed",
-      "checked_at": "2026-10-14T12:28:35.124876Z"
-    },
-    "text_extraction_latest_update": "2026-12-12T05:18:06.308989Z"
+    "text_extraction_latest_update": "2026-12-12T10:48:03.488429Z",
+    "text_extraction_from_logs_update": "2026-11-27T20:08:55Z"
   }
 }

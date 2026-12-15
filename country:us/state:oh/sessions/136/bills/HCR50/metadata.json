@@ -22,6 +22,10 @@
     {
       "note": "long title",
       "title": "To rescind, in part, the Director's Journal Entry issued by the Director of Health on October 30, 2026 and to rescind other Director's Journal Entries."
+    },
+    {
+      "note": "long title",
+      "title": "To rescind, in part, the Director's Journal Entry issued by the Director of Health on October 30, 2026 and to rescind, in part, other Director's Journal Entries."
     }
   ],
   "other_identifiers": [
@@ -47,6 +51,22 @@
       ],
       "_processing": {
         "log_file_created": "2026-11-27T20:08:55Z"
+      }
+    },
+    {
+      "description": "Reported - Amended",
+      "date": "2026-12-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "House Health Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House Health Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-15T00:01:19Z"
       }
     }
   ],
@@ -164,6 +184,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Health Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr50/01_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr50/01_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -199,6 +234,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr50/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr50/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -209,7 +248,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T20:08:55Z",
+    "logs_latest_update": "2026-12-15T00:01:19Z",
     "text_extraction_latest_update": "2026-12-12T10:49:56.242976Z",
     "text_extraction_from_logs_update": "2026-11-27T20:08:55Z"
   }

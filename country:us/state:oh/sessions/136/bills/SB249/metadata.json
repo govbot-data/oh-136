@@ -29,6 +29,10 @@
     {
       "note": "long title",
       "title": "To enact section 4729.44 of the Revised Code to authorize the dispensing of ivermectin without a prescription."
+    },
+    {
+      "note": "long title",
+      "title": "To enact sections 3792.08 and 4729.44 of the Revised Code to authorize the dispensing of ivermectin without a prescription and to prohibit imposing discipline for certain actions taken regarding off-label drug use."
     }
   ],
   "other_identifiers": [
@@ -123,6 +127,22 @@
       ],
       "_processing": {
         "log_file_created": "2026-12-04T06:47:28Z"
+      }
+    },
+    {
+      "description": "Reported - Amended",
+      "date": "2026-12-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "House Health Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House Health Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-15T00:01:20Z"
       }
     }
   ],
@@ -225,6 +245,21 @@
         },
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb249/02_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Reported by the House Health Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb249/03_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb249/03_RH/html/",
           "media_type": "text/html"
         }
       ],
@@ -350,6 +385,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb249/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb249/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -360,7 +399,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-04T06:47:28Z",
+    "logs_latest_update": "2026-12-15T00:01:20Z",
     "text_extraction_latest_update": "2026-12-12T10:43:54.412518Z",
     "text_extraction_from_logs_update": "2026-12-04T06:47:28Z"
   }

@@ -22,6 +22,10 @@
     {
       "note": "long title",
       "title": "To amend section 101.36 of the Revised Code to make changes concerning the authority of the General Assembly to rescind actions and orders of the Director of Health."
+    },
+    {
+      "note": "long title",
+      "title": "To amend section 101.36 of the Revised Code to make changes concerning the authority of the General Assembly to rescind actions and orders of the Director of Health."
     }
   ],
   "other_identifiers": [
@@ -58,6 +62,22 @@
       ],
       "_processing": {
         "log_file_created": "2026-11-27T20:08:55Z"
+      }
+    },
+    {
+      "description": "Reported",
+      "date": "2026-12-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "House Health Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House Health Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-15T00:01:19Z"
       }
     }
   ],
@@ -183,6 +203,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Health Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb1038/01_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb1038/01_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -240,6 +275,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb1038/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb1038/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -250,7 +289,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T20:08:55Z",
+    "logs_latest_update": "2026-12-15T00:01:19Z",
     "text_extraction_latest_update": "2026-12-12T10:45:08.958741Z",
     "text_extraction_from_logs_update": "2026-11-27T20:08:55Z"
   }

@@ -23,6 +23,10 @@
     {
       "note": "long title",
       "title": "To amend sections 2929.19, 2951.03, and 2951.041 of the Revised Code to require a court to consider an offender's status as a primary caretaker of a child in determining whether the offender is amenable to a community control sanction or to intervention in lieu of conviction."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 2929.19, 2951.03, and 2951.041 of the Revised Code to require a court to consider an offender's status as a primary caretaker of a child in determining whether the offender is amenable to a community control sanction or to intervention in lieu of conviction."
     }
   ],
   "other_identifiers": [
@@ -59,6 +63,22 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:20Z"
+      }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "House Judiciary Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House Judiciary Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-15T00:01:20Z"
       }
     }
   ],
@@ -192,6 +212,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Judiciary Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb211/01_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb211/01_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -249,6 +284,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb211/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb211/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -259,7 +298,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:20Z",
+    "logs_latest_update": "2026-12-15T00:01:20Z",
     "text_extraction_latest_update": "2026-12-12T10:44:30.695232Z",
     "text_extraction_from_logs_update": "2026-07-21T18:56:20Z"
   }

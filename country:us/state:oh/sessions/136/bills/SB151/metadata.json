@@ -203,6 +203,30 @@
       "_processing": {
         "log_file_created": "2026-12-09T20:13:52Z"
       }
+    },
+    {
+      "description": "Effective",
+      "date": "2027-03-09T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-15T00:01:20Z"
+      }
+    },
+    {
+      "description": "Effective 3/9/27",
+      "date": "2027-03-09T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-15T00:01:20Z"
+      }
     }
   ],
   "sponsorships": [
@@ -577,7 +601,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-09T20:13:52Z",
+    "logs_latest_update": "2026-12-15T00:01:20Z",
     "text_extraction_latest_update": "2026-12-12T10:49:22.792226Z",
     "text_extraction_from_logs_update": "2026-12-09T20:13:52Z"
   }

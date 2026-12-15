@@ -22,6 +22,10 @@
     {
       "note": "long title",
       "title": "To amend section 3902.50 and to enact sections 3902.75, 3902.76, and 3959.151 of the Revised Code to limit insurer accreditation requirements for pharmacies, to implement drug cost reporting requirements for pharmacy benefit managers, and to name this act the Community Pharmacy Protection Act."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 3902.50, 3902.72, 3957.01, 3957.25, and 4729.09 and to enact sections 3902.75, 3902.76, 3902.77, 3957.131, 3957.251, and 3959.151 of the Revised Code to enact the Community Pharmacy Protection Act."
     }
   ],
   "other_identifiers": [
@@ -58,6 +62,22 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:19Z"
+      }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-14T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "House Insurance Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House Insurance Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-15T00:01:19Z"
       }
     }
   ],
@@ -143,6 +163,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Insurance Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb192/01_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb192/01_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -200,6 +235,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb192/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb192/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -210,7 +249,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:22Z",
+    "logs_latest_update": "2026-12-15T00:01:19Z",
     "text_extraction_latest_update": "2026-12-12T10:40:42.271669Z",
     "text_extraction_from_logs_update": "2026-07-21T18:56:22Z"
   }

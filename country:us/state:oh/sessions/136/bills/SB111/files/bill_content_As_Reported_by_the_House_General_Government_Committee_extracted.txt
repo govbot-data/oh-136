@@ -1,0 +1,10 @@
+Title: sb111_03_RH
+Official Title: 
+Source: versions - As Reported by the House General Government Committee
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+sb111_03_RH As Reported by the House General Government Committee 136th General Assembly Regular Session	Am. S. B. No. 111 2025-2026 Senators Craig, Johnson Cosponsors: Senators Romanchuk, DeMora, Antonio, Timken, Brenner, Cirino, Gavarone, Hicks-Hudson, Ingram, Landis, Lang, Liston, Patton, Reineke, Reynolds, Roegner, Schaffer, Smith, Weinstein, Wilkin Representative Bird A BILL To enact sections 5.2322 and 5.295 of the Revised Code to designate October 4th as "Henrietta Lacks Day," and to designate February 4th as "John Rankin Day." BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO: Section 1. That sections 5.2322 and 5.295 of the Revised Code be enacted to read as follows: Sec. 5.2322. The fourth day of October is designated as "Henrietta Lacks Day." Sec. 5.295. The fourth day of February is designated as "John Rankin Day," in honor of the American abolitionist, minister, and educator who was born that day in 1793. Settling in Ripley, Ohio, in 1822, he was an early anti-slavery writer, a conductor on the underground railroad, and a major contributor to Ohio's legacy of freedom.

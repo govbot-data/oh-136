@@ -33,6 +33,10 @@
     {
       "note": "long title",
       "title": "To amend sections 1751.72, 3923.041, and 5160.34 of the Revised Code regarding health insurance and Medicaid program prior authorization requirements."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 1751.72, 3923.041, and 5160.34 of the Revised Code regarding health insurance and Medicaid program prior authorization requirements."
     }
   ],
   "other_identifiers": [
@@ -127,6 +131,22 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:21Z"
+      }
+    },
+    {
+      "description": "Reported - Amended",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Senate Financial Institutions, Insurance and Technology Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Financial Institutions, Insurance and Technology Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-16T05:26:04Z"
       }
     }
   ],
@@ -346,6 +366,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Financial Institutions, Insurance and Technology Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb220/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb220/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -433,6 +468,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb220/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb220/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -443,7 +482,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:22Z",
+    "logs_latest_update": "2026-12-16T05:26:04Z",
     "text_extraction_latest_update": "2026-12-12T10:47:34.830064Z",
     "text_extraction_from_logs_update": "2026-07-21T18:56:22Z"
   }

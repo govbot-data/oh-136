@@ -226,6 +226,26 @@
       "_processing": {
         "log_file_created": "2026-12-03T05:26:00Z"
       }
+    },
+    {
+      "description": "Conference managers: Reps. - Willis, Daniels, Glassburn",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T05:26:05Z"
+      }
+    },
+    {
+      "description": "Conference managers: Sens. - Gavarone, Johnson, DeMora",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T05:26:05Z"
+      }
     }
   ],
   "sponsorships": [
@@ -1025,7 +1045,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-03T05:26:00Z",
+    "logs_latest_update": "2026-12-16T05:26:05Z",
     "text_extraction_latest_update": "2026-12-12T10:49:00.355305Z",
     "text_extraction_from_logs_update": "2026-12-03T05:26:00Z"
   }

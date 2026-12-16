@@ -28,6 +28,10 @@
     {
       "note": "long title",
       "title": "To amend sections 306.04 and 306.14 of the Revised Code to authorize a board of county commissioners, on its own behalf, to award a franchise for the operation of a public transit system."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 305.171, 306.04, 306.14, 4511.01, 4511.042, 4511.213, 4511.45, 4513.17, and 4513.21 and to enact sections 743.51, 743.52, 743.53, 743.54, 743.55, 6109.38, and 6111.64 of the Revised Code to authorize a board of county commissioners, on its own behalf, to award a franchise for the operation of a public transit system, regarding county official benefits, regarding unpaid water, sewer, and municipal utility services, and to make changes to the law governing dedicated organ recovery vehicles."
     }
   ],
   "other_identifiers": [
@@ -123,6 +127,22 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:56:20Z"
       }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "House Transportation Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House Transportation Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-16T05:26:05Z"
+      }
     }
   ],
   "sponsorships": [
@@ -176,6 +196,21 @@
         },
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb281/02_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Reported by the House Transportation Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb281/03_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb281/03_RH/html/",
           "media_type": "text/html"
         }
       ],
@@ -268,6 +303,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb281/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb281/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -278,7 +317,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:22Z",
+    "logs_latest_update": "2026-12-16T05:26:05Z",
     "text_extraction_latest_update": "2026-12-12T10:49:46.319102Z",
     "text_extraction_from_logs_update": "2026-07-21T18:56:22Z"
   }

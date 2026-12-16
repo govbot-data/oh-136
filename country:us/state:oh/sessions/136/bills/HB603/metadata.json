@@ -28,6 +28,10 @@
     {
       "note": "long title",
       "title": "To enact section 6101.162 of the Revised Code to prohibit a conservancy district's board of directors from including certain provisions, such as an indemnification clause, in a contract for the procurement of goods or services."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 153.503, 153.69, 153.693, 157.04, 157.05, 157.07, 157.08, and 157.09; to amend, for the purpose of adopting new section numbers as indicated in parentheses, sections 157.04 (157.06), 157.05 (157.07), 157.07 (157.08), 157.08 (157.09), and 157.09 (157.10); to enact new sections 157.01, 157.02, 157.03, 157.04, 157.05, and 157.11 and sections 157.021, 2307.82, and 6101.162; and to repeal sections 157.01, 157.02, 157.03, 157.06, 157.10, and 157.11 of the Revised Code to prohibit a conservancy district's board of directors from including certain provisions, such as an indemnification clause, in a contract for the procurement of goods or services to update the Ohio Coordinate System to adhere to the National Spatial Reference System, to require a public authority or other party to a professional design services contract to note variations from an industry standard form, and to enact the Agriculture, Energy Security, and Independence Act."
     }
   ],
   "other_identifiers": [
@@ -122,6 +126,22 @@
       ],
       "_processing": {
         "log_file_created": "2026-10-01T11:46:37Z"
+      }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Senate Agriculture and Natural Resources Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Agriculture and Natural Resources Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-16T05:26:04Z"
       }
     }
   ],
@@ -229,9 +249,35 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Agriculture and Natural Resources Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb603/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb603/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29458",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By House",
       "links": [
@@ -259,6 +305,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=26885",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29439",
           "media_type": "application/pdf"
         }
       ],
@@ -316,6 +373,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb603/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb603/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -326,7 +387,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-01T11:46:37Z",
+    "logs_latest_update": "2026-12-16T05:26:04Z",
     "text_extraction_latest_update": "2026-12-12T10:47:25.553344Z",
     "text_extraction_from_logs_update": "2026-10-01T11:46:37Z"
   }

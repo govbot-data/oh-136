@@ -23,6 +23,10 @@
     {
       "note": "long title",
       "title": "To amend section 149.43 of the Revised Code to specify that certain election officials are designated public service workers for purposes of the public records law."
+    },
+    {
+      "note": "long title",
+      "title": "To amend section 149.43 of the Revised Code to specify that certain election officials are designated public service workers for purposes of the public records law."
     }
   ],
   "other_identifiers": [
@@ -60,6 +64,22 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:56:22Z"
       }
+    },
+    {
+      "description": "Reported",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Senate General Government Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate General Government Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-16T05:26:05Z"
+      }
     }
   ],
   "sponsorships": [
@@ -96,14 +116,51 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate General Government Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb82/01_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb82/01_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29444",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Introduced",
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=24571",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29428",
           "media_type": "application/pdf"
         }
       ],
@@ -131,6 +188,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb82/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb82/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -141,7 +202,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:22Z",
+    "logs_latest_update": "2026-12-16T05:26:05Z",
     "text_extraction_latest_update": "2026-12-12T10:51:34.770409Z",
     "text_extraction_from_logs_update": "2026-07-21T18:56:22Z"
   }

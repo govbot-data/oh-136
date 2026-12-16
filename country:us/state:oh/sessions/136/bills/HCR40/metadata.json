@@ -28,6 +28,10 @@
     {
       "note": "long title",
       "title": "To urge the Congress of the United States to enact the Ohio River Restoration Program Act to bring clean water, enhanced fish and aquatic wildlife, economic benefits, expanded recreation opportunities, and public health protections to Ohio."
+    },
+    {
+      "note": "long title",
+      "title": "To urge the Congress of the United States to enact the Ohio River Restoration Program Act to bring clean water, enhanced fish and aquatic wildlife, economic benefits, expanded recreation opportunities, and public health protections to Ohio."
     }
   ],
   "other_identifiers": [
@@ -111,6 +115,22 @@
       ],
       "_processing": {
         "log_file_created": "2026-10-01T11:46:37Z"
+      }
+    },
+    {
+      "description": "Reported",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Senate Agriculture and Natural Resources Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Agriculture and Natural Resources Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-16T05:26:05Z"
       }
     }
   ],
@@ -234,6 +254,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Agriculture and Natural Resources Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr40/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr40/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -241,6 +276,10 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hcr40",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr40/",
       "note": ""
     },
     {
@@ -264,7 +303,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-01T11:46:37Z",
+    "logs_latest_update": "2026-12-16T05:26:05Z",
     "text_extraction_latest_update": "2026-12-12T10:54:08.966557Z",
     "text_extraction_from_logs_update": "2026-10-01T11:46:37Z"
   }

@@ -28,6 +28,10 @@
     {
       "note": "long title",
       "title": "To enact section 3905.427 of the Revised Code to enact the Rental Home Marketplace Guarantees Act."
+    },
+    {
+      "note": "long title",
+      "title": "To enact section 3905.427 of the Revised Code to enact the Rental Home Marketplace Guarantees Act."
     }
   ],
   "other_identifiers": [
@@ -123,6 +127,22 @@
       "_processing": {
         "log_file_created": "2026-10-01T11:46:37Z"
       }
+    },
+    {
+      "description": "Reported",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Senate Financial Institutions, Insurance and Technology Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Financial Institutions, Insurance and Technology Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-16T05:26:05Z"
+      }
     }
   ],
   "sponsorships": [
@@ -189,9 +209,35 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Financial Institutions, Insurance and Technology Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb757/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb757/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29452",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By House",
       "links": [
@@ -219,6 +265,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=27846",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29442",
           "media_type": "application/pdf"
         }
       ],
@@ -276,6 +333,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb757/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb757/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -286,7 +347,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-01T11:46:37Z",
+    "logs_latest_update": "2026-12-16T05:26:05Z",
     "text_extraction_latest_update": "2026-12-12T10:48:14.814296Z",
     "text_extraction_from_logs_update": "2026-10-01T11:46:37Z"
   }

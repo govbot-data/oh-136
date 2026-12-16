@@ -191,6 +191,16 @@
       "_processing": {
         "log_file_created": "2026-12-04T06:47:28Z"
       }
+    },
+    {
+      "description": "Veto receipt",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T05:26:05Z"
+      }
     }
   ],
   "sponsorships": [
@@ -524,6 +534,17 @@
       "classification": ""
     },
     {
+      "note": "Additional Documents: Veto Message",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov/assets/legislation/legislation-documents/136/VetoMessageSB61.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Additional Documents: Synopsis of House Committee Amendments",
       "links": [
         {
@@ -578,7 +599,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-04T06:47:28Z",
+    "logs_latest_update": "2026-12-16T05:26:05Z",
     "text_extraction_latest_update": "2026-12-12T10:49:10.113038Z",
     "text_extraction_from_logs_update": "2026-12-04T06:47:28Z"
   }

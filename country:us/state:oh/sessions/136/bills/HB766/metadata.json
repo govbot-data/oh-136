@@ -217,10 +217,14 @@
   ],
   "documents": [
     {
-      "note": "Analysis: As Passed By House",
+      "note": "Analysis: As Reported By House Committee",
       "links": [
         {
-          "url": "https://www.legislature.ohio.gov//download?key=28329",
+          "url": "https://www.legislature.ohio.gov//download?key=29456",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=28240",
           "media_type": "application/pdf"
         }
       ],
@@ -228,10 +232,10 @@
       "classification": ""
     },
     {
-      "note": "Analysis: As Reported By House Committee",
+      "note": "Analysis: As Passed By House",
       "links": [
         {
-          "url": "https://www.legislature.ohio.gov//download?key=28240",
+          "url": "https://www.legislature.ohio.gov//download?key=28329",
           "media_type": "application/pdf"
         }
       ],

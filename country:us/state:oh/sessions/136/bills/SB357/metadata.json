@@ -33,6 +33,10 @@
     {
       "note": "long title",
       "title": "To amend sections 2903.41, 2903.42, and 2903.43 and to enact section 5503.102 of the Revised Code to expand the violent offender database, to make public records in that database available on the internet, and to make the database information available through LEADS."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 2903.41, 2903.42, 2903.43, 2929.141, 2935.10, 2935.11, 5120.021, 5120.038, 5589.21, and 5589.211 and to enact section 5503.102 of the Revised Code to expand the violent offender database, to make public records in that database available on the internet, to make the database information available through LEADS, to enact the Reagan Tokes and Patrick Heringer Act to require certain warrants to be entered into LEADS, and to require GPS monitoring of offenders released from prison."
     }
   ],
   "other_identifiers": [
@@ -128,6 +132,22 @@
       "_processing": {
         "log_file_created": "2026-12-04T06:47:28Z"
       }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "House Public Safety Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House Public Safety Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-16T05:26:04Z"
+      }
     }
   ],
   "sponsorships": [
@@ -186,9 +206,35 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Public Safety Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb357/03_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb357/03_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29425",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By Senate",
       "links": [
@@ -216,6 +262,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=27396",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29414",
           "media_type": "application/pdf"
         }
       ],
@@ -254,12 +311,27 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of House Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29426",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/sb357",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb357/",
       "note": ""
     },
     {
@@ -283,7 +355,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-04T06:47:28Z",
+    "logs_latest_update": "2026-12-16T05:26:04Z",
     "text_extraction_latest_update": "2026-12-12T10:43:58.878535Z",
     "text_extraction_from_logs_update": "2026-12-04T06:47:28Z"
   }

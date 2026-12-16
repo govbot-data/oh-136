@@ -191,6 +191,18 @@
       "_processing": {
         "log_file_created": "2026-12-04T06:47:28Z"
       }
+    },
+    {
+      "description": "Signed By The Governor",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-16T05:26:05Z"
+      }
     }
   ],
   "sponsorships": [
@@ -856,7 +868,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-04T06:47:28Z",
+    "logs_latest_update": "2026-12-16T05:26:05Z",
     "text_extraction_latest_update": "2026-12-12T10:54:03.471629Z",
     "text_extraction_from_logs_update": "2026-12-04T06:47:28Z"
   }

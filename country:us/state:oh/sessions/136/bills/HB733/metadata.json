@@ -29,6 +29,10 @@
     {
       "note": "long title",
       "title": "To amend sections 1.61, 303.01, 519.01, 901.511, 929.01, 1311.55, 1729.01, 5501.50, and 5713.30 of the Revised Code to expressly include the cultivation of trees to produce maple syrup and maple products in the laws relating to agriculture."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 1.61, 303.01, 519.01, 901.511, 929.01, 1311.55, 1729.01, 5501.50, and 5713.30 of the Revised Code to expressly include the cultivation of trees to produce maple syrup and maple products in the laws relating to agriculture."
     }
   ],
   "other_identifiers": [
@@ -124,6 +128,22 @@
       "_processing": {
         "log_file_created": "2026-10-01T11:46:37Z"
       }
+    },
+    {
+      "description": "Reported",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Senate Agriculture and Natural Resources Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Agriculture and Natural Resources Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-16T05:26:05Z"
+      }
     }
   ],
   "sponsorships": [
@@ -206,9 +226,35 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Agriculture and Natural Resources Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb733/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb733/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29455",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By House",
       "links": [
@@ -236,6 +282,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=27868",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29432",
           "media_type": "application/pdf"
         }
       ],
@@ -274,12 +331,27 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of Senate Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29449",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb733",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb733/",
       "note": ""
     },
     {
@@ -303,7 +375,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-01T11:46:37Z",
+    "logs_latest_update": "2026-12-16T05:26:05Z",
     "text_extraction_latest_update": "2026-12-12T10:43:45.254938Z",
     "text_extraction_from_logs_update": "2026-10-01T11:46:37Z"
   }

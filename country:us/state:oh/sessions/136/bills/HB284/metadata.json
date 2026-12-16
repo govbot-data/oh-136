@@ -28,6 +28,10 @@
     {
       "note": "long title",
       "title": "To amend sections 153.011, 153.99, 3333.071, and 5525.21 of the Revised Code to require iron or steel that is produced in the United States be used on projects supported by state funds."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 153.011, 153.99, 3333.071, and 5525.21 of the Revised Code to require iron or steel that is produced in the United States be used on projects supported by state funds, to exempt projects advertised for bids or proposals or that began construction before the act's effective date, to require the Director of Transportation to provide road salt to certain political subdivisions until March 31, 2027, and to declare an emergency."
     }
   ],
   "other_identifiers": [
@@ -122,6 +126,22 @@
       ],
       "_processing": {
         "log_file_created": "2026-10-01T11:46:37Z"
+      }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Senate Finance Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Finance Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-16T05:26:06Z"
       }
     }
   ],
@@ -277,6 +297,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Finance Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb284/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb284/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -307,6 +342,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=25486",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29451",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Pending in Senate Committee - Addendum",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29430",
           "media_type": "application/pdf"
         }
       ],
@@ -379,6 +436,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb284/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb284/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -389,7 +450,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-01T11:46:37Z",
+    "logs_latest_update": "2026-12-16T05:26:06Z",
     "text_extraction_latest_update": "2026-12-12T10:48:57.003192Z",
     "text_extraction_from_logs_update": "2026-10-01T11:46:37Z"
   }

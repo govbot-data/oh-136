@@ -30,6 +30,10 @@
     {
       "note": "long title",
       "title": "To amend sections 2901.30, 2901.41, and 2901.42 and to enact section 109.5731 of the Revised Code to enact Andy Chapman's Act to require law enforcement agencies to enter information relating to a report of a missing person in the national missing and unidentified persons system (NamUs)."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 2901.30, 2901.41, and 2901.42 and to enact section 109.5731 of the Revised Code to enact Andy Chapman's Act to require law enforcement agencies to enter information relating to a report of a missing person in the national missing and unidentified persons system (NamUs)."
     }
   ],
   "other_identifiers": [
@@ -124,6 +128,22 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:21Z"
+      }
+    },
+    {
+      "description": "Reported",
+      "date": "2026-12-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Senate Armed Services, Veterans Affairs and Public Safety Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Armed Services, Veterans Affairs and Public Safety Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-16T05:26:05Z"
       }
     }
   ],
@@ -623,6 +643,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Armed Services, Veterans Affairs and Public Safety Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb217/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb217/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -653,6 +688,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=25418",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29436",
           "media_type": "application/pdf"
         }
       ],
@@ -740,6 +786,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb217/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb217/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -750,7 +800,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:22Z",
+    "logs_latest_update": "2026-12-16T05:26:05Z",
     "text_extraction_latest_update": "2026-12-12T10:48:58.003003Z",
     "text_extraction_from_logs_update": "2026-07-21T18:56:22Z"
   }

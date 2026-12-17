@@ -299,6 +299,16 @@
       }
     },
     {
+      "description": "Objection of the Governor sustained",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:43Z"
+      }
+    },
+    {
       "description": "Effective\n\t\t\t\t\t\n\t\t\t\t\tOperating appropriations effective June 30, 2025.  Other provisions generally effective September 30, 2025.  Some provisions subject to special effective dates.",
       "date": "2025-06-30T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
@@ -771,7 +781,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:22Z",
+    "logs_latest_update": "2026-12-17T14:26:43Z",
     "text_extraction_latest_update": "2026-12-12T10:45:05.302124Z",
     "text_extraction_from_logs_update": "2026-07-21T18:56:22Z"
   }

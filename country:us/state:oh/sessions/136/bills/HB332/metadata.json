@@ -33,6 +33,10 @@
     {
       "note": "long title",
       "title": "To amend sections 135.61, 135.62, 135.621, 135.623, 1733.04, and 1733.24 and to enact section 135.67 of the Revised Code to create the small defense business linked deposit program."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 135.61, 135.62, 135.621, 135.623, 1733.04, and 1733.24 and to enact section 135.67 of the Revised Code to create the small defense business linked deposit program."
     }
   ],
   "other_identifiers": [
@@ -143,6 +147,28 @@
       ],
       "_processing": {
         "log_file_created": "2026-12-16T05:26:05Z"
+      }
+    },
+    {
+      "description": "Informally passed",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:42Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:42Z"
       }
     }
   ],
@@ -521,6 +547,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Passed by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb332/04_PS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb332/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -569,6 +610,28 @@
       "classification": ""
     },
     {
+      "note": "Fiscal Notes: As Passed By Senate",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29675",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29465",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Fiscal Notes: As Passed By House",
       "links": [
         {
@@ -600,12 +663,27 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of Senate Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29524",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb332",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb332/",
       "note": ""
     },
     {
@@ -633,7 +711,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T05:26:05Z",
+    "logs_latest_update": "2026-12-17T14:26:42Z",
     "text_extraction_latest_update": "2026-12-16T05:26:49.257799Z",
     "text_extraction_from_logs_update": "2026-12-16T05:26:05Z"
   }

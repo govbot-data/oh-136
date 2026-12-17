@@ -30,6 +30,10 @@
     {
       "note": "long title",
       "title": "To amend sections 959.99, 2907.04, 2907.05, 2907.321, 2907.322, 2907.323, 2929.14, and 2950.01 and to enact section 2941.1427 of the Revised Code to make changes to various sexually oriented offenses involving juvenile victims."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 959.99, 1349.10, 1349.101, 2907.04, 2907.05, 2907.321, 2907.322, 2907.323, 2929.14, and 2950.01 and to enact section 2941.1427 of the Revised Code to make changes to various sexually oriented offenses involving juvenile victims and to designate specified provisions of law as the Innocence Act, clarify the Attorney General's enforcement authority regarding individuals accessing material or a performance that is obscene or harmful to juveniles, and to remove related geofencing requirements."
     }
   ],
   "other_identifiers": [
@@ -125,6 +129,18 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:56:21Z"
       }
+    },
+    {
+      "description": "Concurred in House amendments",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:43Z"
+      }
     }
   ],
   "sponsorships": [
@@ -191,9 +207,35 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Judiciary Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb393/03_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb393/03_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29580",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By Senate",
       "links": [
@@ -221,6 +263,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=27599",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By House",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29636",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29521",
           "media_type": "application/pdf"
         }
       ],
@@ -270,12 +334,27 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29562",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/sb393",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb393/",
       "note": ""
     },
     {
@@ -299,7 +378,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:22Z",
+    "logs_latest_update": "2026-12-17T14:26:43Z",
     "text_extraction_latest_update": "2026-12-12T10:51:07.914428Z",
     "text_extraction_from_logs_update": "2026-07-21T18:56:22Z"
   }

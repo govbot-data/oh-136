@@ -34,6 +34,10 @@
     {
       "note": "long title",
       "title": "To amend sections 3335.39, 3339.06, 3344.07, 3345.382, 3345.58, 3352.16, and 3364.07 and to enact sections 122.1714 and 3345.162 of the Revised Code to create the Ohio Israel Trade and Innovation Partnership and regarding academic civics centers and American civic literacy courses."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 3335.39, 3339.06, 3344.07, 3345.382, 3345.58, 3352.16, and 3364.07 and to enact sections 122.1714 and 3345.162 of the Revised Code to create the Ohio Israel Trade and Innovation Partnership and regarding academic civics centers and American civic literacy courses."
     }
   ],
   "other_identifiers": [
@@ -546,9 +550,35 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Passed by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb188/04_PS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb188/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29467",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By House",
       "links": [
@@ -576,6 +606,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=25029",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By Senate",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29652",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29519",
           "media_type": "application/pdf"
         }
       ],
@@ -636,12 +688,27 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of Senate Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29470",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb188",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb188/",
       "note": ""
     },
     {

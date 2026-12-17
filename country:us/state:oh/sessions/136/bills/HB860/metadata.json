@@ -27,6 +27,14 @@
     {
       "note": "long title",
       "title": "To enact section 5.035 of the Revised Code to adopt the Zebra Swallowtail as the state butterfly of Ohio."
+    },
+    {
+      "note": "long title",
+      "title": "To amend section 5.05 and to enact sections 5.035 and 5.083 of the Revised Code to adopt the Zebra Swallowtail as the state butterfly of Ohio, to designate the buckeye as the state candy of Ohio, and to correct the Latin name of the buckeye tree."
+    },
+    {
+      "note": "long title",
+      "title": "To amend section 5.05 and to enact sections 5.035 and 5.083 of the Revised Code to adopt the Zebra Swallowtail as the state butterfly of Ohio, to designate the buckeye as the state candy of Ohio, and to correct the Latin name of the buckeye tree."
     }
   ],
   "other_identifiers": [
@@ -104,6 +112,52 @@
       "_processing": {
         "log_file_created": "2026-12-08T17:54:42Z"
       }
+    },
+    {
+      "description": "Reported - Amended",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Senate Government Oversight and Reform Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Government Oversight and Reform Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:42Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:42Z"
+      }
+    },
+    {
+      "description": "Referred to committee",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Senate Government Oversight and Reform Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Government Oversight and Reform Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:42Z"
+      }
     }
   ],
   "sponsorships": [
@@ -178,9 +232,50 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Government Oversight and Reform Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb860/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb860/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb860/04_PS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb860/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29578",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By House",
       "links": [
@@ -208,6 +303,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=28207",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By Senate",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29649",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29568",
           "media_type": "application/pdf"
         }
       ],
@@ -246,12 +363,31 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of Senate Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29569",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb860",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb860/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb860/",
       "note": ""
     },
     {
@@ -275,7 +411,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-08T17:54:42Z",
+    "logs_latest_update": "2026-12-17T14:26:42Z",
     "text_extraction_latest_update": "2026-12-12T10:45:02.425184Z",
     "text_extraction_from_logs_update": "2026-12-08T17:54:42Z"
   }

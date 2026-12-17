@@ -34,6 +34,10 @@
     {
       "note": "long title",
       "title": "To amend sections 4511.051 and 4513.34 and to enact section 4513.341 of the Revised Code regarding the permitting and operation of farm equipment and machinery on limited access highways and freeways."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 4511.051 and 4513.34 and to enact section 4513.341 of the Revised Code regarding the permitting and operation of farm equipment and machinery on limited access highways and freeways."
     }
   ],
   "other_identifiers": [
@@ -145,6 +149,18 @@
       "_processing": {
         "log_file_created": "2026-12-16T05:26:05Z"
       }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:42Z"
+      }
     }
   ],
   "sponsorships": [
@@ -226,6 +242,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Passed by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb630/04_PS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb630/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -267,6 +298,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=26944",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By Senate",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29608",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29513",
           "media_type": "application/pdf"
         }
       ],
@@ -339,6 +392,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb630/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb630/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -349,7 +406,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T05:26:05Z",
+    "logs_latest_update": "2026-12-17T14:26:42Z",
     "text_extraction_latest_update": "2026-12-16T05:26:51.755622Z",
     "text_extraction_from_logs_update": "2026-12-16T05:26:05Z"
   }

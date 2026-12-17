@@ -31,6 +31,14 @@
     {
       "note": "long title",
       "title": "To amend sections 2903.06, 2903.08, 4508.02, and 4511.213 and to enact section 5501.28 of the Revised Code to increase penalties for failing to slow down or change lanes when approaching specified stationary vehicles, to increase penalties for vehicular homicide and vehicular assault resulting from that offense, and to name this act Philip Wigal's Law."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 2903.06, 2903.08, 4508.02, 4511.213, 4737.043, and 4738.03 and to enact section 5501.28 of the Revised Code to increase penalties for failing to slow down or change lanes when approaching specified stationary vehicles, to increase penalties for vehicular homicide and vehicular assault resulting from that offense, to allow licensed motor vehicle salvage dealers to acquire catalytic converters, to exempt certain catalytic converter sales from record keeping and reporting requirements, and to name certain sections of this act Philip Wigal's Law."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 2903.06, 2903.08, 4508.02, 4511.213, 4737.043, and 4738.03 and to enact section 5501.28 of the Revised Code to increase penalties for failing to slow down or change lanes when approaching specified stationary vehicles, to increase penalties for vehicular homicide and vehicular assault resulting from that offense, to allow licensed motor vehicle salvage dealers to acquire catalytic converters, to exempt certain catalytic converter sales from record keeping and reporting requirements, and to name certain sections of this act Philip Wigal's Law."
     }
   ],
   "other_identifiers": [
@@ -232,9 +240,50 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Judiciary Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb132/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb132/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb132/04_PS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb132/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29531",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By House",
       "links": [
@@ -262,6 +311,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=25148",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By Senate",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29657",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29536",
           "media_type": "application/pdf"
         }
       ],
@@ -300,12 +371,31 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of Senate Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29553",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb132",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb132/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb132/",
       "note": ""
     },
     {

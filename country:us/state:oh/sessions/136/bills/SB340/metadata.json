@@ -32,6 +32,10 @@
     {
       "note": "long title",
       "title": "To amend section 4511.093 of the Revised Code to require elector approval for a municipal traffic camera program."
+    },
+    {
+      "note": "long title",
+      "title": "To amend section 4511.093 of the Revised Code to require elector approval for a municipal traffic camera program."
     }
   ],
   "other_identifiers": [
@@ -127,6 +131,18 @@
       "_processing": {
         "log_file_created": "2026-12-04T06:47:28Z"
       }
+    },
+    {
+      "description": "Concurred in House amendments",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:43Z"
+      }
     }
   ],
   "sponsorships": [
@@ -185,9 +201,35 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Local Government Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb340/03_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb340/03_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29481",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By Senate",
       "links": [
@@ -215,6 +257,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=27056",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By House",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29623",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29505",
           "media_type": "application/pdf"
         }
       ],
@@ -253,12 +317,27 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of House Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29483",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/sb340",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb340/",
       "note": ""
     },
     {
@@ -282,7 +361,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-04T06:47:28Z",
+    "logs_latest_update": "2026-12-17T14:26:43Z",
     "text_extraction_latest_update": "2026-12-12T10:53:10.253031Z",
     "text_extraction_from_logs_update": "2026-12-04T06:47:28Z"
   }

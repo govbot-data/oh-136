@@ -29,6 +29,10 @@
     {
       "note": "long title",
       "title": "To amend sections 1751.91, 3923.89, 4729.01, 5164.14, and 5167.051 and to enact sections 4729.392 and 4729.393 of the Revised Code to authorize pharmacists to screen, test, and provide treatment for certain respiratory health conditions."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 173.503, 1751.91, 3313.5310, 3707.58, 3707.59, 3923.89, 4723.24, 4723.28, 4729.01, 4730.14, 4730.25, 4731.22, 4731.281, 4734.25, 4734.31, 4773.01, 4773.02, 4773.03, 4773.06, 5162.139, 5164.14, 5164.401, 5164.57, and 5167.051; to enact sections 3707.591, 3707.592, 3902.78, 4723.484, 4729.392, 4729.393, 4730.46, 4731.89, 4734.58, and 5164.21; and to repeal section 173.502 of the Revised Code to authorize pharmacists to treat certain respiratory conditions; to prohibit a health plan issuer from imposing restrictions on pharmacy services that increase transparency and prescription drug access for patients; to revise the law governing general X-ray machine operators; to address site expansion and timely enrollment for the Program of All-Inclusive Care for the Elderly (PACE); to make changes regarding the electronic verification of nonemergency medical transportation services provided under the Medicaid program; to establish the Long-term Care Workforce Study Commission; to establish requirements regarding youth cardiac monitoring; and to name certain provisions of this act the Healthy Cardiac Monitoring Act."
     }
   ],
   "other_identifiers": [
@@ -198,9 +202,35 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Health Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb230/03_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb230/03_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29591",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By Senate",
       "links": [
@@ -228,6 +258,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=26942",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By House",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29616",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29559",
           "media_type": "application/pdf"
         }
       ],
@@ -277,12 +329,27 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29584",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/sb230",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb230/",
       "note": ""
     },
     {

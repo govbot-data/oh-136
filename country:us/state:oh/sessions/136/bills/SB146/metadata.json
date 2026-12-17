@@ -30,6 +30,10 @@
     {
       "note": "long title",
       "title": "To enact section 2307.36 of the Revised Code to codify the elements of the common law cause of action for \"piercing the corporate veil.\""
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 715.44, 2307.71, and 2307.72 and to enact sections 2307.36 and 2307.801 of the Revised Code to codify the elements of the common law cause of action for \"piercing the corporate veil\" and to prohibit public nuisance actions concerning product liability."
     }
   ],
   "other_identifiers": [
@@ -124,6 +128,18 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:20Z"
+      }
+    },
+    {
+      "description": "Concurred in House amendments",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:43Z"
       }
     }
   ],
@@ -279,9 +295,35 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Judiciary Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb146/03_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb146/03_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29506",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By Senate",
       "links": [
@@ -309,6 +351,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=24975",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By House",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29609",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29484",
           "media_type": "application/pdf"
         }
       ],
@@ -347,12 +411,27 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of House Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29555",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/sb146",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb146/",
       "note": ""
     },
     {
@@ -376,7 +455,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:20Z",
+    "logs_latest_update": "2026-12-17T14:26:43Z",
     "text_extraction_latest_update": "2026-12-12T10:43:54.919016Z",
     "text_extraction_from_logs_update": "2026-07-21T18:56:20Z"
   }

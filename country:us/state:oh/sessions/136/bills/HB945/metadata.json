@@ -106,6 +106,24 @@
       "_processing": {
         "log_file_created": "2026-12-08T17:54:42Z"
       }
+    },
+    {
+      "description": "Referred to committee",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Senate Health Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Health Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:43Z"
+      }
     }
   ],
   "sponsorships": [
@@ -291,7 +309,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-08T17:54:42Z",
+    "logs_latest_update": "2026-12-17T14:26:43Z",
     "text_extraction_latest_update": "2026-12-12T10:41:52.201715Z",
     "text_extraction_from_logs_update": "2026-12-08T17:54:42Z"
   }

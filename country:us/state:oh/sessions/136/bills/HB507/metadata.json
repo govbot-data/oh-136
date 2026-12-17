@@ -28,6 +28,14 @@
     {
       "note": "long title",
       "title": "To amend sections 2907.01 and 2923.31 and to enact section 2907.251 of the Revised Code to prohibit a person from receiving proceeds of prostitution."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 120.03, 120.40, 2151.34, 2903.213, 2903.214, 2907.01, 2907.08, 2919.27, 2923.31, 2929.34, and 2967.132 and to enact section 2907.251 of the Revised Code to prohibit a person from receiving proceeds of prostitution, to increase the penalties for voyeurism, to modify the required number of purposeful killings for an aggravated homicide offense, to add strangulation to the list of offenses for which a protection order may be obtained, to expand the availability of menacing by stalking protection orders to victims of illegal use of a tracking device or application, to increase the penalty for violating a protection order, and to modify the Public Defender Law."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 120.03, 120.40, 2151.34, 2903.213, 2903.214, 2907.01, 2907.08, 2919.27, 2923.31, 2929.34, and 2967.132 and to enact section 2907.251 of the Revised Code to prohibit a person from receiving proceeds of prostitution, to increase the penalties for voyeurism, to modify the required number of purposeful killings for an aggravated homicide offense, to add strangulation to the list of offenses for which a protection order may be obtained, to expand the availability of menacing by stalking protection orders to victims of illegal use of a tracking device or application, to increase the penalty for violating a protection order, and to modify the Public Defender Law."
     }
   ],
   "other_identifiers": [
@@ -122,6 +130,34 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:20Z"
+      }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Senate Judiciary Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Judiciary Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:42Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:42Z"
       }
     }
   ],
@@ -309,9 +345,50 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Judiciary Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb507/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb507/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb507/04_PS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb507/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29595",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By House",
       "links": [
@@ -339,6 +416,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=26328",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By Senate",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29646",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29586",
           "media_type": "application/pdf"
         }
       ],
@@ -377,12 +476,31 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29594",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb507",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb507/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb507/",
       "note": ""
     },
     {
@@ -406,7 +524,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:20Z",
+    "logs_latest_update": "2026-12-17T14:26:42Z",
     "text_extraction_latest_update": "2026-12-12T10:53:03.952648Z",
     "text_extraction_from_logs_update": "2026-07-21T18:56:20Z"
   }

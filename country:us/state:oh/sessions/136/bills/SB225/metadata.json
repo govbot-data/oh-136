@@ -28,6 +28,10 @@
     {
       "note": "long title",
       "title": "To amend sections 111.41, 111.42, 111.99, 149.43, 3503.13, and 3503.24 and to enact section 3513.053 of the Revised Code to expand the Address Confidentiality Program, to exempt judges' and prosecutors' addresses from disclosure, and to make related changes to the Election Law."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 111.41, 111.42, 111.99, 149.43, 321.04, 1345.032, 2937.011, 3503.13, 3503.24, and 5103.17 and to enact sections 3107.018, 3107.019, 3513.053, 4501.273, 5103.171, 5180.23, and 5503.102 of the Revised Code to expand the Address Confidentiality Program, to exempt judges', prosecutors', and court of common pleas clerks' addresses from disclosure, to make related changes to the Election Law, to address county treasurer conflicts of interest, to establish requirements for soliciting a fee for providing a copy of a military discharge record, to require a surety to include specific descriptions of property offered as security in the surety's affidavit and any additional evidence of financial responsibility, and regarding availability of information on an advertisement of adoptable children."
     }
   ],
   "other_identifiers": [
@@ -123,6 +127,18 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:56:19Z"
       }
+    },
+    {
+      "description": "Concurred in House amendments",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:42Z"
+      }
     }
   ],
   "sponsorships": [
@@ -181,9 +197,35 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House General Government Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb225/03_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb225/03_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29565",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By Senate",
       "links": [
@@ -218,10 +260,10 @@
       "classification": ""
     },
     {
-      "note": "Fiscal Notes: As Re-referred By House Committee",
+      "note": "Fiscal Notes: As Passed By House",
       "links": [
         {
-          "url": "https://www.legislature.ohio.gov//download?key=29402",
+          "url": "https://www.legislature.ohio.gov//download?key=29611",
           "media_type": "application/pdf"
         }
       ],
@@ -232,7 +274,22 @@
       "note": "Fiscal Notes: As Reported By House Committee",
       "links": [
         {
+          "url": "https://www.legislature.ohio.gov//download?key=29541",
+          "media_type": "application/pdf"
+        },
+        {
           "url": "https://www.legislature.ohio.gov//download?key=29187",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Re-referred By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29402",
           "media_type": "application/pdf"
         }
       ],
@@ -271,12 +328,27 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of House Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29556",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/sb225",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb225/",
       "note": ""
     },
     {
@@ -300,7 +372,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:22Z",
+    "logs_latest_update": "2026-12-17T14:26:42Z",
     "text_extraction_latest_update": "2026-12-12T10:54:26.055204Z",
     "text_extraction_from_logs_update": "2026-07-21T18:56:22Z"
   }

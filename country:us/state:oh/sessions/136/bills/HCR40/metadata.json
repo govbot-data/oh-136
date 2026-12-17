@@ -32,6 +32,10 @@
     {
       "note": "long title",
       "title": "To urge the Congress of the United States to enact the Ohio River Restoration Program Act to bring clean water, enhanced fish and aquatic wildlife, economic benefits, expanded recreation opportunities, and public health protections to Ohio."
+    },
+    {
+      "note": "long title",
+      "title": "To urge the Congress of the United States to enact the Ohio River Restoration Program Act to bring clean water, enhanced fish and aquatic wildlife, economic benefits, expanded recreation opportunities, and public health protections to Ohio."
     }
   ],
   "other_identifiers": [
@@ -131,6 +135,18 @@
       ],
       "_processing": {
         "log_file_created": "2026-12-16T05:26:05Z"
+      }
+    },
+    {
+      "description": "Adopted",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:42Z"
       }
     }
   ],
@@ -269,6 +285,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Adopted by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr40/04_AS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr40/04_AS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -276,6 +307,10 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hcr40",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr40/",
       "note": ""
     },
     {
@@ -303,7 +338,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T05:26:05Z",
+    "logs_latest_update": "2026-12-17T14:26:42Z",
     "text_extraction_latest_update": "2026-12-16T05:28:27.590800Z",
     "text_extraction_from_logs_update": "2026-12-16T05:26:05Z"
   }

@@ -139,18 +139,6 @@
       }
     },
     {
-      "description": "Concurred in House amendments",
-      "date": "2026-12-02T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "amendment-passage"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-12-03T05:25:59Z"
-      }
-    },
-    {
       "description": "Reported - Substitute",
       "date": "2026-12-02T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -176,6 +164,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-04T06:47:27Z"
+      }
+    },
+    {
+      "description": "Concurred in House amendments",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:25:59Z"
       }
     },
     {

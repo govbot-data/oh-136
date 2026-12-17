@@ -29,6 +29,14 @@
     {
       "note": "long title",
       "title": "To amend sections 109.57, 109.573, 109.60, 2953.32, and 5122.311 of the Revised Code and to amend Section 221.40 of H.B. 96 of the 136th General Assembly, as subsequently amended, to align and modernize fingerprinting and disposition reporting, and to allow disclosure of information related to actions to determine paternity."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 9.39, 109.42, 109.57, 109.573, 109.60, 109.87, 113.051, 149.43, 1901.02, 1901.021, 1901.08, 1901.31, 1905.033, 1907.20, 2335.35, 2743.191, 2930.04, 2930.07, 2930.09, 2930.131, 2935.09, 2935.10, 2935.11, 2951.03, 2953.32, 3781.06, 3781.061, 4503.10, 4505.06, 4505.11, 4507.09, 5122.311, 5321.19, 5321.20, 5322.06, 5589.21, 5589.211, 5713.30, and 5739.029 of the Revised Code and to amend Section 221.40 of H.B. 96 of the 136th General Assembly as subsequently amended to align and modernize fingerprinting and disposition reporting, to allow disclosure of information related to actions to determine paternity, to provide victims with access to the presentence investigation report, to make changes to unclaimed crime victims reparations funds management, to require personal knowledge and a determination of sufficient averments in a private citizen affidavit for arrest or prosecution prior to proceeding, to rename the Garfield Heights Municipal Court to the Newburgh Heights Municipal Court and to require the Court to sit in Newburgh Heights, to make changes to the telemarketing law, to make changes regarding reporting requirements of mayor's courts, to authorize a motor vehicle dealer to apply for a certificate of title on behalf of a nonresident buyer in the buyer's home state, to exempt certain court records and documents from the Public Records Law, to modify the threshold of liability relating to self-service storage spaces, to prohibit political subdivisions from restricting certain actions taken by landlords, to modify the law governing motor vehicle driver's license expiration notifications, to allow electronic signatures for a salvage certificate of title application under certain circumstances, to amend the law related to the custodians of custodial funds, relating to temporary greenhouses and building codes, to establish the Urban Farmer Youth Initiative Pilot Program, to codify certain property tax requirements for agricultural land, and to make an appropriation."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 9.39, 109.42, 109.57, 109.573, 109.60, 109.87, 113.051, 149.43, 1901.02, 1901.021, 1901.08, 1901.31, 1905.033, 1907.20, 2335.35, 2743.191, 2930.04, 2930.07, 2930.09, 2930.131, 2935.09, 2935.10, 2935.11, 2951.03, 2953.32, 3781.06, 3781.061, 4503.10, 4505.06, 4505.11, 4507.09, 5122.311, 5321.19, 5321.20, 5322.06, 5589.21, 5589.211, 5713.30, and 5739.029 of the Revised Code and to amend Section 221.40 of H.B. 96 of the 136th General Assembly as subsequently amended to align and modernize fingerprinting and disposition reporting, to allow disclosure of information related to actions to determine paternity, to provide victims with access to the presentence investigation report, to make changes to unclaimed crime victims reparations funds management, to require personal knowledge and a determination of sufficient averments in a private citizen affidavit for arrest or prosecution prior to proceeding, to rename the Garfield Heights Municipal Court to the Newburgh Heights Municipal Court and to require the Court to sit in Newburgh Heights, to make changes to the telemarketing law, to make changes regarding reporting requirements of mayor's courts, to authorize a motor vehicle dealer to apply for a certificate of title on behalf of a nonresident buyer in the buyer's home state, to exempt certain court records and documents from the Public Records Law, to modify the threshold of liability relating to self-service storage spaces, to prohibit political subdivisions from restricting certain actions taken by landlords, to modify the law governing motor vehicle driver's license expiration notifications, to allow electronic signatures for a salvage certificate of title application under certain circumstances, to amend the law related to the custodians of custodial funds, relating to temporary greenhouses and building codes, to establish the Urban Farmer Youth Initiative Pilot Program, to codify certain property tax requirements for agricultural land, and to make an appropriation."
     }
   ],
   "other_identifiers": [
@@ -124,6 +132,34 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:56:21Z"
       }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Senate Judiciary Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Judiciary Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:43Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:43Z"
+      }
     }
   ],
   "sponsorships": [
@@ -198,9 +234,50 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Judiciary Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/04_PS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29672",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By House",
       "links": [
@@ -228,6 +305,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=27185",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By Senate",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29673",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29668",
           "media_type": "application/pdf"
         }
       ],
@@ -277,12 +376,31 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29671",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb689",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/",
       "note": ""
     },
     {
@@ -306,7 +424,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:22Z",
+    "logs_latest_update": "2026-12-17T14:26:43Z",
     "text_extraction_latest_update": "2026-12-12T10:41:52.915151Z",
     "text_extraction_from_logs_update": "2026-07-21T18:56:22Z"
   }

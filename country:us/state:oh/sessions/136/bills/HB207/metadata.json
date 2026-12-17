@@ -29,6 +29,14 @@
     {
       "note": "long title",
       "title": "To enact sections 5.2322 and 5.2323 of the Revised Code to designate June as \"Male Wellness Month\" and the third Monday in June as \"Take Your Dad to the Doctor and Dentist Day\" (DAD) Day) and to name this act the Male Wellness Month Act."
+    },
+    {
+      "note": "long title",
+      "title": "To enact sections 5.2325 and 5.2326 of the Revised Code to designate June as \"Male Wellness Month\" and the third Monday in June as \"Take Your Dad to the Doctor and Dentist Day\" (DAD) Day), to amend section 3715.39 of the Revised Code, as enacted by H.B. 324 of the 136th General Assembly, contingent on H.B. 324 of the 136th General Assembly becoming law, to establish exceptions to conditions on the prescribing of certain drugs, and to name portions of this act the Male Wellness Month Act."
+    },
+    {
+      "note": "long title",
+      "title": "To enact sections 5.2325 and 5.2326 of the Revised Code to designate June as \"Male Wellness Month\" and the third Monday in June as \"Take Your Dad to the Doctor and Dentist Day\" (DAD) Day), to amend section 3715.39 of the Revised Code, as enacted by H.B. 324 of the 136th General Assembly, contingent on H.B. 324 of the 136th General Assembly becoming law, to establish exceptions to conditions on the prescribing of certain drugs, and to name portions of this act the Male Wellness Month Act."
     }
   ],
   "other_identifiers": [
@@ -214,9 +222,50 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Health Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb207/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb207/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb207/04_PS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb207/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29588",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By House",
       "links": [
@@ -244,6 +293,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=25324",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By Senate",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29641",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29574",
           "media_type": "application/pdf"
         }
       ],
@@ -282,12 +353,31 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of Senate Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29575",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb207",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb207/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb207/",
       "note": ""
     },
     {

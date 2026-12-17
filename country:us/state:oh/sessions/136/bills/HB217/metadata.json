@@ -34,6 +34,10 @@
     {
       "note": "long title",
       "title": "To amend sections 2901.30, 2901.41, and 2901.42 and to enact section 109.5731 of the Revised Code to enact Andy Chapman's Act to require law enforcement agencies to enter information relating to a report of a missing person in the national missing and unidentified persons system (NamUs)."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 2901.30, 2901.41, and 2901.42 and to enact section 109.5731 of the Revised Code to enact Andy Chapman's Act to require law enforcement agencies to enter information relating to a report of a missing person in the national missing and unidentified persons system (NamUs)."
     }
   ],
   "other_identifiers": [
@@ -658,9 +662,35 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Passed by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb217/04_PS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb217/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29472",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By House",
       "links": [
@@ -688,6 +718,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=25418",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By Senate",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29648",
           "media_type": "application/pdf"
         }
       ],
@@ -754,6 +795,17 @@
       "classification": ""
     },
     {
+      "note": "Additional Documents: Synopsis of Senate Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29477",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Additional Documents: Sub Bill Comparative Synopsis",
       "links": [
         {
@@ -773,6 +825,10 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb217",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb217/",
       "note": ""
     },
     {

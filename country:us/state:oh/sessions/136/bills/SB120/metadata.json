@@ -42,6 +42,10 @@
     {
       "note": "long title",
       "title": "To amend sections 3781.06, 3781.061, and 5713.30 of the Revised Code relating to temporary greenhouses and building codes, to establish the Urban Farmer Youth Initiative Pilot Program, to codify certain property tax requirements for agricultural land, and to make an appropriation."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 3781.06, 3781.061, 3796.01, 3796.18, 4760.031, and 5713.30 and to enact sections 3796.25 and 4760.081 of the Revised Code and to amend Section 5 of H.B. 186 of the 136th General Assembly relating to temporary greenhouses and building codes, to establish the Urban Farmer Youth Initiative Pilot Program, to codify certain property tax requirements for agricultural land, to revise the law governing anesthesiologist assistants, to provide an additional payment to certain school districts for revenue losses resulting from the property tax inflation cap, to allow for the issuance of paired cultivator licenses, and to make an appropriation."
     }
   ],
   "other_identifiers": [
@@ -313,12 +317,31 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Finance Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/05_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/05_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
     {
       "note": "Analysis: As Reported By House Committee",
       "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29605",
+          "media_type": "application/pdf"
+        },
         {
           "url": "https://www.legislature.ohio.gov//download?key=29193",
           "media_type": "application/pdf"
@@ -361,10 +384,10 @@
       "classification": ""
     },
     {
-      "note": "Fiscal Notes: As Re-referred By House Committee",
+      "note": "Fiscal Notes: As Passed By House",
       "links": [
         {
-          "url": "https://www.legislature.ohio.gov//download?key=29392",
+          "url": "https://www.legislature.ohio.gov//download?key=29635",
           "media_type": "application/pdf"
         }
       ],
@@ -375,7 +398,22 @@
       "note": "Fiscal Notes: As Reported By House Committee",
       "links": [
         {
+          "url": "https://www.legislature.ohio.gov//download?key=29599",
+          "media_type": "application/pdf"
+        },
+        {
           "url": "https://www.legislature.ohio.gov//download?key=29112",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Re-referred By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29392",
           "media_type": "application/pdf"
         }
       ],
@@ -414,12 +452,27 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29610",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/sb120",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/",
       "note": ""
     },
     {

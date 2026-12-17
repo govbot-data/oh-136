@@ -141,18 +141,6 @@
       }
     },
     {
-      "description": "Concurred in House amendments",
-      "date": "2026-12-02T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "amendment-passage"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-12-03T05:25:59Z"
-      }
-    },
-    {
       "description": "Reported - Substitute",
       "date": "2026-12-02T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
@@ -181,6 +169,18 @@
       }
     },
     {
+      "description": "Concurred in House amendments",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-03T05:25:59Z"
+      }
+    },
+    {
       "description": "Sent To The Governor",
       "date": "2026-12-03T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
@@ -200,6 +200,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-16T05:26:05Z"
+      }
+    },
+    {
+      "description": "Passed notwithstanding objections of the Governor",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:42Z"
       }
     }
   ],
@@ -599,7 +611,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T05:26:05Z",
+    "logs_latest_update": "2026-12-17T14:26:42Z",
     "text_extraction_latest_update": "2026-12-16T05:28:04.896727Z",
     "text_extraction_from_logs_update": "2026-12-16T05:26:05Z"
   }

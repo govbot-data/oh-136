@@ -27,6 +27,14 @@
     {
       "note": "long title",
       "title": "To amend sections 109.32, 2915.01, 2915.07, 2915.08, 2915.081, 2915.082, 2915.092, 2915.093, 2915.10, 2915.101, and 2915.14; to amend, for the purpose of adopting a new section number as indicated in parentheses, section 2915.092 (2915.16); and to enact sections 2915.17, 2915.18, 2915.19, and 2915.20 of the Revised Code to authorize online raffles and make related changes to the Charitable Gaming Law and to declare an emergency."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 109.32, 109.572, 2915.01, 2915.07, 2915.08, 2915.081, 2915.082, 2915.092, 2915.093, 2915.10, 2915.101, and 2915.14; to amend, for the purpose of adopting a new section number as indicated in parentheses, section 2915.092 (2915.16); and to enact sections 2915.17, 2915.18, and 2915.19 of the Revised Code to authorize online raffles and make other changes to the Charitable Gaming Law."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 109.32, 109.572, 2915.01, 2915.07, 2915.08, 2915.081, 2915.082, 2915.092, 2915.093, 2915.10, 2915.101, and 2915.14; to amend, for the purpose of adopting a new section number as indicated in parentheses, section 2915.092 (2915.16); and to enact sections 2915.17, 2915.18, and 2915.19 of the Revised Code to authorize online raffles and make other changes to the Charitable Gaming Law."
     }
   ],
   "other_identifiers": [
@@ -121,6 +129,34 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:21Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:43Z"
+      }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Senate Select Committee on Gaming Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Select Committee on Gaming Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:43Z"
       }
     }
   ],
@@ -484,9 +520,50 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Select Committee on Gaming Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb476/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb476/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb476/04_PS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb476/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29572",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By House",
       "links": [
@@ -514,6 +591,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=26100",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By Senate",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29626",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29551",
           "media_type": "application/pdf"
         }
       ],
@@ -576,6 +675,17 @@
       "classification": ""
     },
     {
+      "note": "Additional Documents: Synopsis of Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29530",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Additional Documents: Sub Bill Comparative Synopsis",
       "links": [
         {
@@ -608,6 +718,14 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb476/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb476/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb476/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -618,7 +736,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:22Z",
+    "logs_latest_update": "2026-12-17T14:26:43Z",
     "text_extraction_latest_update": "2026-12-12T10:42:20.531956Z",
     "text_extraction_from_logs_update": "2026-07-21T18:56:22Z"
   }

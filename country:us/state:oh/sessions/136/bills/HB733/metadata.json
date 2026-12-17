@@ -33,6 +33,10 @@
     {
       "note": "long title",
       "title": "To amend sections 1.61, 303.01, 519.01, 901.511, 929.01, 1311.55, 1729.01, 5501.50, and 5713.30 of the Revised Code to expressly include the cultivation of trees to produce maple syrup and maple products in the laws relating to agriculture."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 1.61, 303.01, 519.01, 901.511, 929.01, 1311.55, 1729.01, 5501.50, and 5713.30 of the Revised Code to expressly include the cultivation of trees to produce maple syrup and maple products in the laws relating to agriculture."
     }
   ],
   "other_identifiers": [
@@ -144,6 +148,18 @@
       "_processing": {
         "log_file_created": "2026-12-16T05:26:05Z"
       }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:42Z"
+      }
     }
   ],
   "sponsorships": [
@@ -241,6 +257,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Passed by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb733/04_PS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb733/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -282,6 +313,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=27868",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By Senate",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29659",
           "media_type": "application/pdf"
         }
       ],
@@ -365,6 +407,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb733/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb733/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -375,7 +421,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T05:26:05Z",
+    "logs_latest_update": "2026-12-17T14:26:42Z",
     "text_extraction_latest_update": "2026-12-16T05:27:19.269744Z",
     "text_extraction_from_logs_update": "2026-12-16T05:26:05Z"
   }

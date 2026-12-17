@@ -154,18 +154,6 @@
       }
     },
     {
-      "description": "Concurred in Senate amendments",
-      "date": "2026-12-02T05:00:00+00:00",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "amendment-passage"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-12-04T06:47:27Z"
-      }
-    },
-    {
       "description": "Passed",
       "date": "2026-12-02T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -175,6 +163,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-03T05:26:00Z"
+      }
+    },
+    {
+      "description": "Concurred in Senate amendments",
+      "date": "2026-12-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T06:47:27Z"
       }
     },
     {

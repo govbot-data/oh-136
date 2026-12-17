@@ -29,6 +29,14 @@
     {
       "note": "long title",
       "title": "To enact sections 3724.01, 3724.02, 3724.03, 3724.04, 3724.05, 3724.06, 3724.07, 3724.08, 3724.09, 3724.10, 3724.99, 5164.27, and 5166.111 of the Revised Code regarding prescribed pediatric extended care centers."
+    },
+    {
+      "note": "long title",
+      "title": "To enact sections 3724.01, 3724.02, 3724.03, 3724.04, 3724.041, 3724.05, 3724.06, 3724.07, 3724.08, 3724.09, 3724.10, 3724.99, and 5164.27 of the Revised Code regarding prescribed pediatric extended care centers."
+    },
+    {
+      "note": "long title",
+      "title": "To enact sections 3724.01, 3724.02, 3724.03, 3724.04, 3724.041, 3724.05, 3724.06, 3724.07, 3724.08, 3724.09, 3724.10, 3724.99, and 5164.27 of the Revised Code regarding prescribed pediatric extended care centers."
     }
   ],
   "other_identifiers": [
@@ -646,9 +654,50 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Health Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb141/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb141/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb141/04_PS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb141/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29589",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By House",
       "links": [
@@ -676,6 +725,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=25083",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By Senate",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29619",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29579",
           "media_type": "application/pdf"
         }
       ],
@@ -716,6 +787,17 @@
       "classification": ""
     },
     {
+      "note": "Additional Documents: Synopsis of Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29583",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Additional Documents: Occupational  Regulation Report",
       "links": [
         {
@@ -731,6 +813,14 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb141",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb141/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb141/",
       "note": ""
     },
     {

@@ -32,6 +32,10 @@
     {
       "note": "long title",
       "title": "To enact section 3905.427 of the Revised Code to enact the Rental Home Marketplace Guarantees Act."
+    },
+    {
+      "note": "long title",
+      "title": "To enact section 3905.427 of the Revised Code to enact the Rental Home Marketplace Guarantees Act."
     }
   ],
   "other_identifiers": [
@@ -143,6 +147,18 @@
       "_processing": {
         "log_file_created": "2026-12-16T05:26:05Z"
       }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:43Z"
+      }
     }
   ],
   "sponsorships": [
@@ -224,6 +240,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Passed by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb757/04_PS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb757/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -265,6 +296,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=27846",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By Senate",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29661",
           "media_type": "application/pdf"
         }
       ],
@@ -314,12 +356,27 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of Senate Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29474",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hb757",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb757/",
       "note": ""
     },
     {
@@ -347,7 +404,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T05:26:05Z",
+    "logs_latest_update": "2026-12-17T14:26:43Z",
     "text_extraction_latest_update": "2026-12-16T05:27:53.957438Z",
     "text_extraction_from_logs_update": "2026-12-16T05:26:05Z"
   }

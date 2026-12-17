@@ -31,6 +31,10 @@
     {
       "note": "long title",
       "title": "To amend sections 4501.01, 4505.08, 4505.111, and 4513.02 and to enact sections 4503.184, 4505.073, and 4513.381 of the Revised Code to allow for the registration of a high mobility multipurpose wheeled vehicle manufactured for military purposes, commonly known as a humvee."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 4501.01, 4505.08, 4505.111, 4506.03, 4506.101, 4506.11, 4506.13, 4506.14, 4506.161, 4507.01, 4507.06, 4507.09, 4507.11, 4507.50, 4507.501, and 4513.02 and to enact sections 4503.184, 4505.073, 4506.091, 4506.91, 4507.113, and 4513.381 of the Revised Code to allow for the registration of a high mobility multipurpose wheeled vehicle manufactured for military purposes, commonly known as a humvee, and to make changes to the law governing driver's licenses, including commercial driver's licenses."
     }
   ],
   "other_identifiers": [
@@ -125,6 +129,18 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:21Z"
+      }
+    },
+    {
+      "description": "Concurred in House amendments",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:42Z"
       }
     }
   ],
@@ -248,9 +264,35 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the House Transportation Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb280/03_RH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb280/03_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29558",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By Senate",
       "links": [
@@ -278,6 +320,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=26163",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By House",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29624",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By House Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29534",
           "media_type": "application/pdf"
         }
       ],
@@ -327,12 +391,27 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Additional Documents: Synopsis of House Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29542",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/sb280",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb280/",
       "note": ""
     },
     {
@@ -356,7 +435,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:22Z",
+    "logs_latest_update": "2026-12-17T14:26:42Z",
     "text_extraction_latest_update": "2026-12-12T10:51:00.724762Z",
     "text_extraction_from_logs_update": "2026-07-21T18:56:22Z"
   }

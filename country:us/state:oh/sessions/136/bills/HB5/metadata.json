@@ -31,6 +31,14 @@
     {
       "note": "long title",
       "title": "To amend sections 109.11, 109.57, 109.572, 109.578, 109.579, 2151.357, 2746.02, 2901.08, 2923.125, 2923.13, 2923.14, 2929.01, 2929.13, 2929.14, 2929.34, 2930.171, 2941.141, 2941.144, 2941.145, 2941.146, 2951.041, 2953.25, 2953.26, 2953.31, 2953.32, 2953.34, 2953.39, 2953.61, 4723.28, 4729.16, 4729.56, 4729.57, 4729.96, 4752.09, and 5120.035 and to enact sections 2941.1427, 2941.1428, 2941.1429, 2953.311, 2953.321, 2953.322, and 2953.323 of the Revised Code to enact the Repeat Offender Act to create a repeat offender classification, to create and modify certain firearm specifications, to increase the penalties for certain firearm offenses and specifications, to broaden the scope of relief from firearms disability, and to modify the Sealing and Expungement Law."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 2923.11, 2923.125, 2923.13, and 2923.14 of the Revised Code to make changes to the weapons disability law and the process for relief from disability and to amend section 2923.11 of the Revised Code, as amended by S.B. 278 of the 136th General Assembly, contingent on S.B. 278 of the 136th General Assembly becoming law."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 2923.11, 2923.125, 2923.13, and 2923.14 of the Revised Code to make changes to the weapons disability law and the process for relief from disability and to amend section 2923.11 of the Revised Code, as amended by S.B. 278 of the 136th General Assembly, contingent on S.B. 278 of the 136th General Assembly becoming law."
     }
   ],
   "other_identifiers": [
@@ -125,6 +133,34 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:19Z"
+      }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Senate Judiciary Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Judiciary Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:43Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-17T14:26:43Z"
       }
     }
   ],
@@ -424,9 +460,50 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Reported by the Senate Judiciary Committee",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb5/03_RS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb5/03_RS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the Senate",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb5/04_PS/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb5/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
+    {
+      "note": "Analysis: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29640",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
     {
       "note": "Analysis: As Passed By House",
       "links": [
@@ -454,6 +531,28 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=24666",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Passed By Senate",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29658",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: As Reported By Senate Committee",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29637",
           "media_type": "application/pdf"
         }
       ],
@@ -505,6 +604,17 @@
       "classification": ""
     },
     {
+      "note": "Additional Documents: Synopsis of Committee Amendments",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29642",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Additional Documents: Sub Bill Comparative Synopsis",
       "links": [
         {
@@ -533,6 +643,14 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb5/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb5/",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb5/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -543,7 +661,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:56:21Z",
+    "logs_latest_update": "2026-12-17T14:26:43Z",
     "text_extraction_latest_update": "2026-12-12T10:43:06.175134Z",
     "text_extraction_from_logs_update": "2026-07-21T18:56:21Z"
   }

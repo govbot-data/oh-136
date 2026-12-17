@@ -76,5 +76,8 @@
     "classification": "state",
     "division_id": "ocd-division/country:us/state:oh"
   },
-  "_processing": {}
+  "_processing": {
+    "text_extraction_latest_update": "2026-12-17T14:30:06.669908Z",
+    "text_extraction_from_logs_update": ""
+  }
 }

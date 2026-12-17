@@ -1,0 +1,10 @@
+Title: hb860_03_RS
+Official Title: 
+Source: versions - As Reported by the Senate Government Oversight and Reform Committee
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+hb860_03_RS As Reported by the Senate Government Oversight and Reform Committee 136th General Assembly Regular Session	Am. H. B. No. 860 2025-2026 Representatives Kishman, Craig Cosponsors: Representatives Salvo, John, Abrams, Brennan, Brewer, Fowler Arthur, Jarrells, LaRe, Miller, J., Miller, M., Peterson, Santucci, White, E., Williams, Willis Senator Johnson To amend section 5.05 and to enact sections 5.035 and 5.083 of the Revised Code to adopt the Zebra Swallowtail as the state butterfly of Ohio, to designate the buckeye as the state candy of Ohio, and to correct the Latin name of the buckeye tree. BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO: Section 1. That section 5.05 be amended and sections 5.035 and 5.083 of the Revised Code be enacted to read as follows: Sec. 5.035. The butterfly, Eurytides marcellus, commonly known as the zebra swallowtail, is the official butterfly of the state. Sec. 5.05. The tree, Aesculus globra glabra, commonly known as the "Buckeye" is hereby adopted as the official tree of the state. Sec. 5.083. The confection consisting of peanut butter fudge and chocolate, known as the buckeye, is hereby adopted as the official candy of the state. Section 2. That existing section 5.05 of the Revised Code is hereby repealed.

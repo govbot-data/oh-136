@@ -211,6 +211,34 @@
       "_processing": {
         "log_file_created": "2026-12-16T05:26:05Z"
       }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-18T13:47:08Z"
+      }
+    },
+    {
+      "description": "Reported - Amended",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "Senate Judiciary Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate Judiciary Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-18T13:47:08Z"
+      }
     }
   ],
   "sponsorships": [
@@ -683,7 +711,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T05:26:05Z",
+    "logs_latest_update": "2026-12-18T13:47:08Z",
     "text_extraction_latest_update": "2026-12-16T05:27:26.495827Z",
     "text_extraction_from_logs_update": "2026-12-16T05:26:05Z"
   }

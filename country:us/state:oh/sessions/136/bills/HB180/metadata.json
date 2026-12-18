@@ -105,6 +105,24 @@
       "_processing": {
         "log_file_created": "2026-12-08T17:54:43Z"
       }
+    },
+    {
+      "description": "Referred to committee",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Senate General Government Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Senate General Government Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-18T13:47:07Z"
+      }
     }
   ],
   "sponsorships": [
@@ -335,7 +353,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-08T17:54:43Z",
+    "logs_latest_update": "2026-12-18T13:47:07Z",
     "text_extraction_latest_update": "2026-12-12T10:49:47.270060Z",
     "text_extraction_from_logs_update": "2026-12-08T17:54:43Z"
   }

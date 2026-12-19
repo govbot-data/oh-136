@@ -39,6 +39,10 @@
     {
       "note": "long title",
       "title": "To amend sections 122.17, 122.175, 127.14, 323.155, 3745.015, 4503.06, 5705.29, 5739.031, 5739.12, and 5739.21 and to enact sections 9.662, 9.93, 122.1714, 122.55, 301.31, 301.32, 319.306, 319.307, 1357.01, 1357.02, 1357.03, 1357.04, 1357.05, 1357.06, 1357.07, 1357.08, 1357.09, 1357.10, 1357.11, 1357.12, 1521.301, 1521.302, 1521.303, 4113.25, 4582.432, 4941.01, 4941.02, 4941.03, 4941.04, 4941.05, 4941.06, 5709.94, and 6111.70 of the Revised Code to create a regulatory relief division within the common sense initiative office and to establish a universal regulatory sandbox program, to establish specified requirements regarding data centers, to prohibit certain persons from owning or operating a data center in Ohio, and to levy a tax on certain data center owners."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 122.17, 122.175, 127.14, 323.155, 3745.015, 4503.06, 5705.29, 5739.031, 5739.12, and 5739.21 and to enact sections 9.662, 9.93, 122.1714, 122.55, 301.31, 301.32, 319.306, 319.307, 1357.01, 1357.02, 1357.03, 1357.04, 1357.05, 1357.06, 1357.07, 1357.08, 1357.09, 1357.10, 1357.11, 1357.12, 1521.301, 1521.302, 1521.303, 4113.25, 4582.432, 4941.01, 4941.02, 4941.03, 4941.04, 4941.05, 4941.06, 5709.94, and 6111.70 of the Revised Code to create a regulatory relief division within the common sense initiative office and to establish a universal regulatory sandbox program, to establish specified requirements regarding data centers, to prohibit certain persons from owning or operating a data center in Ohio, and to levy a tax on certain data center owners."
     }
   ],
   "other_identifiers": [
@@ -161,6 +165,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-18T13:47:07Z"
+      }
+    },
+    {
+      "description": "Concurred in Senate amendments",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:36Z"
       }
     }
   ],
@@ -546,6 +562,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Concurred by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb176/05_CH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb176/05_CH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -696,6 +727,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb176/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb176/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -706,7 +741,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-18T13:47:07Z",
+    "logs_latest_update": "2026-12-19T12:05:36Z",
     "text_extraction_latest_update": "2026-12-18T13:48:51.206996Z",
     "text_extraction_from_logs_update": "2026-12-18T13:47:07Z"
   }

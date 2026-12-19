@@ -32,6 +32,10 @@
     {
       "note": "long title",
       "title": "To amend sections 505.431, 3301.0712, 3301.0715, 3301.16, 3310.52, 3313.411, 3313.473, 3313.602, 3313.603, 3313.821, 3313.843, 3313.951, 3314.03, 3317.0215, 3319.2210, 3319.24, 3319.316, 3319.325, 3319.391, 3326.11, and 3327.10 and to enact sections 3301.0750, 3301.0751, 3301.0752, 3301.165, 3301.166, 3313.475, 3313.6039, 3314.0810, 3319.2215, 3319.328, 3323.015, and 3345.065 of the Revised Code and to amend Section 265.210 of H.B. 96 of the 136th General Assembly regarding the operation of public and chartered nonpublic schools, to name certain provisions of this act The Pledge of Allegiance Act, and to modify an earmark for state reimbursement of educational service centers."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 505.431, 3301.0712, 3301.0715, 3301.16, 3310.52, 3313.411, 3313.473, 3313.602, 3313.603, 3313.821, 3313.843, 3313.951, 3314.03, 3317.0215, 3319.2210, 3319.24, 3319.316, 3319.325, 3319.391, 3326.11, and 3327.10 and to enact sections 3301.0750, 3301.0751, 3301.0752, 3301.165, 3301.166, 3313.475, 3313.6039, 3314.0810, 3319.2215, 3319.328, 3323.015, and 3345.065 of the Revised Code and to amend Section 265.210 of H.B. 96 of the 136th General Assembly regarding the operation of public and chartered nonpublic schools, to name certain provisions of this act The Pledge of Allegiance Act, and to modify an earmark for state reimbursement of educational service centers."
     }
   ],
   "other_identifiers": [
@@ -126,6 +130,34 @@
       ],
       "_processing": {
         "log_file_created": "2026-12-04T06:47:28Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:36Z"
+      }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "House Education Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House Education Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:36Z"
       }
     },
     {
@@ -239,6 +271,21 @@
         },
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/03_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/04_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/04_PH/html/",
           "media_type": "text/html"
         }
       ],
@@ -412,6 +459,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -422,7 +473,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T14:26:43Z",
+    "logs_latest_update": "2026-12-19T12:05:36Z",
     "text_extraction_latest_update": "2026-12-17T14:28:49.693026Z",
     "text_extraction_from_logs_update": "2026-12-17T14:26:43Z"
   }

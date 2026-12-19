@@ -36,6 +36,10 @@
     {
       "note": "long title",
       "title": "To amend section 4511.093 of the Revised Code to require elector approval for a municipal traffic camera program."
+    },
+    {
+      "note": "long title",
+      "title": "To amend section 4511.093 of the Revised Code to require elector approval for a municipal traffic camera program."
     }
   ],
   "other_identifiers": [
@@ -133,6 +137,34 @@
       }
     },
     {
+      "description": "Passed",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:37Z"
+      }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "House Local Government Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House Local Government Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:37Z"
+      }
+    },
+    {
       "description": "Concurred in House amendments",
       "date": "2026-12-16T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -211,6 +243,21 @@
         },
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb340/03_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb340/04_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb340/04_PH/html/",
           "media_type": "text/html"
         }
       ],
@@ -362,6 +409,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb340/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb340/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -372,7 +423,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T14:26:43Z",
+    "logs_latest_update": "2026-12-19T12:05:37Z",
     "text_extraction_latest_update": "2026-12-17T14:28:55.752518Z",
     "text_extraction_from_logs_update": "2026-12-17T14:26:43Z"
   }

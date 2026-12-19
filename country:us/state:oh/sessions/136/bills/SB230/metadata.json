@@ -33,6 +33,10 @@
     {
       "note": "long title",
       "title": "To amend sections 173.503, 1751.91, 3313.5310, 3707.58, 3707.59, 3923.89, 4723.24, 4723.28, 4729.01, 4730.14, 4730.25, 4731.22, 4731.281, 4734.25, 4734.31, 4773.01, 4773.02, 4773.03, 4773.06, 5162.139, 5164.14, 5164.401, 5164.57, and 5167.051; to enact sections 3707.591, 3707.592, 3902.78, 4723.484, 4729.392, 4729.393, 4730.46, 4731.89, 4734.58, and 5164.21; and to repeal section 173.502 of the Revised Code to authorize pharmacists to treat certain respiratory conditions; to prohibit a health plan issuer from imposing restrictions on pharmacy services that increase transparency and prescription drug access for patients; to revise the law governing general X-ray machine operators; to address site expansion and timely enrollment for the Program of All-Inclusive Care for the Elderly (PACE); to make changes regarding the electronic verification of nonemergency medical transportation services provided under the Medicaid program; to establish the Long-term Care Workforce Study Commission; to establish requirements regarding youth cardiac monitoring; and to name certain provisions of this act the Healthy Cardiac Monitoring Act."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 173.503, 1751.91, 3313.5310, 3707.58, 3707.59, 3923.89, 4723.24, 4723.28, 4729.01, 4730.14, 4730.25, 4731.22, 4731.281, 4734.25, 4734.31, 4773.01, 4773.02, 4773.03, 4773.06, 5162.139, 5164.14, 5164.401, 5164.57, and 5167.051; to enact sections 3707.591, 3707.592, 3902.78, 4723.484, 4729.392, 4729.393, 4730.46, 4731.89, 4734.58, and 5164.21; and to repeal section 173.502 of the Revised Code to authorize pharmacists to treat certain respiratory conditions; to prohibit a health plan issuer from imposing restrictions on pharmacy services that increase transparency and prescription drug access for patients; to revise the law governing general X-ray machine operators; to address site expansion and timely enrollment for the Program of All-Inclusive Care for the Elderly (PACE); to make changes regarding the electronic verification of nonemergency medical transportation services provided under the Medicaid program; to establish the Long-term Care Workforce Study Commission; to establish requirements regarding youth cardiac monitoring; and to name certain provisions of this act the Healthy Cardiac Monitoring Act."
     }
   ],
   "other_identifiers": [
@@ -128,6 +132,34 @@
       "_processing": {
         "log_file_created": "2026-11-27T20:08:55Z"
       }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:36Z"
+      }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "House Health Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House Health Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:36Z"
+      }
     }
   ],
   "sponsorships": [
@@ -212,6 +244,21 @@
         },
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb230/03_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb230/04_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb230/04_PH/html/",
           "media_type": "text/html"
         }
       ],
@@ -363,6 +410,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb230/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb230/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -373,7 +424,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T20:08:55Z",
+    "logs_latest_update": "2026-12-19T12:05:36Z",
     "text_extraction_latest_update": "2026-12-12T10:51:07.402077Z",
     "text_extraction_from_logs_update": "2026-11-27T20:08:55Z"
   }

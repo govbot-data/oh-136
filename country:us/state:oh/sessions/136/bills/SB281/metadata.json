@@ -143,6 +143,16 @@
       "_processing": {
         "log_file_created": "2026-12-16T05:26:05Z"
       }
+    },
+    {
+      "description": "Failed passage",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:37Z"
+      }
     }
   ],
   "sponsorships": [
@@ -264,6 +274,17 @@
       "classification": ""
     },
     {
+      "note": "Fiscal Notes: As Passed By House",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29692",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Fiscal Notes: As Reported By House Committee",
       "links": [
         {
@@ -350,7 +371,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-16T05:26:05Z",
+    "logs_latest_update": "2026-12-19T12:05:37Z",
     "text_extraction_latest_update": "2026-12-16T05:28:05.347042Z",
     "text_extraction_from_logs_update": "2026-12-16T05:26:05Z"
   }

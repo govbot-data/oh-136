@@ -33,6 +33,10 @@
     {
       "note": "long title",
       "title": "To amend sections 1701.03, 1785.01, 1785.02, 1785.03, 2101.16, 2152.72, 2303.20, 2305.234, 2317.02, 2317.023, 2921.22, 2925.01, 2925.23, 2925.55, 2925.56, 3101.05, 3107.014, 3109.14, 3129.01, 3319.221, 3701.046, 3701.048, 3701.36, 3701.74, 3705.24, 3705.242, 3709.161, 3712.01, 3715.872, 3719.121, 3719.13, 3719.81, 3721.04, 3721.21, 3740.01, 3904.01, 4507.01, 4507.50, 4507.51, 4507.52, 4723.16, 4725.33, 4729.01, 4729.161, 4729.51, 4731.22, 4731.226, 4731.2210, 4731.25, 4731.65, 4732.28, 4734.17, 4743.09, 4755.111, 4755.471, 4755.48, 4757.02, 4757.03, 4757.04, 4757.11, 4757.16, 4757.26, 4757.28, 4757.31, 4757.34, 4757.36, 4757.37, 4757.39, 4757.41, 4757.43, 4758.61, 4761.01, 4761.03, 4761.032, 4761.06, 4761.061, 4761.07, 4761.09, 4761.13, 4761.14, 4761.17, 4761.30, 4761.99, 4765.51, 4769.01, 4783.02, 5101.63, 5103.13, 5103.6010, 5123.47, 5123.61, 5164.95, 5180.45, and 5903.12; to amend, for the purpose of adopting new section numbers as indicated in parentheses, sections 4757.26 (4757.25) and 4757.27 (4757.26); and to enact new section 4757.27 and sections 9.011, 2101.166, 2303.202, 3705.243, 3705.50, 4755.72, 4755.721, 4761.033, 4761.20, 4761.21, 4761.22, 4761.23, 4761.24, 4761.31, 4761.311, 4761.32, 4761.33, 4761.34, 4761.35, 4761.36, 4761.37, 4761.38, 4761.39, 4761.391, 4761.40, 4761.41, 4761.42, 4761.44, 4761.45, 4761.46, 4761.49, and 5162.213 of the Revised Code to enter into the Athletic Trainer Compact, to enter into the Respiratory Care Interstate Compact, to license advanced practice respiratory therapists, to license master social workers, to make other changes to professionals regulated by the Counselor, Social Worker, and Marriage and Family Therapist Board; to require identity verification with photo identification when applying for a marriage license; to waive fees for an identification card or vital statistics record and permit the storage of documents for individuals experiencing homelessness; and regarding notification requirements for the Medicaid Estate Recovery Program."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 1701.03, 1785.01, 1785.02, 1785.03, 2101.16, 2152.72, 2303.20, 2305.234, 2317.02, 2317.023, 2921.22, 2925.01, 2925.23, 2925.55, 2925.56, 3101.05, 3107.014, 3109.14, 3129.01, 3319.221, 3701.046, 3701.048, 3701.36, 3701.74, 3705.24, 3705.242, 3709.161, 3712.01, 3715.872, 3719.121, 3719.13, 3719.81, 3721.04, 3721.21, 3740.01, 3904.01, 4507.01, 4507.50, 4507.51, 4507.52, 4723.16, 4725.33, 4729.01, 4729.161, 4729.51, 4731.22, 4731.226, 4731.2210, 4731.25, 4731.65, 4732.28, 4734.17, 4743.09, 4755.111, 4755.471, 4755.48, 4757.02, 4757.03, 4757.04, 4757.11, 4757.16, 4757.26, 4757.28, 4757.31, 4757.34, 4757.36, 4757.37, 4757.39, 4757.41, 4757.43, 4758.61, 4761.01, 4761.03, 4761.032, 4761.06, 4761.061, 4761.07, 4761.09, 4761.13, 4761.14, 4761.17, 4761.30, 4761.99, 4765.51, 4769.01, 4783.02, 5101.63, 5103.13, 5103.6010, 5123.47, 5123.61, 5164.95, 5180.45, and 5903.12; to amend, for the purpose of adopting new section numbers as indicated in parentheses, sections 4757.26 (4757.25) and 4757.27 (4757.26); and to enact new section 4757.27 and sections 9.011, 2101.166, 2303.202, 3705.243, 3705.50, 4755.72, 4755.721, 4761.033, 4761.20, 4761.21, 4761.22, 4761.23, 4761.24, 4761.31, 4761.311, 4761.32, 4761.33, 4761.34, 4761.35, 4761.36, 4761.37, 4761.38, 4761.39, 4761.391, 4761.40, 4761.41, 4761.42, 4761.44, 4761.45, 4761.46, 4761.49, and 5162.213 of the Revised Code to enter into the Athletic Trainer Compact, to enter into the Respiratory Care Interstate Compact, to license advanced practice respiratory therapists, to license master social workers, to make other changes to professionals regulated by the Counselor, Social Worker, and Marriage and Family Therapist Board; to require identity verification with photo identification when applying for a marriage license; to waive fees for an identification card or vital statistics record and permit the storage of documents for individuals experiencing homelessness; and regarding notification requirements for the Medicaid Estate Recovery Program."
     }
   ],
   "other_identifiers": [
@@ -127,6 +131,34 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T18:56:20Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:37Z"
+      }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "House General Government Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House General Government Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:37Z"
       }
     },
     {
@@ -357,6 +389,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb320/04_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb320/04_PH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -514,6 +561,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb320/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb320/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -524,7 +575,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T14:26:42Z",
+    "logs_latest_update": "2026-12-19T12:05:37Z",
     "text_extraction_latest_update": "2026-12-17T14:29:15.222118Z",
     "text_extraction_from_logs_update": "2026-12-17T14:26:42Z"
   }

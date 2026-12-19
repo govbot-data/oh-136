@@ -33,6 +33,10 @@
     {
       "note": "long title",
       "title": "To amend section 4501.21 and to enact sections 4503.511, 4503.538, 4503.728, 4503.768, 4503.769, 4503.911, 5534.016, 5534.156, 5534.157, 5534.448, 5534.458, 5534.475, 5534.506, 5534.623, 5534.632, 5534.856, 5534.915, 5534.967, and 5534.972 of the Revised Code to designate multiple memorial highways and to create multiple specialty license plates."
+    },
+    {
+      "note": "long title",
+      "title": "To amend section 4501.21 and to enact sections 4503.511, 4503.538, 4503.728, 4503.768, 4503.769, 4503.911, 5534.016, 5534.156, 5534.157, 5534.448, 5534.458, 5534.475, 5534.506, 5534.623, 5534.632, 5534.856, 5534.915, 5534.967, and 5534.972 of the Revised Code to designate multiple memorial highways and to create multiple specialty license plates."
     }
   ],
   "other_identifiers": [
@@ -143,6 +147,18 @@
       ],
       "_processing": {
         "log_file_created": "2026-12-16T05:26:05Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:36Z"
       }
     },
     {
@@ -365,6 +381,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb119/04_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb119/04_PH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -533,6 +564,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb119/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb119/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -543,7 +578,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T14:26:43Z",
+    "logs_latest_update": "2026-12-19T12:05:36Z",
     "text_extraction_latest_update": "2026-12-17T14:29:56.834746Z",
     "text_extraction_from_logs_update": "2026-12-17T14:26:43Z"
   }

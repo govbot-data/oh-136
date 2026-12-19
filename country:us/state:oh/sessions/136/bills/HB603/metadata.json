@@ -36,6 +36,10 @@
     {
       "note": "long title",
       "title": "To amend sections 153.503, 153.69, 153.693, 157.04, 157.05, 157.07, 157.08, and 157.09; to amend, for the purpose of adopting new section numbers as indicated in parentheses, sections 157.04 (157.06), 157.05 (157.07), 157.07 (157.08), 157.08 (157.09), and 157.09 (157.10); to enact new sections 157.01, 157.02, 157.03, 157.04, 157.05, and 157.11 and sections 157.021, 2307.82, and 6101.162; and to repeal sections 157.01, 157.02, 157.03, 157.06, 157.10, and 157.11 of the Revised Code to prohibit a conservancy district's board of directors from including certain provisions, such as an indemnification clause, in a contract for the procurement of goods or services to update the Ohio Coordinate System to adhere to the National Spatial Reference System, to require a public authority or other party to a professional design services contract to note variations from an industry standard form, and to enact the Agriculture, Energy Security, and Independence Act."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 153.503, 153.69, 153.693, 157.04, 157.05, 157.07, 157.08, and 157.09; to amend, for the purpose of adopting new section numbers as indicated in parentheses, sections 157.04 (157.06), 157.05 (157.07), 157.07 (157.08), 157.08 (157.09), and 157.09 (157.10); to enact new sections 157.01, 157.02, 157.03, 157.04, 157.05, and 157.11 and sections 157.021, 2307.82, and 6101.162; and to repeal sections 157.01, 157.02, 157.03, 157.06, 157.10, and 157.11 of the Revised Code to prohibit a conservancy district's board of directors from including certain provisions, such as an indemnification clause, in a contract for the procurement of goods or services to update the Ohio Coordinate System to adhere to the National Spatial Reference System, to require a public authority or other party to a professional design services contract to note variations from an industry standard form, and to enact the Agriculture, Energy Security, and Independence Act."
     }
   ],
   "other_identifiers": [
@@ -158,6 +162,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-17T14:26:42Z"
+      }
+    },
+    {
+      "description": "Concurred in Senate amendments",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:36Z"
       }
     }
   ],
@@ -290,6 +306,21 @@
         },
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb603/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Concurred by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb603/05_CH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb603/05_CH/html/",
           "media_type": "text/html"
         }
       ],
@@ -445,6 +476,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb603/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb603/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -455,7 +490,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T14:26:42Z",
+    "logs_latest_update": "2026-12-19T12:05:36Z",
     "text_extraction_latest_update": "2026-12-17T14:29:11.913095Z",
     "text_extraction_from_logs_update": "2026-12-17T14:26:42Z"
   }

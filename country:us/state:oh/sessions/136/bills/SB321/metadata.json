@@ -34,6 +34,10 @@
     {
       "note": "long title",
       "title": "To amend section 742.63 and to enact sections 1349.13, 1349.14, 1349.141, 1349.142, 1349.15, 1349.151, 1349.152, 5101.703, 5119.081, and 5123.131 of the Revised Code regarding the carrying of firearms by certain special police officers, to prevent financial exploitation, and to name certain provisions of this act the Protect Our Parents Act."
+    },
+    {
+      "note": "long title",
+      "title": "To amend section 742.63 and to enact sections 1349.13, 1349.14, 1349.141, 1349.142, 1349.15, 1349.151, 1349.152, 5101.703, 5119.081, and 5123.131 of the Revised Code regarding the carrying of firearms by certain special police officers, to prevent financial exploitation, and to name certain provisions of this act the Protect Our Parents Act."
     }
   ],
   "other_identifiers": [
@@ -144,6 +148,18 @@
       ],
       "_processing": {
         "log_file_created": "2026-12-16T05:26:06Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:36Z"
       }
     },
     {
@@ -414,6 +430,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb321/04_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb321/04_PH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -549,6 +580,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb321/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb321/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -559,7 +594,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T14:26:42Z",
+    "logs_latest_update": "2026-12-19T12:05:36Z",
     "text_extraction_latest_update": "2026-12-17T14:29:08.433400Z",
     "text_extraction_from_logs_update": "2026-12-17T14:26:42Z"
   }

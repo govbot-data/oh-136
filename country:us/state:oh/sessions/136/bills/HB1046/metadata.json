@@ -43,6 +43,24 @@
       "_processing": {
         "log_file_created": "2026-12-09T20:13:52Z"
       }
+    },
+    {
+      "description": "Referred to committee",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "House Transportation Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House Transportation Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:37Z"
+      }
     }
   ],
   "sponsorships": [
@@ -109,7 +127,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-09T20:13:52Z",
+    "logs_latest_update": "2026-12-19T12:05:37Z",
     "text_extraction_latest_update": "2026-12-12T10:44:58.987574Z",
     "text_extraction_from_logs_update": "2026-12-09T20:13:52Z"
   }

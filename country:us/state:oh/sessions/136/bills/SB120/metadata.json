@@ -46,6 +46,10 @@
     {
       "note": "long title",
       "title": "To amend sections 3781.06, 3781.061, 3796.01, 3796.18, 4760.031, and 5713.30 and to enact sections 3796.25 and 4760.081 of the Revised Code and to amend Section 5 of H.B. 186 of the 136th General Assembly relating to temporary greenhouses and building codes, to establish the Urban Farmer Youth Initiative Pilot Program, to codify certain property tax requirements for agricultural land, to revise the law governing anesthesiologist assistants, to provide an additional payment to certain school districts for revenue losses resulting from the property tax inflation cap, to allow for the issuance of paired cultivator licenses, and to make an appropriation."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 3781.06, 3781.061, 3796.01, 3796.18, 4760.031, and 5713.30 and to enact sections 3796.25 and 4760.081 of the Revised Code and to amend Section 5 of H.B. 186 of the 136th General Assembly relating to temporary greenhouses and building codes, to establish the Urban Farmer Youth Initiative Pilot Program, to codify certain property tax requirements for agricultural land, to revise the law governing anesthesiologist assistants, to provide an additional payment to certain school districts for revenue losses resulting from the property tax inflation cap, to allow for the issuance of paired cultivator licenses, and to make an appropriation."
     }
   ],
   "other_identifiers": [
@@ -172,6 +176,34 @@
       ],
       "_processing": {
         "log_file_created": "2026-12-04T06:47:28Z"
+      }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "House Finance Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House Finance Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:37Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:37Z"
       }
     }
   ],
@@ -327,6 +359,21 @@
         },
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/05_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/06_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/06_PH/html/",
           "media_type": "text/html"
         }
       ],
@@ -494,6 +541,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -504,7 +555,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-04T06:47:28Z",
+    "logs_latest_update": "2026-12-19T12:05:37Z",
     "text_extraction_latest_update": "2026-12-12T10:45:15.252618Z",
     "text_extraction_from_logs_update": "2026-12-04T06:47:28Z"
   }

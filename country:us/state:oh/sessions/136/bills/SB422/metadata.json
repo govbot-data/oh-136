@@ -38,6 +38,10 @@
     {
       "note": "long title",
       "title": "To amend sections 109.68, 1923.02, 2305.111, 2933.82, 2933.821, 2950.13, 2950.99, 3129.01, 3314.03, 3326.11, and 5321.03; to amend, for the purpose of adopting a new section number as indicated in parentheses, section 2950.035 (2950.036); and to enact sections 2151.0321, 2950.035, 2950.037, 2950.044, and 3313.475 of the Revised Code to prohibit certain sex offender/child-victim offenders from knowingly being present on school premises or preschool or child care center premises, to protect the right to affirm a minor child's sex, to prohibit a sex offender or a child-victim offender from residing within 1,000 feet of the residence of the victim and from loitering within 500 feet of the residence of the victim, to make changes to the statewide sexual assault examination kit tracking system, and to increase the period of limitations for a civil action for a victim of a sex offense to five years and to amend the version of section 2305.111 of the Revised Code that is scheduled to take effect on October 12, 2028, to continue the change on and after that date."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 109.68, 1923.02, 2305.111, 2933.82, 2933.821, 2950.13, 2950.99, 3129.01, 3314.03, 3326.11, and 5321.03; to amend, for the purpose of adopting a new section number as indicated in parentheses, section 2950.035 (2950.036); and to enact sections 2151.0321, 2950.035, 2950.037, 2950.044, and 3313.475 of the Revised Code to prohibit certain sex offender/child-victim offenders from knowingly being present on school premises or preschool or child care center premises, to protect the right to affirm a minor child's sex, to prohibit a sex offender or a child-victim offender from residing within 1,000 feet of the residence of the victim and from loitering within 500 feet of the residence of the victim, to make changes to the statewide sexual assault examination kit tracking system, and to increase the period of limitations for a civil action for a victim of a sex offense to five years and to amend the version of section 2305.111 of the Revised Code that is scheduled to take effect on October 12, 2028, to continue the change on and after that date."
     }
   ],
   "other_identifiers": [
@@ -132,6 +136,34 @@
       ],
       "_processing": {
         "log_file_created": "2026-11-27T20:08:55Z"
+      }
+    },
+    {
+      "description": "Passed",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:36Z"
+      }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "House Judiciary Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House Judiciary Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:36Z"
       }
     },
     {
@@ -234,6 +266,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb422/04_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb422/04_PH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -275,6 +322,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=27834",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: Final Fiscal Note",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29691",
           "media_type": "application/pdf"
         }
       ],
@@ -391,6 +449,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb422/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb422/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -401,7 +463,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T14:26:42Z",
+    "logs_latest_update": "2026-12-19T12:05:36Z",
     "text_extraction_latest_update": "2026-12-17T14:29:40.671134Z",
     "text_extraction_from_logs_update": "2026-12-17T14:26:42Z"
   }

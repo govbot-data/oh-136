@@ -32,6 +32,10 @@
     {
       "note": "long title",
       "title": "To amend sections 3301.16, 3313.671, 4723.487, 4723.488, 4729.09, 4729.85, 4730.01, 4730.08, 4730.49, 4730.53, 4731.04, 4731.055, 4731.19, 4731.191, 4731.281, 4743.09, 4760.031, 4772.081, 4772.12, and 5104.014 and to enact sections 2919.08, 3301.532, 4731.12, 4731.121, and 4760.081 of the Revised Code to enact the Interstate Podiatric Medical Licensure Compact; to revise the laws governing anesthesiologist assistants, pharmacist license reciprocity, and continuing education for massage therapists; to affirm the right to continue one's pregnancy; regarding the Ohio Automated Rx Reporting System, ketamine, and telehealth prescribing; and to require parental notification of available exemptions to childhood immunization requirements and to name certain provisions the Parental Clarity on Health Options and Information on Conscientious Exemptions or Parental \"C.H.O.I.C.E.\" Act."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 3301.16, 3313.671, 4723.487, 4723.488, 4729.09, 4729.85, 4730.01, 4730.08, 4730.49, 4730.53, 4731.04, 4731.055, 4731.19, 4731.191, 4731.281, 4743.09, 4760.031, 4772.081, 4772.12, and 5104.014 and to enact sections 2919.08, 3301.532, 4731.12, 4731.121, and 4760.081 of the Revised Code to enact the Interstate Podiatric Medical Licensure Compact; to revise the laws governing anesthesiologist assistants, pharmacist license reciprocity, and continuing education for massage therapists; to affirm the right to continue one's pregnancy; regarding the Ohio Automated Rx Reporting System, ketamine, and telehealth prescribing; and to require parental notification of available exemptions to childhood immunization requirements and to name certain provisions the Parental Clarity on Health Options and Information on Conscientious Exemptions or Parental \"C.H.O.I.C.E.\" Act."
     }
   ],
   "other_identifiers": [
@@ -129,6 +133,18 @@
       }
     },
     {
+      "description": "Passed",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:37Z"
+      }
+    },
+    {
       "description": "Concurred in House amendments",
       "date": "2026-12-16T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"upper\"}",
@@ -138,6 +154,22 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-17T14:26:42Z"
+      }
+    },
+    {
+      "description": "Reported - Substitute",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [
+        {
+          "name": "House Health Committee",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"House Health Committee\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:37Z"
       }
     }
   ],
@@ -231,6 +263,21 @@
         },
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb354/03_RH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Passed by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb354/04_PH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb354/04_PH/html/",
           "media_type": "text/html"
         }
       ],
@@ -371,6 +418,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb354/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb354/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -381,7 +432,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T14:26:42Z",
+    "logs_latest_update": "2026-12-19T12:05:37Z",
     "text_extraction_latest_update": "2026-12-17T14:27:58.737293Z",
     "text_extraction_from_logs_update": "2026-12-17T14:26:42Z"
   }

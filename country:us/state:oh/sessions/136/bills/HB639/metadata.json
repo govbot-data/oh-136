@@ -40,6 +40,10 @@
     {
       "note": "long title",
       "title": "To amend sections 3704.01, 3704.03, 3704.031, 3704.0310, and 3704.09 and to enact section 3767.52 of the Revised Code to create a complete defense to certain nuisance claims regarding racing facilities and racetracks and to generally reenact current law provisions governing air nuisance rules and community air monitoring that were found inapplicable by the Franklin County Court of Common Pleas."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 3704.01, 3704.03, 3704.031, 3704.0310, and 3704.09 and to enact section 3767.52 of the Revised Code to create a complete defense to certain nuisance claims regarding racing facilities and racetracks and to generally reenact current law provisions governing air nuisance rules and community air monitoring that were found inapplicable by the Franklin County Court of Common Pleas."
     }
   ],
   "other_identifiers": [
@@ -162,6 +166,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-17T14:26:42Z"
+      }
+    },
+    {
+      "description": "Concurred in Senate amendments",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:37Z"
       }
     },
     {
@@ -322,6 +338,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Concurred by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb639/06_CH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb639/06_CH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -476,6 +507,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb639/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb639/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -486,7 +521,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T14:26:42Z",
+    "logs_latest_update": "2026-12-19T12:05:37Z",
     "text_extraction_latest_update": "2026-12-17T14:29:28.571653Z",
     "text_extraction_from_logs_update": "2026-12-17T14:26:42Z"
   }

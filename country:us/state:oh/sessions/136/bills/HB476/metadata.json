@@ -35,6 +35,10 @@
     {
       "note": "long title",
       "title": "To amend sections 109.32, 109.572, 2915.01, 2915.07, 2915.08, 2915.081, 2915.082, 2915.092, 2915.093, 2915.10, 2915.101, and 2915.14; to amend, for the purpose of adopting a new section number as indicated in parentheses, section 2915.092 (2915.16); and to enact sections 2915.17, 2915.18, and 2915.19 of the Revised Code to authorize online raffles and make other changes to the Charitable Gaming Law."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 109.32, 109.572, 2915.01, 2915.07, 2915.08, 2915.081, 2915.082, 2915.092, 2915.093, 2915.10, 2915.101, and 2915.14; to amend, for the purpose of adopting a new section number as indicated in parentheses, section 2915.092 (2915.16); and to enact sections 2915.17, 2915.18, and 2915.19 of the Revised Code to authorize online raffles and make other changes to the Charitable Gaming Law."
     }
   ],
   "other_identifiers": [
@@ -141,6 +145,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-17T14:26:43Z"
+      }
+    },
+    {
+      "description": "Concurred in Senate amendments",
+      "date": "2026-12-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-19T12:05:37Z"
       }
     },
     {
@@ -550,6 +566,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Concurred by the House",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb476/05_CH/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb476/05_CH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -726,6 +757,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb476/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb476/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -736,7 +771,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T14:26:43Z",
+    "logs_latest_update": "2026-12-19T12:05:37Z",
     "text_extraction_latest_update": "2026-12-17T14:27:40.597162Z",
     "text_extraction_from_logs_update": "2026-12-17T14:26:43Z"
   }

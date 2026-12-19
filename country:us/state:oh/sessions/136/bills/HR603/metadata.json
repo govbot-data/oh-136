@@ -115,6 +115,8 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T12:05:36Z"
+    "logs_latest_update": "2026-12-19T12:05:36Z",
+    "text_extraction_latest_update": "2026-12-19T12:07:31.839841Z",
+    "text_extraction_from_logs_update": "2026-12-19T12:05:36Z"
   }
 }

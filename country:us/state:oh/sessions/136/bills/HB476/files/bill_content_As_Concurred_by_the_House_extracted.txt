@@ -1,0 +1,3384 @@
+Title: 
+Official Title: 
+Source: versions - As Concurred by the House
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+As Concurred by the House
+136th General Assembly
+Regular Session Sub. H. B. No. 476
+2025-2026
+Representatives Craig, Thomas, D.
+Cosponsors: Representatives Ray, Glassburn, Hall, T., Gross, Hiner, Ferguson,
+Kishman, Robb Blasdel, Stewart, Ritter, Abrams, Bird, Claggett, Creech, Deeter,
+Dovilla, Fischer, Fowler Arthur, Hoops, John, Johnson, Lorenz, Manning,
+Mathews, A., Mathews, T., Mohamed, Moore, Mullins, Roemer, Williams, Young
+Senator Cirino
+To amend sections 109.32, 109.572, 2915.01, 1
+2915.07, 2915.08, 2915.081, 2915.082, 2915.092, 2
+2915.093, 2915.10, 2915.101, and 2915.14; to 3
+amend, for the purpose of adopting a new section 4
+number as indicated in parentheses, section 5
+2915.092 (2915.16); and to enact sections 6
+2915.17, 2915.18, and 2915.19 of the Revised 7
+Code to authorize online raffles and make other 8
+changes to the Charitable Gaming Law. 9
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO:
+Section 1. That sections 109.32, 109.572, 2915.01, 10
+2915.07, 2915.08, 2915.081, 2915.082, 2915.092, 2915.093, 11
+2915.10, 2915.101, and 2915.14 be amended; section 2915.092 12
+(2915.16) be amended for the purpose of adopting a new section 13
+number as indicated in parentheses; and sections 2915.17, 14
+2915.18, and 2915.19 of the Revised Code be enacted to read as 15
+follows: 16
+
+Sub. H. B. No. 476 Page 2
+As Concurred by the House
+Sec. 109.32. (A) All annual filing fees obtained by the 17
+attorney general pursuant to section 109.31 of the Revised Code, 18
+all receipts obtained from the sale of the charitable 19
+foundations directory, all registration fees received by the 20
+attorney general, bond forfeitures, awards of costs and 21
+attorney's fees, and civil penalties assessed under Chapter 22
+1716. of the Revised Code, all license fees received by the 23
+attorney general under section 2915.08, 2915.081, or 2915.082 of 24
+the Revised Code, all fees received by the attorney general 25
+under section 2915.15 of the Revised Code, all registration fees 26
+received by the attorney general under section 2915.17 of the 27
+Revised Code, and all filing fees received by the attorney 28
+general under divisions (F) and (G) of section 2915.02 of the 29
+Revised Code, shall be paid into the state treasury to the 30
+credit of the charitable law fund. 31
+(B)(1) Except as otherwise provided in divisions (B)(2) 32
+and (3) of this section, the charitable law fund shall be used 33
+insofar as its moneys are available for the expenses of the 34
+charitable law section of the office of the attorney general. 35
+(2) All annual license fees that are received by the 36
+attorney general under section 2915.08, 2915.081, or 2915.082 of 37
+the Revised Code, all registration fees received by the attorney 38
+general under section 2915.17 of the Revised Code, and all 39
+filing fees received by the attorney general under divisions (F) 40
+and (G) of section 2915.02 of the Revised Code, that are 41
+credited to the fund shall be used by the attorney general, or 42
+any law enforcement agency in cooperation with the attorney 43
+general, for the purposes specified in division (H) of section 44
+2915.10 of the Revised Code and to administer and enforce 45
+Chapter 2915. of the Revised Code. 46
+
+Sub. H. B. No. 476 Page 3
+As Concurred by the House
+(3) All fees received by the attorney general under 47
+section 2915.15 of the Revised Code that are credited to the 48
+fund shall be used for the purposes specified in that section. 49
+(C) The expenses of the charitable law section in excess 50
+of moneys available in the charitable law fund shall be paid out 51
+of regular appropriations to the office of the attorney general. 52
+Sec. 109.572. (A)(1) Upon receipt of a request pursuant to 53
+section 121.08, 3301.32, 3301.541, or 3319.39 of the Revised 54
+Code, a completed form prescribed pursuant to division (C)(1) of 55
+this section, and a set of fingerprint impressions obtained in 56
+the manner described in division (C)(2) of this section, the 57
+superintendent of the bureau of criminal identification and 58
+investigation shall conduct a criminal records check in the 59
+manner described in division (B) of this section to determine 60
+whether any information exists that indicates that the person 61
+who is the subject of the request previously has been convicted 62
+of or pleaded guilty to any of the following: 63
+(a) A violation of section 2903.01, 2903.02, 2903.03, 64
+2903.04, 2903.041, 2903.06, 2903.08, 2903.11, 2903.12, 2903.13, 65
+2903.16, 2903.21, 2903.34, 2905.01, 2905.02, 2905.05, 2905.11, 66
+2905.32, 2907.02, 2907.03, 2907.04, 2907.05, 2907.06, 2907.07, 67
+2907.08, 2907.09, 2907.19, 2907.21, 2907.22, 2907.23, 2907.25, 68
+2907.31, 2907.32, 2907.321, 2907.322, 2907.323, 2911.01, 69
+2911.02, 2911.11, 2911.12, 2919.12, 2919.22, 2919.24, 2919.25, 70
+2923.12, 2923.13, 2923.161, 2923.17, 2923.21, 2923.42, 2925.02, 71
+2925.03, 2925.04, 2925.041, 2925.05, 2925.06, 2925.13, 2925.22, 72
+2925.23, 2925.24, 2925.31, 2925.32, 2925.36, 2925.37, or 3716.11 73
+of the Revised Code, felonious sexual penetration in violation 74
+of former section 2907.12 of the Revised Code, a violation of 75
+section 2905.04 of the Revised Code as it existed prior to July 76
+
+Sub. H. B. No. 476 Page 4
+As Concurred by the House
+1, 1996, a violation of section 2919.23 of the Revised Code that 77
+would have been a violation of section 2905.04 of the Revised 78
+Code as it existed prior to July 1, 1996, had the violation been 79
+committed prior to that date, or a violation of section 2925.11 80
+of the Revised Code that is not a minor drug possession offense; 81
+(b) A violation of an existing or former law of this 82
+state, any other state, or the United States that is 83
+substantially equivalent to any of the offenses listed in 84
+division (A)(1)(a) of this section; 85
+(c) If the request is made pursuant to section 3319.39 of 86
+the Revised Code for an applicant who is a teacher, any offense 87
+specified under section 9.79 of the Revised Code or in section 88
+3319.31 of the Revised Code. 89
+(2) On receipt of a request pursuant to section 3712.09 or 90
+3721.121 of the Revised Code, a completed form prescribed 91
+pursuant to division (C)(1) of this section, and a set of 92
+fingerprint impressions obtained in the manner described in 93
+division (C)(2) of this section, the superintendent of the 94
+bureau of criminal identification and investigation shall 95
+conduct a criminal records check with respect to any person who 96
+has applied for employment in a position for which a criminal 97
+records check is required by those sections. The superintendent 98
+shall conduct the criminal records check in the manner described 99
+in division (B) of this section to determine whether any 100
+information exists that indicates that the person who is the 101
+subject of the request previously has been convicted of or 102
+pleaded guilty to any of the following: 103
+(a) A violation of section 2903.01, 2903.02, 2903.03, 104
+2903.04, 2903.11, 2903.12, 2903.13, 2903.16, 2903.21, 2903.34, 105
+2905.01, 2905.02, 2905.11, 2905.12, 2907.02, 2907.03, 2907.05, 106
+
+Sub. H. B. No. 476 Page 5
+As Concurred by the House
+2907.06, 2907.07, 2907.08, 2907.09, 2907.12, 2907.25, 2907.31, 107
+2907.32, 2907.321, 2907.322, 2907.323, 2911.01, 2911.02, 108
+2911.11, 2911.12, 2911.13, 2913.02, 2913.03, 2913.04, 2913.11, 109
+2913.21, 2913.31, 2913.40, 2913.43, 2913.47, 2913.51, 2919.25, 110
+2921.36, 2923.12, 2923.13, 2923.161, 2925.02, 2925.03, 2925.11, 111
+2925.13, 2925.22, 2925.23, or 3716.11 of the Revised Code; 112
+(b) An existing or former law of this state, any other 113
+state, or the United States that is substantially equivalent to 114
+any of the offenses listed in division (A)(2)(a) of this 115
+section. 116
+(3) On receipt of a request pursuant to section 173.27, 117
+173.38, 173.381, 3740.11, 5119.34, 5164.34, 5164.341, 5164.342, 118
+5123.081, or 5123.169 of the Revised Code, a completed form 119
+prescribed pursuant to division (C)(1) of this section, and a 120
+set of fingerprint impressions obtained in the manner described 121
+in division (C)(2) of this section, the superintendent of the 122
+bureau of criminal identification and investigation shall 123
+conduct a criminal records check of the person for whom the 124
+request is made. The superintendent shall conduct the criminal 125
+records check in the manner described in division (B) of this 126
+section to determine whether any information exists that 127
+indicates that the person who is the subject of the request 128
+previously has been convicted of, has pleaded guilty to, or 129
+(except in the case of a request pursuant to section 5164.34, 130
+5164.341, or 5164.342 of the Revised Code) has been found 131
+eligible for intervention in lieu of conviction for any of the 132
+following, regardless of the date of the conviction, the date of 133
+entry of the guilty plea, or (except in the case of a request 134
+pursuant to section 5164.34, 5164.341, or 5164.342 of the 135
+Revised Code) the date the person was found eligible for 136
+intervention in lieu of conviction: 137
+
+Sub. H. B. No. 476 Page 6
+As Concurred by the House
+(a) A violation of section 959.13, 959.131, 2903.01, 138
+2903.02, 2903.03, 2903.04, 2903.041, 2903.11, 2903.12, 2903.13, 139
+2903.15, 2903.16, 2903.21, 2903.211, 2903.22, 2903.34, 2903.341, 140
+2905.01, 2905.02, 2905.05, 2905.11, 2905.12, 2905.32, 2905.33, 141
+2907.02, 2907.03, 2907.04, 2907.05, 2907.06, 2907.07, 2907.08, 142
+2907.09, 2907.21, 2907.22, 2907.23, 2907.24, 2907.25, 2907.31, 143
+2907.32, 2907.321, 2907.322, 2907.323, 2907.33, 2909.02, 144
+2909.03, 2909.04, 2909.22, 2909.23, 2909.24, 2911.01, 2911.02, 145
+2911.11, 2911.12, 2911.13, 2913.02, 2913.03, 2913.04, 2913.05, 146
+2913.11, 2913.21, 2913.31, 2913.32, 2913.40, 2913.41, 2913.42, 147
+2913.43, 2913.44, 2913.441, 2913.45, 2913.46, 2913.47, 2913.48, 148
+2913.49, 2913.51, 2917.01, 2917.02, 2917.03, 2917.31, 2919.12, 149
+2919.121, 2919.123, 2919.124, 2919.22, 2919.23, 2919.24, 150
+2919.25, 2921.03, 2921.11, 2921.12, 2921.13, 2921.21, 2921.24, 151
+2921.32, 2921.321, 2921.34, 2921.35, 2921.36, 2921.51, 2923.12, 152
+2923.122, 2923.123, 2923.13, 2923.161, 2923.162, 2923.21, 153
+2923.32, 2923.42, 2925.02, 2925.03, 2925.04, 2925.041, 2925.05, 154
+2925.06, 2925.09, 2925.11, 2925.13, 2925.14, 2925.22, 2925.23, 155
+2925.24, 2925.36, 2925.55, 2925.56, 2927.12, or 3716.11 of the 156
+Revised Code; 157
+(b) Felonious sexual penetration in violation of former 158
+section 2907.12 of the Revised Code; 159
+(c) A violation of section 2905.04 of the Revised Code as 160
+it existed prior to July 1, 1996; 161
+(d) A violation of section 2923.01, 2923.02, or 2923.03 of 162
+the Revised Code when the underlying offense that is the object 163
+of the conspiracy, attempt, or complicity is one of the offenses 164
+listed in divisions (A)(3)(a) to (c) of this section; 165
+(e) A violation of an existing or former municipal 166
+ordinance or law of this state, any other state, or the United 167
+
+Sub. H. B. No. 476 Page 7
+As Concurred by the House
+States that is substantially equivalent to any of the offenses 168
+listed in divisions (A)(3)(a) to (d) of this section. 169
+(4) On receipt of a request pursuant to section 2151.86, 170
+2151.904, or 5103.053 of the Revised Code, a completed form 171
+prescribed pursuant to division (C)(1) of this section, and a 172
+set of fingerprint impressions obtained in the manner described 173
+in division (C)(2) of this section, the superintendent of the 174
+bureau of criminal identification and investigation shall 175
+conduct a criminal records check in the manner described in 176
+division (B) of this section to determine whether any 177
+information exists that indicates that the person who is the 178
+subject of the request previously has been convicted of or 179
+pleaded guilty to any of the following: 180
+(a) A violation of section 959.13, 2151.421, 2903.01, 181
+2903.02, 2903.03, 2903.04, 2903.041, 2903.06, 2903.08, 2903.11, 182
+2903.12, 2903.13, 2903.15, 2903.16, 2903.21, 2903.211, 2903.22, 183
+2903.32, 2903.34, 2905.01, 2905.02, 2905.05, 2905.32, 2907.02, 184
+2907.03, 2907.04, 2907.05, 2907.06, 2907.07, 2907.08, 2907.09, 185
+2907.19, 2907.21, 2907.22, 2907.23, 2907.25, 2907.31, 2907.32, 186
+2907.321, 2907.322, 2907.323, 2909.02, 2909.03, 2909.22, 187
+2909.23, 2909.24, 2911.01, 2911.02, 2911.11, 2911.12, 2913.49, 188
+2917.01, 2917.02, 2919.12, 2919.22, 2919.24, 2919.25, 2923.12, 189
+2923.13, 2923.161, 2923.17, 2923.21, 2925.02, 2925.03, 2925.04, 190
+2925.041, 2925.05, 2925.06, 2925.13, 2925.22, 2925.23, 2925.24, 191
+2925.31, 2925.32, 2925.36, 2925.37, 2927.12, or 3716.11 of the 192
+Revised Code, a violation of section 2905.04 of the Revised Code 193
+as it existed prior to July 1, 1996, a violation of section 194
+2919.23 of the Revised Code that would have been a violation of 195
+section 2905.04 of the Revised Code as it existed prior to July 196
+1, 1996, had the violation been committed prior to that date, a 197
+violation of section 2925.11 of the Revised Code that is not a 198
+
+Sub. H. B. No. 476 Page 8
+As Concurred by the House
+minor drug possession offense, two or more OVI or OVUAC 199
+violations committed within the three years immediately 200
+preceding the submission of the application or petition that is 201
+the basis of the request, or felonious sexual penetration in 202
+violation of former section 2907.12 of the Revised Code, or a 203
+violation of Chapter 2919. of the Revised Code that is a felony; 204
+(b) A violation of an existing or former law of this 205
+state, any other state, or the United States that is 206
+substantially equivalent to any of the offenses listed in 207
+division (A)(4)(a) of this section. 208
+(5) Upon receipt of a request pursuant to section 5104.013 209
+of the Revised Code, a completed form prescribed pursuant to 210
+division (C)(1) of this section, and a set of fingerprint 211
+impressions obtained in the manner described in division (C)(2) 212
+of this section, the superintendent of the bureau of criminal 213
+identification and investigation shall conduct a criminal 214
+records check in the manner described in division (B) of this 215
+section to determine whether any information exists that 216
+indicates that the person who is the subject of the request has 217
+been convicted of or pleaded guilty to any of the following: 218
+(a) A violation of section 2151.421, 2903.01, 2903.02, 219
+2903.03, 2903.04, 2903.11, 2903.12, 2903.13, 2903.16, 2903.21, 220
+2903.22, 2903.34, 2905.01, 2905.02, 2905.05, 2905.11, 2905.32, 221
+2907.02, 2907.03, 2907.04, 2907.05, 2907.06, 2907.07, 2907.08, 222
+2907.09, 2907.19, 2907.21, 2907.22, 2907.23, 2907.24, 2907.25, 223
+2907.31, 2907.32, 2907.321, 2907.322, 2907.323, 2909.02, 224
+2909.03, 2909.04, 2909.05, 2911.01, 2911.02, 2911.11, 2911.12, 225
+2913.02, 2913.03, 2913.04, 2913.041, 2913.05, 2913.06, 2913.11, 226
+2913.21, 2913.31, 2913.32, 2913.33, 2913.34, 2913.40, 2913.41, 227
+2913.42, 2913.43, 2913.44, 2913.441, 2913.45, 2913.46, 2913.47, 228
+
+Sub. H. B. No. 476 Page 9
+As Concurred by the House
+2913.48, 2913.49, 2917.01, 2917.02, 2917.03, 2917.31, 2919.12, 229
+2919.22, 2919.224, 2919.225, 2919.24, 2919.25, 2921.03, 2921.11, 230
+2921.13, 2921.14, 2921.34, 2921.35, 2923.01, 2923.12, 2923.13, 231
+2923.161, 2925.02, 2925.03, 2925.04, 2925.05, 2925.06, or 232
+3716.11 of the Revised Code, felonious sexual penetration in 233
+violation of former section 2907.12 of the Revised Code, a 234
+violation of section 2905.04 of the Revised Code as it existed 235
+prior to July 1, 1996, a violation of section 2919.23 of the 236
+Revised Code that would have been a violation of section 2905.04 237
+of the Revised Code as it existed prior to July 1, 1996, had the 238
+violation been committed prior to that date, a violation of 239
+section 2925.11 of the Revised Code that is not a minor drug 240
+possession offense, a violation of section 2923.02 or 2923.03 of 241
+the Revised Code that relates to a crime specified in this 242
+division, or a second violation of section 4511.19 of the 243
+Revised Code within five years of the date of application for 244
+licensure or certification. 245
+(b) A violation of an existing or former law of this 246
+state, any other state, or the United States that is 247
+substantially equivalent to any of the offenses or violations 248
+described in division (A)(5)(a) of this section. 249
+(6) Upon receipt of a request pursuant to section 5153.111 250
+of the Revised Code, a completed form prescribed pursuant to 251
+division (C)(1) of this section, and a set of fingerprint 252
+impressions obtained in the manner described in division (C)(2) 253
+of this section, the superintendent of the bureau of criminal 254
+identification and investigation shall conduct a criminal 255
+records check in the manner described in division (B) of this 256
+section to determine whether any information exists that 257
+indicates that the person who is the subject of the request 258
+previously has been convicted of or pleaded guilty to any of the 259
+
+Sub. H. B. No. 476 Page 10
+As Concurred by the House
+following: 260
+(a) A violation of section 2903.01, 2903.02, 2903.03, 261
+2903.04, 2903.11, 2903.12, 2903.13, 2903.16, 2903.21, 2903.34, 262
+2905.01, 2905.02, 2905.05, 2907.02, 2907.03, 2907.04, 2907.05, 263
+2907.06, 2907.07, 2907.08, 2907.09, 2907.21, 2907.22, 2907.23, 264
+2907.25, 2907.31, 2907.32, 2907.321, 2907.322, 2907.323, 265
+2909.02, 2909.03, 2911.01, 2911.02, 2911.11, 2911.12, 2919.12, 266
+2919.22, 2919.24, 2919.25, 2923.12, 2923.13, 2923.161, 2925.02, 267
+2925.03, 2925.04, 2925.05, 2925.06, or 3716.11 of the Revised 268
+Code, felonious sexual penetration in violation of former 269
+section 2907.12 of the Revised Code, a violation of section 270
+2905.04 of the Revised Code as it existed prior to July 1, 1996, 271
+a violation of section 2919.23 of the Revised Code that would 272
+have been a violation of section 2905.04 of the Revised Code as 273
+it existed prior to July 1, 1996, had the violation been 274
+committed prior to that date, or a violation of section 2925.11 275
+of the Revised Code that is not a minor drug possession offense; 276
+(b) A violation of an existing or former law of this 277
+state, any other state, or the United States that is 278
+substantially equivalent to any of the offenses listed in 279
+division (A)(6)(a) of this section. 280
+(7) On receipt of a request for a criminal records check 281
+from an individual pursuant to section 4749.03 or 4749.06 of the 282
+Revised Code, accompanied by a completed copy of the form 283
+prescribed in division (C)(1) of this section and a set of 284
+fingerprint impressions obtained in a manner described in 285
+division (C)(2) of this section, the superintendent of the 286
+bureau of criminal identification and investigation shall 287
+conduct a criminal records check in the manner described in 288
+division (B) of this section to determine whether any 289
+
+Sub. H. B. No. 476 Page 11
+As Concurred by the House
+information exists indicating that the person who is the subject 290
+of the request has been convicted of or pleaded guilty to any 291
+criminal offense in this state or in any other state. If the 292
+individual indicates that a firearm will be carried in the 293
+course of business, the superintendent shall require information 294
+from the federal bureau of investigation as described in 295
+division (B)(2) of this section. Subject to division (F) of this 296
+section, the superintendent shall report the findings of the 297
+criminal records check and any information the federal bureau of 298
+investigation provides to the director of public safety. 299
+(8) On receipt of a request pursuant to section 1321.37, 300
+1321.53, or 4763.05 of the Revised Code, a completed form 301
+prescribed pursuant to division (C)(1) of this section, and a 302
+set of fingerprint impressions obtained in the manner described 303
+in division (C)(2) of this section, the superintendent of the 304
+bureau of criminal identification and investigation shall 305
+conduct a criminal records check with respect to any person who 306
+has applied for a license, permit, or certification from the 307
+department of commerce or a division in the department. The 308
+superintendent shall conduct the criminal records check in the 309
+manner described in division (B) of this section to determine 310
+whether any information exists that indicates that the person 311
+who is the subject of the request previously has been convicted 312
+of or pleaded guilty to any criminal offense in this state, any 313
+other state, or the United States. 314
+(9) On receipt of a request for a criminal records check 315
+from the treasurer of state under section 113.041 of the Revised 316
+Code or from an individual under section 928.03, 4701.08, 317
+4715.101, 4717.061, 4725.121, 4725.501, 4729.071, 4729.53, 318
+4729.90, 4729.92, 4730.101, 4730.14, 4730.28, 4731.081, 4731.15, 319
+4731.171, 4731.222, 4731.281, 4731.531, 4732.091, 4734.202, 320
+
+Sub. H. B. No. 476 Page 12
+As Concurred by the House
+4740.061, 4741.10, 4747.051, 4751.20, 4751.201, 4751.21, 321
+4753.061, 4755.70, 4757.101, 4759.061, 4760.032, 4760.06, 322
+4761.051, 4762.031, 4762.06, 4774.031, 4774.06, 4776.021, 323
+4778.04, 4778.07, 4779.091, or 4783.04 of the Revised Code, 324
+accompanied by a completed form prescribed under division (C)(1) 325
+of this section and a set of fingerprint impressions obtained in 326
+the manner described in division (C)(2) of this section, the 327
+superintendent of the bureau of criminal identification and 328
+investigation shall conduct a criminal records check in the 329
+manner described in division (B) of this section to determine 330
+whether any information exists that indicates that the person 331
+who is the subject of the request has been convicted of or 332
+pleaded guilty to any criminal offense in this state or any 333
+other state. Subject to division (F) of this section, the 334
+superintendent shall send the results of a check requested under 335
+section 113.041 of the Revised Code to the treasurer of state 336
+and shall send the results of a check requested under any of the 337
+other listed sections to the licensing board specified by the 338
+individual in the request. 339
+(10) On receipt of a request pursuant to section 124.74, 340
+718.131, 1121.23, 1315.141, 1733.47, or 1761.26 of the Revised 341
+Code, a completed form prescribed pursuant to division (C)(1) of 342
+this section, and a set of fingerprint impressions obtained in 343
+the manner described in division (C)(2) of this section, the 344
+superintendent of the bureau of criminal identification and 345
+investigation shall conduct a criminal records check in the 346
+manner described in division (B) of this section to determine 347
+whether any information exists that indicates that the person 348
+who is the subject of the request previously has been convicted 349
+of or pleaded guilty to any criminal offense under any existing 350
+or former law of this state, any other state, or the United 351
+
+Sub. H. B. No. 476 Page 13
+As Concurred by the House
+States. 352
+(11) On receipt of a request for a criminal records check 353
+from an appointing or licensing authority under section 3772.07 354
+of the Revised Code, a completed form prescribed under division 355
+(C)(1) of this section, and a set of fingerprint impressions 356
+obtained in the manner prescribed in division (C)(2) of this 357
+section, the superintendent of the bureau of criminal 358
+identification and investigation shall conduct a criminal 359
+records check in the manner described in division (B) of this 360
+section to determine whether any information exists that 361
+indicates that the person who is the subject of the request 362
+previously has been convicted of or pleaded guilty or no contest 363
+to any offense under any existing or former law of this state, 364
+any other state, or the United States that makes the person 365
+ineligible for appointment or retention under section 3772.07 of 366
+the Revised Code or that is a disqualifying offense as defined 367
+in that section or substantially equivalent to a disqualifying 368
+offense, as applicable. 369
+(12) On receipt of a request pursuant to section 2151.33 370
+or 2151.412 of the Revised Code, a completed form prescribed 371
+pursuant to division (C)(1) of this section, and a set of 372
+fingerprint impressions obtained in the manner described in 373
+division (C)(2) of this section, the superintendent of the 374
+bureau of criminal identification and investigation shall 375
+conduct a criminal records check with respect to any person for 376
+whom a criminal records check is required under that section. 377
+The superintendent shall conduct the criminal records check in 378
+the manner described in division (B) of this section to 379
+determine whether any information exists that indicates that the 380
+person who is the subject of the request previously has been 381
+convicted of or pleaded guilty to any of the following: 382
+
+Sub. H. B. No. 476 Page 14
+As Concurred by the House
+(a) A violation of section 2903.01, 2903.02, 2903.03, 383
+2903.04, 2903.11, 2903.12, 2903.13, 2903.16, 2903.21, 2903.34, 384
+2905.01, 2905.02, 2905.11, 2905.12, 2907.02, 2907.03, 2907.05, 385
+2907.06, 2907.07, 2907.08, 2907.09, 2907.12, 2907.25, 2907.31, 386
+2907.32, 2907.321, 2907.322, 2907.323, 2911.01, 2911.02, 387
+2911.11, 2911.12, 2911.13, 2913.02, 2913.03, 2913.04, 2913.11, 388
+2913.21, 2913.31, 2913.40, 2913.43, 2913.47, 2913.51, 2919.25, 389
+2921.36, 2923.12, 2923.13, 2923.161, 2925.02, 2925.03, 2925.11, 390
+2925.13, 2925.22, 2925.23, or 3716.11 of the Revised Code; 391
+(b) An existing or former law of this state, any other 392
+state, or the United States that is substantially equivalent to 393
+any of the offenses listed in division (A)(12)(a) of this 394
+section. 395
+(13) On receipt of a request pursuant to section 3796.12 396
+of the Revised Code, a completed form prescribed pursuant to 397
+division (C)(1) of this section, and a set of fingerprint 398
+impressions obtained in a manner described in division (C)(2) of 399
+this section, the superintendent of the bureau of criminal 400
+identification and investigation shall conduct a criminal 401
+records check in the manner described in division (B) of this 402
+section to determine whether any information exists that 403
+indicates that the person who is the subject of the request 404
+previously has been convicted of or pleaded guilty to a 405
+disqualifying offense as specified in rules adopted under 406
+division (B)(2)(b) of section 3796.03 of the Revised Code if the 407
+person who is the subject of the request is an administrator or 408
+other person responsible for the daily operation of, or an owner 409
+or prospective owner, officer or prospective officer, or board 410
+member or prospective board member of, an entity seeking a 411
+license from the department of commerce under Chapter 3796. of 412
+the Revised Code. 413
+
+Sub. H. B. No. 476 Page 15
+As Concurred by the House
+(14) On receipt of a request required by section 3796.13 414
+of the Revised Code, a completed form prescribed pursuant to 415
+division (C)(1) of this section, and a set of fingerprint 416
+impressions obtained in a manner described in division (C)(2) of 417
+this section, the superintendent of the bureau of criminal 418
+identification and investigation shall conduct a criminal 419
+records check in the manner described in division (B) of this 420
+section to determine whether any information exists that 421
+indicates that the person who is the subject of the request 422
+previously has been convicted of or pleaded guilty to a 423
+disqualifying offense as specified in rules adopted under 424
+section 9.79 and division (B) of section 3796.03 of the Revised 425
+Code if the person who is the subject of the request is seeking 426
+employment with an entity licensed by the department of commerce 427
+under Chapter 3796. of the Revised Code. 428
+(15) On receipt of a request pursuant to section 4768.06 429
+of the Revised Code, a completed form prescribed under division 430
+(C)(1) of this section, and a set of fingerprint impressions 431
+obtained in the manner described in division (C)(2) of this 432
+section, the superintendent of the bureau of criminal 433
+identification and investigation shall conduct a criminal 434
+records check in the manner described in division (B) of this 435
+section to determine whether any information exists indicating 436
+that the person who is the subject of the request has been 437
+convicted of or pleaded guilty to any criminal offense in this 438
+state or in any other state. 439
+(16) On receipt of a request pursuant to division (B) of 440
+section 4764.07 or division (A) of section 4735.143 of the 441
+Revised Code, a completed form prescribed under division (C)(1) 442
+of this section, and a set of fingerprint impressions obtained 443
+in the manner described in division (C)(2) of this section, the 444
+
+Sub. H. B. No. 476 Page 16
+As Concurred by the House
+superintendent of the bureau of criminal identification and 445
+investigation shall conduct a criminal records check in the 446
+manner described in division (B) of this section to determine 447
+whether any information exists indicating that the person who is 448
+the subject of the request has been convicted of or pleaded 449
+guilty to any criminal offense in any state or the United 450
+States. 451
+(17) On receipt of a request for a criminal records check 452
+under section 147.022 of the Revised Code, a completed form 453
+prescribed under division (C)(1) of this section, and a set of 454
+fingerprint impressions obtained in the manner prescribed in 455
+division (C)(2) of this section, the superintendent of the 456
+bureau of criminal identification and investigation shall 457
+conduct a criminal records check in the manner described in 458
+division (B) of this section to determine whether any 459
+information exists that indicates that the person who is the 460
+subject of the request previously has been convicted of or 461
+pleaded guilty or no contest to any criminal offense under any 462
+existing or former law of this state, any other state, or the 463
+United States. 464
+(18) Upon receipt of a request pursuant to division (F) or 465
+(G) of section 2915.081 or division (E) of section 2915.082 of 466
+the Revised Code, a completed form prescribed under division (C) 467
+(1) of this section, and a set of fingerprint impressions 468
+obtained in the manner described in division (C)(2) of this 469
+section, the superintendent of the bureau of criminal 470
+identification and investigation shall conduct a criminal 471
+records check in the manner described in division (B) of this 472
+section to determine whether any information exists indicating 473
+that the person who is the subject of the request has been 474
+convicted of or pleaded guilty or no contest to any offense that 475
+
+Sub. H. B. No. 476 Page 17
+As Concurred by the House
+is a violation of Chapter 2915. of the Revised Code or to any 476
+offense under any existing or former law of this state, any 477
+other state, or the United States that is substantially 478
+equivalent to such an offense. 479
+(19) On receipt of a request pursuant to section 3775.03 480
+of the Revised Code, a completed form prescribed under division 481
+(C)(1) of this section, and a set of fingerprint impressions 482
+obtained in the manner described in division (C)(2) of this 483
+section, the superintendent of the bureau of criminal 484
+identification and investigation shall conduct a criminal 485
+records check in the manner described in division (B) of this 486
+section and shall request information from the federal bureau of 487
+investigation to determine whether any information exists 488
+indicating that the person who is the subject of the request has 489
+been convicted of any offense under any existing or former law 490
+of this state, any other state, or the United States that is a 491
+disqualifying offense as defined in section 3772.07 of the 492
+Revised Code. 493
+(B) Subject to division (F) of this section, the 494
+superintendent shall conduct any criminal records check to be 495
+conducted under this section as follows: 496
+(1) The superintendent shall review or cause to be 497
+reviewed any relevant information gathered and compiled by the 498
+bureau under division (A) of section 109.57 of the Revised Code 499
+that relates to the person who is the subject of the criminal 500
+records check, including, if the criminal records check was 501
+requested under section 113.041, 121.08, 124.74, 173.27, 173.38, 502
+173.381, 718.131, 928.03, 1121.23, 1315.141, 1321.37, 1321.53, 503
+1733.47, 1761.26, 2151.86, 3301.32, 3301.541, 3319.39, 3740.11, 504
+3712.09, 3721.121, 3772.07, 3775.03, 3796.12, 3796.13, 4729.071, 505
+
+Sub. H. B. No. 476 Page 18
+As Concurred by the House
+4729.53, 4729.90, 4729.92, 4749.03, 4749.06, 4763.05, 4764.07, 506
+4768.06, 5103.053, 5104.013, 5164.34, 5164.341, 5164.342, 507
+5123.081, 5123.169, or 5153.111 of the Revised Code, any 508
+relevant information contained in records that have been sealed 509
+under section 2953.32 of the Revised Code; 510
+(2) If the request received by the superintendent asks for 511
+information from the federal bureau of investigation, the 512
+superintendent shall request from the federal bureau of 513
+investigation any information it has with respect to the person 514
+who is the subject of the criminal records check, including 515
+fingerprint-based checks of national crime information databases 516
+as described in 42 U.S.C. 671 if the request is made pursuant to 517
+section 2151.86, 5103.053, or 5104.013 of the Revised Code or if 518
+any other Revised Code section requires fingerprint-based checks 519
+of that nature, and shall review or cause to be reviewed any 520
+information the superintendent receives from that bureau. If a 521
+request under section 3319.39 of the Revised Code asks only for 522
+information from the federal bureau of investigation, the 523
+superintendent shall not conduct the review prescribed by 524
+division (B)(1) of this section. 525
+(3) The superintendent or the superintendent's designee 526
+may request criminal history records from other states or the 527
+federal government pursuant to the national crime prevention and 528
+privacy compact set forth in section 109.571 of the Revised 529
+Code. 530
+(4) The superintendent shall include in the results of the 531
+criminal records check a list or description of the offenses 532
+listed or described in the relevant provision of division (A) of 533
+this section. The superintendent shall exclude from the results 534
+any information the dissemination of which is prohibited by 535
+
+Sub. H. B. No. 476 Page 19
+As Concurred by the House
+federal law. 536
+(5) The superintendent shall send the results of the 537
+criminal records check to the person to whom it is to be sent 538
+not later than the following number of days after the date the 539
+superintendent receives the request for the criminal records 540
+check, the completed form prescribed under division (C)(1) of 541
+this section, and the set of fingerprint impressions obtained in 542
+the manner described in division (C)(2) of this section: 543
+(a) If the superintendent is required by division (A) of 544
+this section (other than division (A)(3) of this section) to 545
+conduct the criminal records check, thirty; 546
+(b) If the superintendent is required by division (A)(3) 547
+of this section to conduct the criminal records check, sixty. 548
+(C)(1) The superintendent shall prescribe a form to obtain 549
+the information necessary to conduct a criminal records check 550
+from any person for whom a criminal records check is to be 551
+conducted under this section. The form that the superintendent 552
+prescribes pursuant to this division may be in a tangible 553
+format, in an electronic format, or in both tangible and 554
+electronic formats. 555
+(2) The superintendent shall prescribe standard impression 556
+sheets to obtain the fingerprint impressions of any person for 557
+whom a criminal records check is to be conducted under this 558
+section. Any person for whom a records check is to be conducted 559
+under this section shall obtain the fingerprint impressions at a 560
+county sheriff's office, municipal police department, or any 561
+other entity with the ability to make fingerprint impressions on 562
+the standard impression sheets prescribed by the superintendent. 563
+The office, department, or entity may charge the person a 564
+
+Sub. H. B. No. 476 Page 20
+As Concurred by the House
+reasonable fee for making the impressions. The standard 565
+impression sheets the superintendent prescribes pursuant to this 566
+division may be in a tangible format, in an electronic format, 567
+or in both tangible and electronic formats. 568
+(3) Subject to division (D) of this section, the 569
+superintendent shall prescribe and charge a reasonable fee for 570
+providing a criminal records check under this section. The 571
+person requesting the criminal records check shall pay the fee 572
+prescribed pursuant to this division. In the case of a request 573
+under section 1121.23, 1155.03, 1163.05, 1315.141, 1733.47, 574
+1761.26, 2151.33, 2151.412, or 5164.34 of the Revised Code, the 575
+fee shall be paid in the manner specified in that section. 576
+(4) The superintendent of the bureau of criminal 577
+identification and investigation may prescribe methods of 578
+forwarding fingerprint impressions and information necessary to 579
+conduct a criminal records check, which methods shall include, 580
+but not be limited to, an electronic method. 581
+(D) The results of a criminal records check conducted 582
+under this section, other than a criminal records check 583
+specified in division (A)(7) of this section, are valid for the 584
+person who is the subject of the criminal records check for a 585
+period of one year from the date upon which the superintendent 586
+completes the criminal records check. If during that period the 587
+superintendent receives another request for a criminal records 588
+check to be conducted under this section for that person, the 589
+superintendent shall provide the results from the previous 590
+criminal records check of the person at a lower fee than the fee 591
+prescribed for the initial criminal records check. 592
+(E) When the superintendent receives a request for 593
+information from a registered private provider, the 594
+
+Sub. H. B. No. 476 Page 21
+As Concurred by the House
+superintendent shall proceed as if the request was received from 595
+a school district board of education under section 3319.39 of 596
+the Revised Code. The superintendent shall apply division (A)(1) 597
+(c) of this section to any such request for an applicant who is 598
+a teacher. 599
+(F)(1) Subject to division (F)(2) of this section, all 600
+information regarding the results of a criminal records check 601
+conducted under this section that the superintendent reports or 602
+sends under division (A)(7) or (9) of this section to the 603
+director of public safety, the treasurer of state, or the 604
+person, board, or entity that made the request for the criminal 605
+records check shall relate to the conviction of the subject 606
+person, or the subject person's plea of guilty to, a criminal 607
+offense. 608
+(2) Division (F)(1) of this section does not limit, 609
+restrict, or preclude the superintendent's release of 610
+information that relates to the arrest of a person who is 611
+eighteen years of age or older, to an adjudication of a child as 612
+a delinquent child, or to a criminal conviction of a person 613
+under eighteen years of age in circumstances in which a release 614
+of that nature is authorized under division (E)(2), (3), or (4) 615
+of section 109.57 of the Revised Code pursuant to a rule adopted 616
+under division (E)(1) of that section. 617
+(G) As used in this section: 618
+(1) "Criminal records check" means any criminal records 619
+check conducted by the superintendent of the bureau of criminal 620
+identification and investigation in accordance with division (B) 621
+of this section. 622
+(2) "Minor drug possession offense" has the same meaning 623
+
+Sub. H. B. No. 476 Page 22
+As Concurred by the House
+as in section 2925.01 of the Revised Code. 624
+(3) "OVI or OVUAC violation" means a violation of section 625
+4511.19 of the Revised Code or a violation of an existing or 626
+former law of this state, any other state, or the United States 627
+that is substantially equivalent to section 4511.19 of the 628
+Revised Code. 629
+(4) "Registered private provider" means a nonpublic school 630
+or entity registered with the department of education and 631
+workforce under section 3310.41 of the Revised Code to 632
+participate in the autism scholarship program or section 3310.58 633
+of the Revised Code to participate in the Jon Peterson special 634
+needs scholarship program. 635
+Sec. 2915.01. As used in this chapter: 636
+(A) "Bookmaking" means the business of receiving or paying 637
+off bets. 638
+(B) "Bet" means the hazarding of anything of value upon 639
+the result of an event, undertaking, or contingency, but does 640
+not include a bona fide business risk. 641
+(C) "Scheme of chance" means a slot machine unless 642
+authorized under Chapter 3772. of the Revised Code, lottery 643
+unless authorized under Chapter 3770. of the Revised Code, 644
+numbers game, pool conducted for profit, or other scheme in 645
+which a participant gives a valuable consideration for a chance 646
+to win a prize, but does not include bingo, a skill-based 647
+amusement machine, or a pool not conducted for profit. "Scheme 648
+of chance" includes the use of an electronic device to reveal 649
+the results of a game entry if valuable consideration is paid, 650
+directly or indirectly, for a chance to win a prize. Valuable 651
+consideration is deemed to be paid for a chance to win a prize 652
+
+Sub. H. B. No. 476 Page 23
+As Concurred by the House
+in the following instances: 653
+(1) Less than fifty per cent of the goods or services sold 654
+by a scheme of chance operator in exchange for game entries are 655
+used or redeemed by participants at any one location; 656
+(2) Less than fifty per cent of participants who purchase 657
+goods or services at any one location do not accept, use, or 658
+redeem the goods or services sold or purportedly sold; 659
+(3) More than fifty per cent of prizes at any one location 660
+are revealed to participants through an electronic device 661
+simulating a game of chance or a "casino game" as defined in 662
+section 3772.01 of the Revised Code; 663
+(4) The good or service sold by a scheme of chance 664
+operator in exchange for a game entry cannot be used or redeemed 665
+in the manner advertised; 666
+(5) A participant pays more than fair market value for 667
+goods or services offered by a scheme of chance operator in 668
+order to receive one or more game entries; 669
+(6) A participant may use the electronic device to 670
+purchase additional game entries; 671
+(7) A participant may purchase additional game entries by 672
+using points or credits won as prizes while using the electronic 673
+device; 674
+(8) A scheme of chance operator pays out in prize money 675
+more than twenty per cent of the gross revenue received at one 676
+location; or 677
+(9) A participant makes a purchase or exchange in order to 678
+obtain any good or service that may be used to facilitate play 679
+on the electronic device. 680
+
+Sub. H. B. No. 476 Page 24
+As Concurred by the House
+As used in this division, "electronic device" means a 681
+mechanical, video, digital, or electronic machine or device that 682
+is capable of displaying information on a screen or other 683
+mechanism and that is owned, leased, or otherwise possessed by 684
+any person conducting a scheme of chance, or by that person's 685
+partners, affiliates, subsidiaries, or contractors. "Electronic 686
+device" does not include an electronic instant bingo system or 687
+an online raffle platform. 688
+(D) "Game of chance" means poker, craps, roulette, or 689
+other game in which a player gives anything of value in the hope 690
+of gain, the outcome of which is determined largely by chance, 691
+but does not include bingo. 692
+(E) "Game of chance conducted for profit" means any game 693
+of chance designed to produce income for the person who conducts 694
+or operates the game of chance, but does not include bingo. 695
+(F) "Gambling device" means any of the following: 696
+(1) A book, totalizer, or other equipment for recording 697
+bets; 698
+(2) A ticket, token, or other device representing a 699
+chance, share, or interest in a scheme of chance or evidencing a 700
+bet; 701
+(3) A deck of cards, dice, gaming table, roulette wheel, 702
+slot machine, or other apparatus designed for use in connection 703
+with a game of chance; 704
+(4) Any equipment, device, apparatus, or paraphernalia 705
+specially designed for gambling purposes; 706
+(5) Bingo supplies sold or otherwise provided, or used, in 707
+violation of this chapter. 708
+
+Sub. H. B. No. 476 Page 25
+As Concurred by the House
+(G) "Gambling offense" means any of the following: 709
+(1) A violation of this chapter; 710
+(2) A violation of an existing or former municipal 711
+ordinance or law of this or any other state or the United States 712
+substantially equivalent to any provision of this chapter or a 713
+violation of section 2915.06 of the Revised Code as it existed 714
+prior to July 1, 1996; 715
+(3) An offense under an existing or former municipal 716
+ordinance or law of this or any other state or the United 717
+States, of which gambling is an element; 718
+(4) A conspiracy or attempt to commit, or complicity in 719
+committing, any offense under division (G)(1), (2), or (3) of 720
+this section. 721
+(H) Except as otherwise provided in this chapter, 722
+"charitable organization" means either of the following: 723
+(1) An organization that is exempt from federal income 724
+taxation under subsection 501(a) and described in subsection 725
+501(c)(3) of the Internal Revenue Code; 726
+(2) A volunteer rescue service organization, volunteer 727
+firefighter's organization, veteran's organization, fraternal 728
+organization, or sporting organization that is exempt from 729
+federal income taxation under subsection 501(c)(4), (c)(7), (c) 730
+(8), (c)(10), or (c)(19) of the Internal Revenue Code. 731
+To qualify as a "charitable organization," an organization 732
+shall have been in continuous existence as such in this state 733
+for a period of two years immediately preceding either the 734
+making of an application for a bingo license under section 735
+2915.08 of the Revised Code or the conducting of any game of 736
+
+Sub. H. B. No. 476 Page 26
+As Concurred by the House
+chance as provided in division (D) of section 2915.02 of the 737
+Revised Code. 738
+(I) "Religious organization" means any church, body of 739
+communicants, or group that is not organized or operated for 740
+profit and that gathers in common membership for regular worship 741
+and religious observances. 742
+(J) "Veteran's organization" means any individual post or 743
+state headquarters of a national veteran's association or an 744
+auxiliary unit of any individual post of a national veteran's 745
+association, which post, state headquarters, or auxiliary unit 746
+is incorporated as a nonprofit corporation and either has 747
+received a letter from the state headquarters of the national 748
+veteran's association indicating that the individual post or 749
+auxiliary unit is in good standing with the national veteran's 750
+association or has received a letter from the national veteran's 751
+association indicating that the state headquarters is in good 752
+standing with the national veteran's association. As used in 753
+this division, "national veteran's association" means any 754
+veteran's association that has been in continuous existence as 755
+such for a period of at least five years and either is 756
+incorporated by an act of the United States congress or has a 757
+national dues-paying membership of at least five thousand 758
+persons. 759
+(K) "Volunteer firefighter's organization" means any 760
+organization of volunteer firefighters, as defined in section 761
+146.01 of the Revised Code, that is organized and operated 762
+exclusively to provide financial support for a volunteer fire 763
+department or a volunteer fire company and that is recognized or 764
+ratified by a county, municipal corporation, or township, or 765
+district. 766
+
+Sub. H. B. No. 476 Page 27
+As Concurred by the House
+(L) "Fraternal organization" means any society, order, 767
+state headquarters, or association within this state, except a 768
+college or high school fraternity, that is not organized for 769
+profit, that is a branch, lodge, or chapter of a national or 770
+state organization, that exists exclusively for the common 771
+business or sodality of its members. 772
+(M) "Volunteer rescue service organization" means any 773
+organization of volunteers organized to function as an emergency 774
+medical service organization, as defined in section 4765.01 of 775
+the Revised Code. 776
+(N) "Charitable bingo game" means any bingo game described 777
+in division (O)(1) or (2) of this section that is conducted by a 778
+charitable organization that has obtained a license pursuant to 779
+section 2915.08 of the Revised Code and the proceeds of which 780
+are used for a charitable purpose. 781
+(O) "Bingo" means either of the following: 782
+(1) A game with all of the following characteristics: 783
+(a) The participants use bingo cards or sheets, including 784
+paper formats and electronic representation or image formats, 785
+that are divided into twenty-five spaces arranged in five 786
+horizontal and five vertical rows of spaces, with each space, 787
+except the central space, being designated by a combination of a 788
+letter and a number and with the central space being designated 789
+as a free space. 790
+(b) The participants cover the spaces on the bingo cards 791
+or sheets that correspond to combinations of letters and numbers 792
+that are announced by a bingo game operator. 793
+(c) A bingo game operator announces combinations of 794
+letters and numbers that appear on objects that a bingo game 795
+
+Sub. H. B. No. 476 Page 28
+As Concurred by the House
+operator selects by chance, either manually or mechanically, 796
+from a receptacle that contains seventy-five objects at the 797
+beginning of each game, each object marked by a different 798
+combination of a letter and a number that corresponds to one of 799
+the seventy-five possible combinations of a letter and a number 800
+that can appear on the bingo cards or sheets. 801
+(d) The winner of the bingo game includes any participant 802
+who properly announces during the interval between the 803
+announcements of letters and numbers as described in division 804
+(O)(1)(c) of this section, that a predetermined and preannounced 805
+pattern of spaces has been covered on a bingo card or sheet 806
+being used by the participant. 807
+(2) Instant bingo, electronic instant bingo, and raffles. 808
+(P) "Conduct" means to back, promote, organize, manage, 809
+carry on, sponsor, or prepare for the operation of bingo or a 810
+game of chance, a scheme of chance, or a sweepstakes. 811
+(Q) "Bingo game operator" means any person, except 812
+security personnel, who performs work or labor at the site of 813
+bingo, including, but not limited to, collecting money from 814
+participants, handing out bingo cards or sheets or objects to 815
+cover spaces on bingo cards or sheets, selecting from a 816
+receptacle the objects that contain the combination of letters 817
+and numbers that appear on bingo cards or sheets, calling out 818
+the combinations of letters and numbers, distributing prizes, 819
+selling or redeeming instant bingo tickets or cards, selling or 820
+redeeming electronic instant bingo tickets, credits, or 821
+vouchers, accessing an electronic instant bingo system other 822
+than as a participant, supervising the operation of a punch 823
+board, selling raffle tickets, selecting raffle tickets from a 824
+receptacle and announcing the winning numbers in a raffle, and 825
+
+Sub. H. B. No. 476 Page 29
+As Concurred by the House
+preparing, selling, and serving food or beverages. "Bingo game 826
+operator" does not include a either of the following: 827
+(1) A person who is installing, maintaining, updating, or 828
+repairing an electronic instant bingo system; 829
+(2) A distributor that is licensed under this chapter, 830
+that operates an online raffle platform, and that assists an 831
+entity described in division (A)(1) of section 2915.16 of the 832
+Revised Code in selling electronic representations of raffle 833
+tickets and randomly selecting winning ticket identifiers 834
+through the online raffle platform, as authorized under this 835
+chapter and under the rules of the attorney general. 836
+(R) "Participant" means any person who plays bingo. 837
+(S) "Bingo session" means a period that includes both of 838
+the following: 839
+(1) Not to exceed five continuous hours for the conduct of 840
+one or more games described in division (O)(1) of this section, 841
+instant bingo, and electronic instant bingo; 842
+(2) A period for the conduct of instant bingo and 843
+electronic instant bingo for not more than two hours before and 844
+not more than two hours after the period described in division 845
+(S)(1) of this section. 846
+(T) "Gross receipts" means all money or assets, including 847
+admission fees, that a person receives from bingo without the 848
+deduction of any amounts for prizes paid out or for the expenses 849
+of conducting bingo. "Gross receipts" does not include any money 850
+directly taken in from the sale of food or beverages by a 851
+charitable organization conducting bingo, or by a bona fide 852
+auxiliary unit or society of a charitable organization 853
+conducting bingo, provided all of the following apply: 854
+
+Sub. H. B. No. 476 Page 30
+As Concurred by the House
+(1) The auxiliary unit or society has been in existence as 855
+a bona fide auxiliary unit or society of the charitable 856
+organization for at least two years prior to conducting bingo. 857
+(2) The person who purchases the food or beverage receives 858
+nothing of value except the food or beverage and items 859
+customarily received with the purchase of that food or beverage. 860
+(3) The food and beverages are sold at customary and 861
+reasonable prices. 862
+(U) "Security personnel" includes any person who either is 863
+a sheriff, deputy sheriff, marshal, deputy marshal, township 864
+constable, or member of an organized police department of a 865
+municipal corporation or has successfully completed a peace 866
+officer's training course pursuant to sections 109.71 to 109.79 867
+of the Revised Code and who is hired to provide security for the 868
+premises on which bingo is conducted. 869
+(V) "Charitable purpose" means that the net profit of 870
+bingo, other than instant bingo or electronic instant bingo, is 871
+used by, or is given, donated, or otherwise transferred to, any 872
+of the following: 873
+(1) Any organization that is described in subsection 874
+509(a)(1), 509(a)(2), or 509(a)(3) of the Internal Revenue Code 875
+and is either a governmental unit or an organization that is tax 876
+exempt under subsection 501(a) and described in subsection 877
+501(c)(3) of the Internal Revenue Code; 878
+(2) A veteran's organization that is a post, chapter, or 879
+organization of veterans, or an auxiliary unit or society of, or 880
+a trust or foundation for, any such post, chapter, or 881
+organization organized in the United States or any of its 882
+possessions, at least seventy-five per cent of the members of 883
+
+Sub. H. B. No. 476 Page 31
+As Concurred by the House
+which are veterans and substantially all of the other members of 884
+which are individuals who are spouses, widows, or widowers of 885
+veterans, or such individuals, provided that no part of the net 886
+earnings of such post, chapter, or organization inures to the 887
+benefit of any private shareholder or individual, and further 888
+provided that the net profit is used by the post, chapter, or 889
+organization for the charitable purposes set forth in division 890
+(B)(12) of section 5739.02 of the Revised Code, is used for 891
+awarding scholarships to or for attendance at an institution 892
+mentioned in division (B)(12) of section 5739.02 of the Revised 893
+Code, is donated to a governmental agency, or is used for 894
+nonprofit youth activities, the purchase of United States or 895
+Ohio flags that are donated to schools, youth groups, or other 896
+bona fide nonprofit organizations, promotion of patriotism, or 897
+disaster relief; 898
+(3) A fraternal organization that has been in continuous 899
+existence in this state for fifteen years and that uses the net 900
+profit exclusively for religious, charitable, scientific, 901
+literary, or educational purposes, or for the prevention of 902
+cruelty to children or animals, if contributions for such use 903
+would qualify as a deductible charitable contribution under 904
+subsection 170 of the Internal Revenue Code; 905
+(4) A volunteer firefighter's organization that uses the 906
+net profit for the purposes set forth in division (K) of this 907
+section; 908
+(5) A sporting organization that uses the net profit 909
+exclusively for charitable activities that promote conservation, 910
+education, research, or opportunities for persons to engage in 911
+hunting, fishing, shooting, or trapping, provided that no part 912
+of the net profit inures to the benefit of any private 913
+
+Sub. H. B. No. 476 Page 32
+As Concurred by the House
+shareholder or individual. 914
+(W) "Internal Revenue Code" means the "Internal Revenue 915
+Code of 1986," 100 Stat. 2085, 26 U.S.C. 1, as now or hereafter 916
+amended. 917
+(X) "Youth athletic organization" means any organization, 918
+not organized for profit, that is organized and operated 919
+exclusively to provide financial support to, or to operate, 920
+athletic activities for persons who are twenty-one years of age 921
+or younger by means of sponsoring, organizing, operating, or 922
+contributing to the support of an athletic team, club, league, 923
+or association. 924
+(Y) "Youth athletic park organization" means any 925
+organization, not organized for profit, that satisfies both of 926
+the following: 927
+(1) It owns, operates, and maintains playing fields that 928
+satisfy both of the following: 929
+(a) The playing fields are used for athletic activities by 930
+one or more organizations, not organized for profit, each of 931
+which is organized and operated exclusively to provide financial 932
+support to, or to operate, athletic activities for persons who 933
+are eighteen years of age or younger by means of sponsoring, 934
+organizing, operating, or contributing to the support of an 935
+athletic team, club, league, or association. 936
+(b) The playing fields are not used for any profit-making 937
+activity at any time during the year. 938
+(2) It uses the proceeds of bingo it conducts exclusively 939
+for the operation, maintenance, and improvement of its playing 940
+fields of the type described in division (Y)(1) of this section. 941
+
+Sub. H. B. No. 476 Page 33
+As Concurred by the House
+(Z) "Bingo supplies" means bingo cards or sheets; instant 942
+bingo tickets or cards; electronic bingo aids; raffle tickets; 943
+punch boards; seal cards; instant bingo ticket dispensers; 944
+electronic instant bingo systems; online raffle platforms; and 945
+devices for selecting or displaying the combination of bingo 946
+letters and numbers or raffle tickets. Items that are "bingo 947
+supplies" are not gambling devices if sold or otherwise 948
+provided, and used, in accordance with this chapter. For 949
+purposes of this chapter, "bingo supplies" are not to be 950
+considered equipment used to conduct a bingo game. 951
+(AA) "Instant bingo" means a form of bingo that shall use 952
+folded or banded tickets or paper cards with perforated break- 953
+open tabs, a face of which is covered or otherwise hidden from 954
+view to conceal a number, letter, or symbol, or set of numbers, 955
+letters, or symbols, some of which have been designated in 956
+advance as prize winners, and may also include games in which 957
+some winners are determined by the random selection of one or 958
+more bingo numbers by the use of a seal card or bingo blower. 959
+"Instant bingo" also includes a punch board game. In all 960
+"instant bingo" the prize amount and structure shall be 961
+predetermined. "Instant bingo" does not include electronic 962
+instant bingo or any device that is activated by the insertion 963
+of a coin, currency, token, or an equivalent, and that contains 964
+as one of its components a video display monitor that is capable 965
+of displaying numbers, letters, symbols, or characters in 966
+winning or losing combinations. 967
+(BB) "Seal card" means a form of instant bingo that uses 968
+instant bingo tickets in conjunction with a board or placard 969
+that contains one or more seals that, when removed or opened, 970
+reveal predesignated winning numbers, letters, or symbols. 971
+
+Sub. H. B. No. 476 Page 34
+As Concurred by the House
+(CC) (CC)(1) "Raffle" means a form of bingo in which the 972
+one or more prizes are won by one or more persons who have 973
+purchased a raffle ticket. The A raffle is conducted by one of 974
+the following methods: 975
+(a) As a "traditional raffle," which means a raffle 976
+conducted by selling only physical tickets to participants and 977
+only in person, with each ticket containing a unique identifier, 978
+then determining one or more winners of the raffle are 979
+determined by drawing doing one of the following: 980
+(i) Drawing a ticket stub or other detachable section at 981
+random from a receptacle containing ticket stubs or detachable 982
+sections corresponding to all tickets sold for the raffle. 983
+"Raffle" ; 984
+(ii) For each ticket sold for the raffle, placing a token 985
+or other physical item that is printed with the ticket's unique 986
+identifier in a receptacle, with each token or other physical 987
+item being otherwise identical and with no other tokens or other 988
+physical items present in the receptacle, then selecting a token 989
+or other physical item at random from the receptacle, provided 990
+that the selection method used under this division does not 991
+mimic any other form of bingo gaming or any form of lottery 992
+gaming. 993
+(b) As a "hybrid raffle," which means a raffle conducted 994
+by selling physical tickets or electronic representations of 995
+tickets to participants, with each ticket containing a unique 996
+identifier, then determining one or more winners of the raffle 997
+in a manner permitted for a traditional raffle as described in 998
+division (CC)(1)(a) of this section; 999
+(c) As an "online raffle," which means a raffle conducted 1000
+
+Sub. H. B. No. 476 Page 35
+As Concurred by the House
+by selling physical tickets, electronic representations of 1001
+tickets, or both to participants by means of an online raffle 1002
+platform, with each ticket containing a unique identifier 1003
+assigned by the platform, then determining one or more winners 1004
+of the raffle by having the platform randomly select a unique 1005
+ticket identifier from all tickets sold for the raffle. "Online 1006
+raffle" does not include a hybrid raffle. 1007
+(2) "Online raffle platform" means an internet web site, 1008
+application, or electronic service used to sell tickets for an 1009
+online raffle and to determine one or more winners of the 1010
+raffle. 1011
+(3) "Raffle" does not include the drawing selection of a 1012
+ticket stub or other detachable section of a ticket purchased to 1013
+attend a professional sporting event if both of the following 1014
+apply: 1015
+(1) (a) The ticket stub or other detachable section ticket 1016
+identifier is used to select the winner of a free prize given 1017
+away at the professional sporting event; and 1018
+(2) (b) The cost of the ticket is the same as the cost of 1019
+a ticket to the professional sporting event on days when no free 1020
+prize is given away. 1021
+(DD) "Punch board" means a form of instant bingo that uses 1022
+a board containing a number of holes or receptacles of uniform 1023
+size in which are placed, mechanically and randomly, serially 1024
+numbered slips of paper that may be punched or drawn from the 1025
+hole or receptacle. A player may punch or draw the numbered 1026
+slips of paper from the holes or receptacles and obtain the 1027
+prize established for the game if the number drawn corresponds 1028
+to a winning number or, if the punch board includes the use of a 1029
+
+Sub. H. B. No. 476 Page 36
+As Concurred by the House
+seal card, a potential winning number. 1030
+(EE) "Gross profit" means gross receipts minus the amount 1031
+actually expended for the payment of prize awards. 1032
+(FF) "Net profit" means gross profit minus expenses. 1033
+(GG) "Expenses" means the reasonable amount of gross 1034
+profit actually expended for all of the following: 1035
+(1) The purchase or lease of bingo supplies; 1036
+(2) The annual license fee required under section 2915.08 1037
+of the Revised Code; 1038
+(3) Bank fees and service charges for a bingo session or 1039
+game account described in section 2915.10 of the Revised Code; 1040
+(4) Audits and accounting services; 1041
+(5) Safes; 1042
+(6) Cash registers; 1043
+(7) Hiring security personnel; 1044
+(8) Advertising bingo; 1045
+(9) Renting premises in which to conduct a bingo session; 1046
+(10) Tables and chairs; 1047
+(11) Expenses for maintaining and operating a charitable 1048
+organization's facilities, including, but not limited to, a post 1049
+home, club house, lounge, tavern, or canteen and any grounds 1050
+attached to the post home, club house, lounge, tavern, or 1051
+canteen; 1052
+(12) Payment of real property taxes and assessments that 1053
+are levied on a premises on which bingo is conducted; 1054
+
+Sub. H. B. No. 476 Page 37
+As Concurred by the House
+(13) Any other product or service directly related to the 1055
+conduct of bingo that is authorized in rules adopted by the 1056
+attorney general under division (F)(1) of section 2915.08 of the 1057
+Revised Code. 1058
+(HH) "Person" has the same meaning as in section 1.59 of 1059
+the Revised Code and includes any firm or any other legal 1060
+entity, however organized. 1061
+(II) "Revoke" means to void permanently all rights and 1062
+privileges of the holder of a license issued under section 1063
+2915.08, 2915.081, or 2915.082 of the Revised Code or a 1064
+charitable gaming license issued by another jurisdiction. 1065
+(JJ) "Suspend" means to interrupt temporarily all rights 1066
+and privileges of the holder of a license issued under section 1067
+2915.08, 2915.081, or 2915.082 of the Revised Code or a 1068
+charitable gaming license issued by another jurisdiction. 1069
+(KK) "Distributor" means any person who purchases or 1070
+obtains bingo supplies and who does either of the following: 1071
+(1) Sells, offers for sale, or otherwise provides or 1072
+offers to provide the bingo supplies to another person for use 1073
+in this state; 1074
+(2) Modifies, converts, adds to, or removes parts from the 1075
+bingo supplies to further their promotion or sale for use in 1076
+this state. 1077
+(LL) "Manufacturer" means any person who assembles 1078
+completed bingo supplies from raw materials, other items, or 1079
+subparts or who modifies, converts, adds to, or removes parts 1080
+from bingo supplies to further their promotion or sale. 1081
+(MM) "Gross annual revenues" means the annual gross 1082
+
+Sub. H. B. No. 476 Page 38
+As Concurred by the House
+receipts derived from the conduct of bingo described in division 1083
+(O)(1) of this section plus the annual net profit derived from 1084
+the conduct of bingo described in division (O)(2) of this 1085
+section. 1086
+(NN) "Instant bingo ticket dispenser" means a mechanical 1087
+device that dispenses an instant bingo ticket or card as the 1088
+sole item of value dispensed and that has the following 1089
+characteristics: 1090
+(1) It is activated upon the insertion of United States 1091
+currency. 1092
+(2) It performs no gaming functions. 1093
+(3) It does not contain a video display monitor or 1094
+generate noise. 1095
+(4) It is not capable of displaying any numbers, letters, 1096
+symbols, or characters in winning or losing combinations. 1097
+(5) It does not simulate or display rolling or spinning 1098
+reels. 1099
+(6) It is incapable of determining whether a dispensed 1100
+bingo ticket or card is a winning or nonwinning ticket or card 1101
+and requires a winning ticket or card to be paid by a bingo game 1102
+operator. 1103
+(7) It may provide accounting and security features to aid 1104
+in accounting for the instant bingo tickets or cards it 1105
+dispenses. 1106
+(8) It is not part of an electronic network and is not 1107
+interactive. 1108
+(OO)(1) "Electronic bingo aid" means an electronic device 1109
+
+Sub. H. B. No. 476 Page 39
+As Concurred by the House
+used by a participant to monitor bingo cards or sheets purchased 1110
+at the time and place of a bingo session and that does all of 1111
+the following: 1112
+(a) It provides a means for a participant to input numbers 1113
+and letters announced by a bingo caller. 1114
+(b) It compares the numbers and letters entered by the 1115
+participant to the bingo faces previously stored in the memory 1116
+of the device. 1117
+(c) It identifies a winning bingo pattern. 1118
+(2) "Electronic bingo aid" does not include any device 1119
+into which a coin, currency, token, or an equivalent is inserted 1120
+to activate play. 1121
+(PP) "Deal" means a single game of instant bingo tickets, 1122
+or a single game of electronic instant bingo tickets, all with 1123
+the same serial number. 1124
+(QQ)(1) "Slot machine" means either of the following: 1125
+(a) Any mechanical, electronic, video, or digital device 1126
+that is capable of accepting anything of value, directly or 1127
+indirectly, from or on behalf of a player who gives the thing of 1128
+value in the hope of gain; 1129
+(b) Any mechanical, electronic, video, or digital device 1130
+that is capable of accepting anything of value, directly or 1131
+indirectly, from or on behalf of a player to conduct bingo or a 1132
+scheme or game of chance. 1133
+(2) "Slot machine" does not include a skill-based 1134
+amusement machine, an instant bingo ticket dispenser, or an 1135
+electronic instant bingo system, or an online raffle platform. 1136
+
+Sub. H. B. No. 476 Page 40
+As Concurred by the House
+(RR) "Net profit from the proceeds of the sale of instant 1137
+bingo or , electronic instant bingo, or online raffles" means 1138
+gross profit minus the ordinary, necessary, and reasonable 1139
+expense expended for the purchase of bingo supplies for the 1140
+purpose of conducting instant bingo or , electronic instant 1141
+bingo, or online raffles and, in the case of instant bingo or , 1142
+electronic instant bingo, or online raffles conducted by a 1143
+veteran's, fraternal, or sporting organization or an entity 1144
+described in division (A)(1)(c) of section 2915.16 of the 1145
+Revised Code, minus the payment by that organization or entity 1146
+of real property taxes and assessments levied on a premises on 1147
+which instant bingo or , electronic instant bingo is , or online 1148
+raffles are conducted. 1149
+(SS) "Charitable instant bingo organization" means an 1150
+organization that is exempt from federal income taxation under 1151
+subsection 501(a) and described in subsection 501(c)(3) of the 1152
+Internal Revenue Code and is a charitable organization as 1153
+defined in this section. A "charitable instant bingo 1154
+organization" does not include a charitable organization that is 1155
+exempt from federal income taxation under subsection 501(a) and 1156
+described in subsection 501(c)(3) of the Internal Revenue Code 1157
+and that is created by a veteran's organization, a fraternal 1158
+organization, or a sporting organization in regards to bingo 1159
+conducted or assisted by a veteran's organization, a fraternal 1160
+organization, or a sporting organization pursuant to section 1161
+2915.13 of the Revised Code. 1162
+(TT) "Game flare" means the board or placard, or 1163
+electronic representation of a board or placard, that 1164
+accompanies each deal of instant bingo or electronic instant 1165
+bingo tickets and that includes the following information for 1166
+the game: 1167
+
+Sub. H. B. No. 476 Page 41
+As Concurred by the House
+(1) The name of the game; 1168
+(2) The manufacturer's name or distinctive logo; 1169
+(3) The form number; 1170
+(4) The ticket count; 1171
+(5) The prize structure, including the number of winning 1172
+tickets by denomination and the respective winning symbol or 1173
+number combinations for the winning tickets; 1174
+(6) The cost per play; 1175
+(7) The serial number of the game. 1176
+(UU)(1) "Skill-based amusement machine" means a 1177
+mechanical, video, digital, or electronic device that rewards 1178
+the player or players, if at all, only with merchandise prizes 1179
+or with redeemable vouchers redeemable only for merchandise 1180
+prizes, provided that with respect to rewards for playing the 1181
+game all of the following apply: 1182
+(a) The wholesale value of a merchandise prize awarded as 1183
+a result of the single play of a machine does not exceed ten 1184
+dollars; 1185
+(b) Redeemable vouchers awarded for any single play of a 1186
+machine are not redeemable for a merchandise prize with a 1187
+wholesale value of more than ten dollars; 1188
+(c) Redeemable vouchers are not redeemable for a 1189
+merchandise prize that has a wholesale value of more than ten 1190
+dollars times the fewest number of single plays necessary to 1191
+accrue the redeemable vouchers required to obtain that prize; 1192
+and 1193
+(d) Any redeemable vouchers or merchandise prizes are 1194
+
+Sub. H. B. No. 476 Page 42
+As Concurred by the House
+distributed at the site of the skill-based amusement machine at 1195
+the time of play. 1196
+A card for the purchase of gasoline is a redeemable 1197
+voucher for purposes of division (UU)(1) of this section even if 1198
+the skill-based amusement machine for the play of which the card 1199
+is awarded is located at a place where gasoline may not be 1200
+legally distributed to the public or the card is not redeemable 1201
+at the location of, or at the time of playing, the skill-based 1202
+amusement machine. 1203
+(2) A device shall not be considered a skill-based 1204
+amusement machine and shall be considered a slot machine if it 1205
+pays cash or one or more of the following apply: 1206
+(a) The ability of a player to succeed at the game is 1207
+impacted by the number or ratio of prior wins to prior losses of 1208
+players playing the game. 1209
+(b) Any reward of redeemable vouchers is not based solely 1210
+on the player achieving the object of the game or the player's 1211
+score; 1212
+(c) The outcome of the game, or the value of the 1213
+redeemable voucher or merchandise prize awarded for winning the 1214
+game, can be controlled by a source other than any player 1215
+playing the game. 1216
+(d) The success of any player is or may be determined by a 1217
+chance event that cannot be altered by player actions. 1218
+(e) The ability of any player to succeed at the game is 1219
+determined by game features not visible or known to the player. 1220
+(f) The ability of the player to succeed at the game is 1221
+impacted by the exercise of a skill that no reasonable player 1222
+
+Sub. H. B. No. 476 Page 43
+As Concurred by the House
+could exercise. 1223
+(3) All of the following apply to any machine that is 1224
+operated as described in division (UU)(1) of this section: 1225
+(a) As used in division (UU) of this section, "game" and 1226
+"play" mean one event from the initial activation of the machine 1227
+until the results of play are determined without payment of 1228
+additional consideration. An individual utilizing a machine that 1229
+involves a single game, play, contest, competition, or 1230
+tournament may be awarded redeemable vouchers or merchandise 1231
+prizes based on the results of play. 1232
+(b) Advance play for a single game, play, contest, 1233
+competition, or tournament participation may be purchased. The 1234
+cost of the contest, competition, or tournament participation 1235
+may be greater than a single noncontest, competition, or 1236
+tournament play. 1237
+(c) To the extent that the machine is used in a contest, 1238
+competition, or tournament, that contest, competition, or 1239
+tournament has a defined starting and ending date and is open to 1240
+participants in competition for scoring and ranking results 1241
+toward the awarding of redeemable vouchers or merchandise prizes 1242
+that are stated prior to the start of the contest, competition, 1243
+or tournament. 1244
+(4) For purposes of division (UU)(1) of this section, the 1245
+mere presence of a device, such as a pin-setting, ball- 1246
+releasing, or scoring mechanism, that does not contribute to or 1247
+affect the outcome of the play of the game does not make the 1248
+device a skill-based amusement machine. 1249
+(VV) "Merchandise prize" means any item of value, but 1250
+shall not include any of the following: 1251
+
+Sub. H. B. No. 476 Page 44
+As Concurred by the House
+(1) Cash, gift cards, or any equivalent thereof; 1252
+(2) Plays on games of chance, state lottery tickets, or 1253
+bingo; 1254
+(3) Firearms, tobacco, or alcoholic beverages; or 1255
+(4) A redeemable voucher that is redeemable for any of the 1256
+items listed in division (VV)(1), (2), or (3) of this section. 1257
+(WW) "Redeemable voucher" means any ticket, token, coupon, 1258
+receipt, or other noncash representation of value. 1259
+(XX) "Pool not conducted for profit" means a scheme in 1260
+which a participant gives a valuable consideration for a chance 1261
+to win a prize and the total amount of consideration wagered is 1262
+distributed to a participant or participants. 1263
+(YY) "Sporting organization" means a hunting, fishing, 1264
+shooting, or trapping organization, other than a college or high 1265
+school fraternity or sorority, that is not organized for profit, 1266
+that is affiliated with a state or national sporting 1267
+organization, including but not limited to, the league of Ohio 1268
+sportsmen an organization that promotes conservation, education, 1269
+research, or opportunities for persons to engage in hunting, 1270
+fishing, shooting, or trapping, and that has been in continuous 1271
+existence in this state for a period of three two years. 1272
+(ZZ) "Community action agency" has the same meaning as in 1273
+section 5101.311 of the Revised Code. 1274
+(AAA)(1) "Sweepstakes terminal device" means a mechanical, 1275
+video, digital, or electronic machine or device that is owned, 1276
+leased, or otherwise possessed by any person conducting a 1277
+sweepstakes, or by that person's partners, affiliates, 1278
+subsidiaries, or contractors, that is intended to be used by a 1279
+
+Sub. H. B. No. 476 Page 45
+As Concurred by the House
+sweepstakes participant, and that is capable of displaying 1280
+information on a screen or other mechanism. A device is a 1281
+sweepstakes terminal device if any of the following apply: 1282
+(a) The device uses a simulated game terminal as a 1283
+representation of the prizes associated with the results of the 1284
+sweepstakes entries. 1285
+(b) The device utilizes software such that the simulated 1286
+game influences or determines the winning of or value of the 1287
+prize. 1288
+(c) The device selects prizes from a predetermined finite 1289
+pool of entries. 1290
+(d) The device utilizes a mechanism that reveals the 1291
+content of a predetermined sweepstakes entry. 1292
+(e) The device predetermines the prize results and stores 1293
+those results for delivery at the time the sweepstakes entry 1294
+results are revealed. 1295
+(f) The device utilizes software to create a game result. 1296
+(g) The device reveals the prize incrementally, even 1297
+though the device does not influence the awarding of the prize 1298
+or the value of any prize awarded. 1299
+(h) The device determines and associates the prize with an 1300
+entry or entries at the time the sweepstakes is entered. 1301
+(2) As used in this division and in section 2915.02 of the 1302
+Revised Code: 1303
+(a) "Enter" means the act by which a person becomes 1304
+eligible to receive any prize offered in a sweepstakes. 1305
+(b) "Entry" means one event from the initial activation of 1306
+
+Sub. H. B. No. 476 Page 46
+As Concurred by the House
+the sweepstakes terminal device until all the sweepstakes prize 1307
+results from that activation are revealed. 1308
+(c) "Prize" means any gift, award, gratuity, good, 1309
+service, credit, reward, or any other thing of value that may be 1310
+transferred to a person, whether possession of the prize is 1311
+actually transferred, or placed on an account or other record as 1312
+evidence of the intent to transfer the prize. 1313
+(d) "Sweepstakes terminal device facility" means any 1314
+location in this state where a sweepstakes terminal device is 1315
+provided to a sweepstakes participant, except as provided in 1316
+division (G) of section 2915.02 of the Revised Code. 1317
+(BBB) "Sweepstakes" means any game, contest, advertising 1318
+scheme or plan, or other promotion where consideration is not 1319
+required for a person to enter to win or become eligible to 1320
+receive any prize, the determination of which is based upon 1321
+chance. "Sweepstakes" does not include bingo as authorized under 1322
+this chapter, pari-mutuel wagering as authorized by Chapter 1323
+3769. of the Revised Code, lotteries conducted by the state 1324
+lottery commission as authorized by Chapter 3770. of the Revised 1325
+Code, and casino gaming as authorized by Chapter 3772. of the 1326
+Revised Code. 1327
+(CCC)(1) "Electronic instant bingo" means a form of bingo 1328
+that consists of an electronic or digital representation of 1329
+instant bingo in which a participant wins a prize if the 1330
+participant's electronic instant bingo ticket contains a 1331
+combination of numbers or symbols that was designated in advance 1332
+as a winning combination, and to which all of the following 1333
+apply: 1334
+(a) Each deal has a predetermined, finite number of 1335
+
+Sub. H. B. No. 476 Page 47
+As Concurred by the House
+winning and losing tickets and a predetermined prize amount and 1336
+deal structure, provided that there may be multiple winning 1337
+combinations in each deal and multiple winning tickets. 1338
+(b) Each electronic instant bingo ticket within a deal has 1339
+a unique serial number that is not regenerated. 1340
+(c) Each electronic instant bingo ticket within a deal is 1341
+sold for the same price. 1342
+(d) After a participant purchases an electronic instant 1343
+bingo ticket, the combination of numbers or symbols on the 1344
+ticket is revealed to the participant. 1345
+(e) The reveal of numbers or symbols on the ticket may 1346
+incorporate an entertainment or bonus theme, provided that the 1347
+reveal does not include spinning reels that resemble a slot 1348
+machine. 1349
+(f) The reveal theme, if any, does not require additional 1350
+consideration or award any prize other than any predetermined 1351
+prize associated with the electronic instant bingo ticket. 1352
+(2) "Electronic instant bingo" shall not include any of 1353
+the following: 1354
+(a) Any game, entertainment, or bonus theme that 1355
+replicates or simulates any of the following: 1356
+(i) The gambling games of keno, blackjack, roulette, 1357
+poker, craps, other casino-style table games; 1358
+(ii) Horse racing; 1359
+(iii) Gambling games offered in this state on slot 1360
+machines or video lottery terminals. As used in this division, 1361
+"video lottery terminal" has the same meaning as in section 1362
+
+Sub. H. B. No. 476 Page 48
+As Concurred by the House
+3770.21 of the Revised Code. 1363
+(b) Any device operated by dropping one or more coins or 1364
+tokens into a slot and pulling a handle or pushing a button or 1365
+touchpoint on a touchscreen to activate one to three or more 1366
+rotating reels marked into horizontal segments by varying 1367
+symbols, where the predetermined prize amount depends on how and 1368
+how many of the symbols line up when the rotating reels come to 1369
+a rest; 1370
+(c) Any device that includes a coin or token slot, tray, 1371
+or hopper and the ability to dispense coins, cash, tokens, or 1372
+anything of value other than a credit ticket voucher. 1373
+(DDD) "Electronic instant bingo system" means both of the 1374
+following: 1375
+(1) A mechanical, electronic, digital, or video device and 1376
+associated software to which all of the following apply: 1377
+(a) It is used by not more than one player at a time to 1378
+play electronic instant bingo on a single screen that is 1379
+physically connected to the device; 1380
+(b) It is located on the premises of the principal place 1381
+of business of a veteran's or fraternal organization that holds 1382
+a type II or type III bingo license to conduct electronic 1383
+instant bingo at that location issued under section 2915.08 of 1384
+the Revised Code. 1385
+(2) Any associated equipment or software used to manage, 1386
+monitor, or document any aspect of electronic instant bingo. 1387
+(EEE) "Professional sports organization" means any of the 1388
+following: 1389
+(1) The owner of a professional sports team in this state 1390
+
+Sub. H. B. No. 476 Page 49
+As Concurred by the House
+that is a member of a national or international league; 1391
+(2) The owner of a sports facility in this state that 1392
+hosts an annual tournament on the tour of a national or 1393
+international golf league or a wholly owned for-profit 1394
+subsidiary of the owner, if the owner is a nonprofit corporation 1395
+or organization; 1396
+(3) A promoter of a national touring professional auto 1397
+race conducted in this state. 1398
+(FFF) "Collegiate sports organization" means a sports team 1399
+affiliated with an institution of higher education in this 1400
+state. 1401
+(GGG) "Designated charitable affiliate" means an entity 1402
+described in division (A)(1)(a) or (c) of section 2915.16 of the 1403
+Revised Code that is designated as a charitable affiliate of a 1404
+professional or collegiate sports organization for purposes of 1405
+that section and that provided the written statement described 1406
+in division (B)(11) of section 2915.08 of the Revised Code when 1407
+applying for a type IV bingo license. 1408
+Sec. 2915.07. (A) No person, except a charitable 1409
+organization that has obtained a type I, II, or III bingo 1410
+license pursuant to section 2915.08 of the Revised Code, as 1411
+applicable, shall knowingly conduct or advertise bingo as 1412
+described in division (O)(1) of section 2915.01 of the Revised 1413
+Code, instant bingo, or electronic instant bingo. This division 1414
+does not apply to a raffle that a charitable organization 1415
+conducts or advertises. 1416
+(B) Whoever violates this section is guilty of conducting 1417
+illegal bingo, a felony of the fourth degree. 1418
+Sec. 2915.08. (A)(1) Except as otherwise permitted under 1419
+
+Sub. H. B. No. 476 Page 50
+As Concurred by the House
+divisions (E)(1) and (2) of section 2915.092 2915.16 of the 1420
+Revised Code regarding a traditional or hybrid raffle, annually 1421
+before the first day of January, a charitable organization or 1422
+other eligible entity that desires to conduct bingo shall apply 1423
+to the attorney general for one or more of the following types 1424
+of licenses to conduct bingo, as appropriate: 1425
+(a) A type I license to conduct bingo as described in 1426
+division (O)(1) of section 2915.01 of the Revised Code; 1427
+(b) A type II license to conduct instant bingo, electronic 1428
+instant bingo, or both at a bingo session; 1429
+(c) A type III license to conduct instant bingo, 1430
+electronic instant bingo, or both other than at a bingo session, 1431
+in accordance with sections 2915.093 to 2915.095 or sections 1432
+2915.13 to 2915.15 of the Revised Code, as applicable; 1433
+(d) A type IV license to conduct online raffles in 1434
+accordance with sections 2915.16 to 2915.19 of the Revised Code. 1435
+(2) A veteran's organization or fraternal organization 1436
+that is authorized under section 2915.14 of the Revised Code to 1437
+conduct electronic instant bingo may be issued only one license 1438
+to conduct electronic instant bingo at any one time. The 1439
+organization may conduct electronic instant bingo under that 1440
+license at only one location specified on the license, which 1441
+shall be the organization's principal place of business. 1442
+(B) The application shall be accompanied by a license fee 1443
+as follows: 1444
+(1) If the charitable organization applicant was not 1445
+licensed to conduct bingo under this chapter before July 1, 1446
+2003, a fee established by the attorney general by rule adopted 1447
+pursuant to section 111.15 of the Revised Code. 1448
+
+Sub. H. B. No. 476 Page 51
+As Concurred by the House
+(2) If the applicant is a charitable organization that was 1449
+licensed to conduct bingo under this chapter before July 1, 1450
+2003, the following applicable fee: 1451
+(a) For a type I license for a charitable organization 1452
+that wishes to conduct bingo during twenty-six or more weeks in 1453
+any calendar year, a license fee of two hundred dollars; 1454
+(b) For a type II or type III license for a charitable 1455
+organization that previously has not been licensed under this 1456
+chapter to conduct instant bingo or electronic instant bingo and 1457
+that wishes to conduct bingo during twenty-six or more weeks in 1458
+any calendar year, a license fee of five hundred dollars; 1459
+(c) For a type II or type III license for a charitable 1460
+organization that previously has been licensed under this 1461
+chapter to conduct instant bingo or electronic instant bingo and 1462
+that desires to conduct bingo during twenty-six or more weeks in 1463
+any calendar year, a license fee that is based upon the gross 1464
+profits received by the charitable organization from the 1465
+operation of instant bingo or electronic instant bingo during 1466
+the one-year period ending on the thirty-first day of October of 1467
+the year immediately preceding the year for which the license is 1468
+sought, and that is one of the following: 1469
+(i) Five hundred dollars, if the total is fifty thousand 1470
+dollars or less; 1471
+(ii) One thousand two hundred fifty dollars plus one- 1472
+fourth per cent of the gross profit, if the total is more than 1473
+fifty thousand dollars but less than two hundred fifty thousand 1474
+one dollars; 1475
+(iii) Two thousand two hundred fifty dollars plus one-half 1476
+per cent of the gross profit, if the total is more than two 1477
+
+Sub. H. B. No. 476 Page 52
+As Concurred by the House
+hundred fifty thousand dollars but less than five hundred 1478
+thousand one dollars; 1479
+(iv) Three thousand five hundred dollars plus one per cent 1480
+of the gross profit, if the total is more than five hundred 1481
+thousand dollars but less than one million one dollars; 1482
+(v) Five thousand dollars plus one per cent of the gross 1483
+profit, if the total is one million one dollars or more. 1484
+(c)(d) For a type I, type II, or type III license for a 1485
+charitable organization that desires to conduct bingo during 1486
+fewer than twenty-six weeks in any calendar year, a reduced 1487
+license fee established by the attorney general by rule adopted 1488
+pursuant to section 111.15 of the Revised Code. 1489
+(C) The application shall be in the form prescribed by the 1490
+attorney general, shall be signed and sworn to by the applicant, 1491
+and shall contain all of the following: 1492
+(1) The name and , post-office address, and principal 1493
+place of business of the applicant; 1494
+(2) A (2)(a) In the case of an application for a type I, 1495
+II, or III bingo license, a statement that the applicant is a 1496
+charitable organization and that it has been in continuous 1497
+existence as a charitable organization in this state for two 1498
+years immediately preceding the making of the application; 1499
+(3) The (b) In the case of an application for a type IV 1500
+bingo license, a statement that the applicant is an entity 1501
+described in division (A)(1) of section 2915.16 of the Revised 1502
+Code and that it has been in continuous existence in this state 1503
+as such for two years immediately preceding the making of the 1504
+application; 1505
+
+Sub. H. B. No. 476 Page 53
+As Concurred by the House
+(3)(a) In the case of an applicant for a type I, II, or 1506
+III bingo license, the location at which the organization 1507
+applicant will conduct bingo, which location shall be within the 1508
+county in which the principal place of business of the applicant 1509
+is located, the days of the week and the times on each of those 1510
+days when bingo will be conducted, whether the organization 1511
+owns, leases, or subleases the premises, and a copy of the 1512
+rental agreement if it leases or subleases the premises; 1513
+(b) In the case of an application for a type IV bingo 1514
+license, all of the following: 1515
+(i) The physical location at which the applicant intends 1516
+to operate online raffles; 1517
+(ii) Identification of each online raffle platform the 1518
+applicant intends to use. If the license is granted and the 1519
+applicant later wishes to use a different online raffle 1520
+platform, the applicant shall submit a notice to the attorney 1521
+general, on a form prescribed by the attorney general, 1522
+identifying the online raffle platform before the applicant uses 1523
+it. 1524
+(iii) A general indication of the dates and times during 1525
+which the applicant intends to operate online raffles. 1526
+(4) A statement of the applicant's previous history, 1527
+record, and association that is sufficient to establish that the 1528
+applicant is a charitable organization or other eligible entity, 1529
+as applicable, and, if applicable, a copy of a determination 1530
+letter that is issued by the Internal Revenue Service and states 1531
+that the organization is tax exempt under subsection 501(a) and 1532
+described in subsection 501(c)(3), 501(c)(4), 501(c)(7), 501(c) 1533
+(8), 501(c)(10), or 501(c)(19) of the Internal Revenue Code 1534
+
+Sub. H. B. No. 476 Page 54
+As Concurred by the House
+internal revenue service; 1535
+(5) A statement as to whether the applicant has ever had 1536
+any previous application for a gambling or gaming related 1537
+license refused, whether it previously has had a gambling or 1538
+gaming related license revoked or suspended, and the reason 1539
+stated by the attorney general for the refusal, revocation, or 1540
+suspension; . "Gambling or gaming related license" includes a 1541
+license related to the conduct of bingo or other charitable 1542
+gaming, lottery gaming, sports gaming, casino gaming, wagering 1543
+on horse racing, skill-based amusement machines, fantasy 1544
+contests, schemes of chance, or bookmaking or any equivalent of 1545
+those activities, in this state or in any other jurisdiction. 1546
+(6) A The following, as applicable: 1547
+(a) In the case of an application for a type I bingo 1548
+license, a statement of the charitable purposes for which the 1549
+net profit derived from bingo described in division (O)(1) of 1550
+section 2915.01 of the Revised Code will be used, or ; 1551
+(b) In the case of an application for a type II or III 1552
+bingo license, a statement of how the net profit derived from 1553
+instant bingo or electronic instant bingo will be distributed in 1554
+accordance with section 2915.101 of the Revised Code, as 1555
+applicable; 1556
+(c) In the case of an application for a type IV bingo 1557
+license submitted by an entity described in division (A)(1)(c) 1558
+of section 2915.16 of the Revised Code, a statement of how the 1559
+net profit derived from the online raffles will be distributed 1560
+in accordance with division (A) of section 2915.101 of the 1561
+Revised Code. 1562
+(7) Other necessary and reasonable information that the 1563
+
+Sub. H. B. No. 476 Page 55
+As Concurred by the House
+attorney general may require by rule adopted pursuant to A 1564
+statement that the applicant maintains all required records of 1565
+bingo it conducts under section 111.15 2915.10 of the Revised 1566
+Code and the location at which those records are kept; 1567
+(8) If the applicant is a charitable trust as defined in 1568
+section 109.23 of the Revised Code, a statement as to whether it 1569
+has registered with the attorney general pursuant to section 1570
+109.26 of the Revised Code or filed annual reports pursuant to 1571
+section 109.31 of the Revised Code, and, if it is not required 1572
+to do either, the exemption in section 109.26 or 109.31 of the 1573
+Revised Code that applies to it; 1574
+(9) If the applicant is a charitable organization as 1575
+defined in section 1716.01 of the Revised Code, a statement as 1576
+to whether it has filed with the attorney general a registration 1577
+statement pursuant to section 1716.02 of the Revised Code and a 1578
+financial report pursuant to section 1716.04 of the Revised 1579
+Code, and, if it is not required to do both, the exemption in 1580
+section 1716.03 of the Revised Code that applies to it; 1581
+(10) In the case of an applicant seeking to qualify as a 1582
+youth athletic park organization, a statement issued by a board 1583
+or body vested with authority under Chapter 755. of the Revised 1584
+Code for the supervision and maintenance of recreation 1585
+facilities in the territory in which the organization is 1586
+located, certifying that the playing fields owned by the 1587
+organization were open for use to all residents of that 1588
+territory, regardless of race, color, creed, religion, sex, or 1589
+national origin, for athletic activities by youth athletic 1590
+organizations that do not discriminate on the basis of race, 1591
+color, creed, religion, sex, or national origin, and that the 1592
+fields were not used for any profit-making activity at any time 1593
+
+Sub. H. B. No. 476 Page 56
+As Concurred by the House
+during the year. That type of board or body is authorized to 1594
+issue the statement upon request and shall issue the statement 1595
+if it finds that the applicant's playing fields were so used. 1596
+(11) In the case of an applicant seeking to qualify as a 1597
+designated charitable affiliate of a professional or collegiate 1598
+sports organization, a written statement signed by the 1599
+organization's chief executive officer, or the chief executive 1600
+officer's designee, designating the applicant as a charitable 1601
+affiliate of the organization; 1602
+(12) Any other necessary and reasonable information 1603
+required by the attorney general by rule adopted pursuant to 1604
+section 111.15 of the Revised Code. 1605
+(D) The attorney general, within thirty days after 1606
+receiving a timely filed application from a charitable 1607
+organization an applicant that has been issued a license under 1608
+this section that has not expired and has not been revoked or 1609
+suspended, shall send a temporary permit to the applicant 1610
+specifying the date on which the application was filed with the 1611
+attorney general and stating that, pursuant to section 119.06 of 1612
+the Revised Code, the applicant may continue to conduct bingo 1613
+until a new license is granted or, if the application is 1614
+rejected, until fifteen days after notice of the rejection is 1615
+mailed to the applicant. The temporary permit does not affect 1616
+the validity of the applicant's application and does not grant 1617
+any rights to the applicant except those rights specifically 1618
+granted in section 119.06 of the Revised Code. The issuance of a 1619
+temporary permit by the attorney general pursuant to this 1620
+division does not prohibit the attorney general from rejecting 1621
+the applicant's application because of acts that the applicant 1622
+committed, or actions that the applicant failed to take, before 1623
+
+Sub. H. B. No. 476 Page 57
+As Concurred by the House
+or after the issuance of the temporary permit. 1624
+(E) Within thirty days after receiving an initial license 1625
+application from a charitable organization to conduct bingo, the 1626
+attorney general shall conduct a preliminary review of the 1627
+application and notify the applicant regarding any deficiencies. 1628
+Once an application is deemed complete, or beginning on the 1629
+thirtieth day after the application is filed, if the attorney 1630
+general failed to notify the applicant of any deficiencies, the 1631
+attorney general shall have an additional sixty days to conduct 1632
+an investigation and either grant, grant with limits, 1633
+restrictions, or probationary conditions, or deny the 1634
+application based on findings established and communicated in 1635
+accordance with divisions (F) and (I) of this section. As an 1636
+option to granting, granting with limits, restrictions, or 1637
+probationary conditions, or denying an initial license 1638
+application, the attorney general may grant a temporary license 1639
+and request additional time to conduct the investigation if the 1640
+attorney general has cause to believe that additional time is 1641
+necessary to complete the investigation and has notified the 1642
+applicant in writing about the specific concerns raised during 1643
+the investigation. 1644
+(F)(1) The attorney general shall adopt rules to enforce 1645
+sections 2915.01, 2915.02, and 2915.07 to 2915.15 2915.19 of the 1646
+Revised Code to ensure that bingo is conducted in accordance 1647
+with those sections and to maintain proper control over the 1648
+conduct of bingo. Except as otherwise provided in this section, 1649
+the rules shall be adopted pursuant to Chapter 119. of the 1650
+Revised Code. The attorney general shall license charitable 1651
+organizations entities to conduct bingo in conformance with this 1652
+chapter and with the licensing provisions of Chapter 119. of the 1653
+Revised Code. 1654
+
+Sub. H. B. No. 476 Page 58
+As Concurred by the House
+(2) If any of the following applies to an organization 1655
+entity, the attorney general may refuse to grant a license to 1656
+the organization entity, may revoke or suspend the 1657
+organization's entity's license, or may place limits, 1658
+restrictions, or probationary conditions on the organization's 1659
+entity's license for a limited or indefinite period, as 1660
+determined by the attorney general: 1661
+(a) The organization entity fails or has failed at any 1662
+time to meet any requirement of section 109.26, 109.31, or 1663
+1716.02, or sections 2915.07 to 2915.15 of the Revised Code, or 1664
+violates or has violated any provision of sections 2915.02 or 1665
+2915.07 to 2915.13 of the Revised Code , or violates or has 1666
+violated any provision of, any rule adopted by the attorney 1667
+general pursuant to this chapter applicable gambling or gaming 1668
+related law. "Gambling or gaming related law" includes a law 1669
+related to the conduct of bingo or other charitable gaming, 1670
+lottery gaming, sports gaming, casino gaming, wagering on horse 1671
+racing, skill-based amusement machines, fantasy contests, 1672
+schemes of chance, or bookmaking or any equivalent of those 1673
+activities, in this state or in any other jurisdiction. 1674
+(b) The organization entity makes or has made an incorrect 1675
+or false statement that is material to the granting of the 1676
+license in an application filed under this section or in a 1677
+registration filed under section 2915.17 of the Revised Code. 1678
+(c) The organization entity submits or has submitted any 1679
+incorrect or false information relating to an application filed 1680
+under this section or to a registration filed under section 1681
+2915.17 of the Revised Code if the information is material to 1682
+the granting of the license. 1683
+(d) The organization entity maintains or has maintained 1684
+
+Sub. H. B. No. 476 Page 59
+As Concurred by the House
+any incorrect or false information that is material to the 1685
+granting of the license in the records required to be kept 1686
+pursuant to section 2915.10 of the Revised Code, if applicable. 1687
+(e) The attorney general has good cause to believe that 1688
+the organization entity will not conduct bingo in accordance 1689
+with sections 2915.07 to 2915.15 2915.19 of the Revised Code or 1690
+with any rule adopted by the attorney general pursuant to this 1691
+chapter. 1692
+(3) If the attorney general has good cause to believe that 1693
+any director or officer of the organization entity has breached 1694
+the director's or officer's fiduciary duty to, or committed 1695
+theft or any other type of misconduct related to, the 1696
+organization entity or any other charitable organization entity 1697
+that has been issued a bingo license under this chapter, the 1698
+attorney general may refuse to grant a license to the 1699
+organization entity, may impose limits, restrictions, or 1700
+probationary conditions on the license, or may revoke or suspend 1701
+the organization's entity's license for a period not to exceed 1702
+five years. 1703
+(4) The attorney general may impose a civil fine on an 1704
+organization entity licensed or permitted under this chapter for 1705
+failure to comply with any restrictions, limits, or probationary 1706
+conditions on its license, and for failure to comply with this 1707
+chapter or any rule adopted under this chapter, according to a 1708
+schedule of fines that the attorney general shall adopt in 1709
+accordance with Chapter 119. of the Revised Code. 1710
+(5) For the purposes of division (F) of this section, any 1711
+action of an officer, trustee, agent, representative, or bingo 1712
+game operator of an organization entity is an action of the 1713
+organization entity. 1714
+
+Sub. H. B. No. 476 Page 60
+As Concurred by the House
+(G) The attorney general may grant licenses to charitable 1715
+organizations that are branches, lodges, or chapters of national 1716
+charitable organizations. 1717
+(H) The attorney general shall send notice of any make all 1718
+of the following actions in writing to the prosecuting attorney 1719
+and sheriff of the county in which the charitable organization 1720
+is located and to any other law enforcement agency in that 1721
+county that so requests, of all of the following available to 1722
+the public on the attorney general's official web site: 1723
+(1) The issuance of a license A list of all entities that 1724
+have been issued initial, amended, or renewed licenses under 1725
+this section, the dates, locations, and activities for which 1726
+those licenses are valid, and whether those licenses have been 1727
+revoked or suspended or had any limits, restrictions, or 1728
+probationary conditions placed on them; 1729
+(2) The issuance of an amended license under this sectionA 1730
+list of all applicants to whom the attorney general has refused 1731
+to grant a license under this section; 1732
+(3) The rejection of an application for and refusal to 1733
+grant a license A list of all entities that have registered with 1734
+the attorney general under this section; 1735
+(4) The revocation of any license previously issued under 1736
+this section; 1737
+(5) The suspension of any license previously issued under 1738
+this section; 1739
+(6) The placing of any limits, restrictions, or 1740
+probationary conditions placed on a license issued under this 1741
+section 2915.17 of the Revised Code. 1742
+
+Sub. H. B. No. 476 Page 61
+As Concurred by the House
+(I) A license issued by the attorney general under this 1743
+section shall set forth the information contained on the 1744
+application of the charitable organization that the attorney 1745
+general determines is relevant, including, but not limited to, 1746
+the type of the license and, in the case of a type I, II, or III 1747
+license, the location at which the organization will conduct 1748
+bingo, whether the license is a type I, type II, or type III 1749
+license, and the days of the week and the times on each of those 1750
+days when bingo will be conducted. If the attorney general 1751
+refuses to grant, places limits, restrictions, or probationary 1752
+conditions on, or revokes or suspends a license, the attorney 1753
+general shall notify the applicant in writing and specifically 1754
+identify the reason for the refusal, revocation, limit, 1755
+restriction, probationary condition, or suspension in narrative 1756
+form and, if applicable, by identifying the section of the 1757
+Revised Code violated. The failure of the attorney general to 1758
+give the written notice of the reasons for the refusal, 1759
+revocation, limit, restriction, probationary condition, or 1760
+suspension or a mistake in the written notice does not affect 1761
+the validity of the attorney general's refusal to grant, or the 1762
+revocation or suspension of, or limit, restriction, probationary 1763
+condition on, a license. If the attorney general fails to give 1764
+the written notice or if there is a mistake in the written 1765
+notice, the applicant may bring an action to compel the attorney 1766
+general to comply with this division or to correct the mistake, 1767
+but the attorney general's order refusing to grant, or placing a 1768
+limit, restriction, or probationary condition on, or revoking or 1769
+suspending, a license shall not be enjoined during the pendency 1770
+of the action. 1771
+(J)(1)(a) Except as otherwise provided in division (J)(2) 1772
+of this section, a charitable organization that has been issued 1773
+
+Sub. H. B. No. 476 Page 62
+As Concurred by the House
+a type I, II, or III bingo license under this section but that 1774
+cannot conduct bingo at the location, or on the day of the week 1775
+or at the time, specified on the license due to circumstances 1776
+that make it impractical to do so, or that desires to conduct 1777
+instant bingo other than at a bingo session at additional 1778
+locations not identified on the license, may apply in writing, 1779
+together with an application fee of two hundred fifty dollars, 1780
+to the attorney general, at least thirty days prior to a change 1781
+in or addition of a location, day of the week, or time, and 1782
+request an amended license. 1783
+(b) As applicable, the application shall describe the 1784
+causes making it impractical for the organization to conduct 1785
+bingo in conformity with its license and shall indicate the 1786
+location, days of the week, and times on each of those days when 1787
+it desires to conduct bingo and, as applicable, shall indicate 1788
+the additional locations at which it desires to conduct instant 1789
+bingo other than at a bingo session. 1790
+(c) Except as otherwise provided in division (J)(3) of 1791
+this section, the attorney general shall issue the amended 1792
+license in accordance with division (I) of this section, and the 1793
+organization shall surrender its original license to the 1794
+attorney general. 1795
+(2)(a) A charitable organization that has been issued a 1796
+type III bingo license under this section to conduct electronic 1797
+instant bingo but that cannot conduct electronic instant bingo 1798
+at the location, or on the day of the week or at the time, 1799
+specified on the license due to circumstances that make it 1800
+impractical to do so, may apply in writing, together with an 1801
+application fee of two hundred fifty dollars, to the attorney 1802
+general, at least thirty days prior to a change in a location, 1803
+
+Sub. H. B. No. 476 Page 63
+As Concurred by the House
+day of the week, or time, and request an amended license. A 1804
+charitable organization may not apply for an amended license to 1805
+conduct electronic instant bingo at any additional location. 1806
+(b) The application shall describe the causes making it 1807
+impractical for the organization to conduct electronic instant 1808
+bingo in conformity with its license and shall indicate the 1809
+location, days of the week, and times on each of those days when 1810
+it desires to conduct electronic instant bingo. 1811
+(c) Except as otherwise provided in division (J)(3) of 1812
+this section, the attorney general shall issue the amended 1813
+license in accordance with division (I) of this section, and the 1814
+organization shall surrender its original license to the 1815
+attorney general. 1816
+(3) The attorney general may refuse to grant an amended 1817
+license under division (J)(1) or (2) of this section according 1818
+to the terms of division (F) of this section. 1819
+(K) The attorney general may enter into a written contract 1820
+with any other state agency to delegate to that state agency the 1821
+powers prescribed to the attorney general under Chapter 2915. of 1822
+the Revised Code. 1823
+(L) The attorney general, by rule adopted pursuant to 1824
+section 111.15 of the Revised Code, may adopt rules to determine 1825
+the requirements for a charitable organization that is exempt 1826
+from federal income taxation under subsection 501(a) and 1827
+described in subsection 501(c)(3) of the Internal Revenue Code 1828
+to be in good standing in the state. 1829
+Sec. 2915.081. (A) No distributor shall sell, offer to 1830
+sell, or otherwise provide or offer to provide bingo supplies to 1831
+another person, or modify, convert, add to, or remove parts from 1832
+
+Sub. H. B. No. 476 Page 64
+As Concurred by the House
+bingo supplies to further their promotion or sale, for use in 1833
+this state without having obtained a license from the attorney 1834
+general under this section. 1835
+(B)(1) The attorney general may issue a distributor 1836
+license to any person that meets the requirements of this 1837
+section. The application for the license shall be on a form 1838
+prescribed by the attorney general and be accompanied by the 1839
+annual fee prescribed by this section. The license is valid for 1840
+a period of one year, and the annual fee for the license is five 1841
+thousand dollars. 1842
+(2) Upon applying for or renewing a license under this 1843
+section, an applicant shall file with and have approved by the 1844
+attorney general a bond in which the applicant shall be the 1845
+principal obligor, in the sum of fifty thousand dollars, with 1846
+one or more sureties authorized to do business in this state. 1847
+The applicant shall maintain the bond in effect as long as the 1848
+license is valid; however, the liability of the surety under the 1849
+bond shall not exceed an all-time aggregate liability of fifty 1850
+thousand dollars. The bond, which may be in the form of a rider 1851
+to a larger blanket liability bond, shall run to the state and 1852
+to any person who may have a cause of action against the 1853
+principal obligor of the bond for any liability arising out of a 1854
+violation by the obligor of any provision of this chapter or any 1855
+rule adopted pursuant to this chapter. 1856
+(C) The attorney general may refuse to issue a distributor 1857
+license to any person to which any of the following applies, or 1858
+to any person that has an officer, partner, or other person who 1859
+has an ownership interest of ten per cent or more and to whom 1860
+any of the following applies: 1861
+(1) The person, officer, or partner has been convicted of 1862
+
+Sub. H. B. No. 476 Page 65
+As Concurred by the House
+a disqualifying offense as determined in accordance with section 1863
+9.79 of the Revised Code. 1864
+(2) The person, officer, or partner has made an incorrect 1865
+or false statement that is material to the granting of a license 1866
+in an application submitted to the attorney general under this 1867
+section or in a similar application submitted to a gambling 1868
+licensing authority in another jurisdiction if the statement 1869
+resulted in license revocation through administrative action in 1870
+the other jurisdiction. 1871
+(3) The person, officer, or partner has submitted any 1872
+incorrect or false information relating to the application to 1873
+the attorney general under this section, if the information is 1874
+material to the granting of the license. 1875
+(4) The person, officer, or partner has failed to correct 1876
+any incorrect or false information that is material to the 1877
+granting of the license in the records required to be maintained 1878
+under division (F) of section 2915.10 of the Revised Code. 1879
+(5) The person, officer, or partner has had a license 1880
+related to gambling revoked or suspended under the laws of this 1881
+state, another state, or the United States. 1882
+(6) The attorney general has good cause to believe that a 1883
+person, officer, or partner has committed a breach of fiduciary 1884
+duty, theft, or other type of misconduct related to a charitable 1885
+organization an entity that has obtained a conducts bingo 1886
+license issued under this chapter. 1887
+(D) The (D)(1) Except as otherwise provided in divisions 1888
+(D)(2) and (3) of this section, the attorney general shall not 1889
+issue a distributor license to any person that is involved in 1890
+the conduct of bingo on behalf of a charitable organization or 1891
+
+Sub. H. B. No. 476 Page 66
+As Concurred by the House
+that is a lessor of premises used for the conduct of bingo. This 1892
+division 1893
+(2) Division (D)(1) of this section does not prohibit a 1894
+distributor from advising charitable organizations on the use 1895
+and benefit of specific bingo supplies or prohibit a distributor 1896
+from advising a customer on operational methods to improve bingo 1897
+profitability. 1898
+(3) Division (D)(1) of this section does not prohibit a 1899
+distributor that operates an online raffle platform from 1900
+assisting an entity described in division (A)(1) of section 1901
+2915.16 of the Revised Code in selling raffle tickets and 1902
+randomly selecting winning ticket identifiers through the online 1903
+raffle platform, as authorized under this chapter and under the 1904
+rules of the attorney general. 1905
+(E)(1) No distributor shall sell, offer to sell, or 1906
+otherwise provide or offer to provide bingo supplies to any 1907
+person, or modify, convert, add to, or remove parts from bingo 1908
+supplies to further their promotion or sale, for use in this 1909
+state except to or for the use of a charitable organization an 1910
+entity that has been issued a license under section 2915.08 of 1911
+the Revised Code or to another distributor that has been issued 1912
+a license under this section. No distributor shall accept 1913
+payment for the sale or other provision of bingo supplies other 1914
+than by check or electronic fund transfer. 1915
+(2) No distributor may donate, give, loan, lease, or 1916
+otherwise provide any bingo supplies or equipment, or modify, 1917
+convert, add to, or remove parts from bingo supplies to further 1918
+their promotion or sale, to or for the use of a charitable 1919
+organization an entity for use in a conducting bingo session 1920
+conditioned on or in consideration for an exclusive right to 1921
+
+Sub. H. B. No. 476 Page 67
+As Concurred by the House
+provide bingo supplies to the charitable organization entity. A 1922
+distributor may provide a licensed charitable organization 1923
+entity with free samples of the distributor's products to be 1924
+used as prizes or to be used for the purpose of sampling. 1925
+(3) No distributor shall purchase bingo supplies for use 1926
+in this state from any person except from a manufacturer issued 1927
+a license under section 2915.082 of the Revised Code or from 1928
+another distributor issued a license under this section. Subject 1929
+to division (D) of section 2915.082 of the Revised Code, no 1930
+distributor shall pay for purchased bingo supplies other than by 1931
+check or electronic fund transfer. 1932
+(4) No (4)(a) Except as otherwise provided in division (E) 1933
+(4)(b) of this section, no distributor shall participate in the 1934
+conduct of bingo on behalf of a charitable organization an 1935
+entity or have any direct or indirect ownership interest in a 1936
+premises used for the conduct of bingo. 1937
+(b) Division (E)(4)(a) of this section does not prohibit a 1938
+distributor that operates an online raffle platform from 1939
+assisting an entity described in division (A)(1) of section 1940
+2915.16 of the Revised Code in selling raffle tickets and 1941
+randomly selecting winning ticket identifiers through the online 1942
+raffle platform, as authorized under this chapter and under the 1943
+rules of the attorney general. 1944
+(5) No distributor shall knowingly solicit, offer, pay, or 1945
+receive any kickback, bribe, or undocumented rebate, directly or 1946
+indirectly, overtly or covertly, in cash or in kind, in return 1947
+for providing bingo supplies to any person in this state. 1948
+(6) No person shall knowingly provide or offer to provide 1949
+an online raffle platform to any person for use in this state 1950
+
+Sub. H. B. No. 476 Page 68
+As Concurred by the House
+unless the platform has been approved under section 2915.18 of 1951
+the Revised Code. 1952
+(F)(1) No distributor shall knowingly sell, offer to sell, 1953
+or otherwise provide or offer to provide an electronic instant 1954
+bingo system to any person for use in this state, or install, 1955
+maintain, update, or repair an electronic instant bingo system, 1956
+without first obtaining an electronic instant bingo distributor 1957
+endorsement to the person's distributor license issued under 1958
+this section. An applicant for a distributor license under this 1959
+section may apply simultaneously for an electronic instant bingo 1960
+distributor endorsement to that license. 1961
+(2) An applicant for an electronic instant bingo 1962
+distributor endorsement shall submit the application on a form 1963
+prescribed by the attorney general and shall submit one complete 1964
+set of fingerprints directly to the superintendent of the bureau 1965
+of criminal identification and investigation for the purpose of 1966
+conducting a criminal records check. If the applicant is 1967
+applying simultaneously for an online raffle platform 1968
+distributor endorsement, the applicant shall submit only one set 1969
+of fingerprints and shall undergo only one criminal records 1970
+check. The applicant shall provide the fingerprints using a 1971
+method the superintendent prescribes pursuant to division (C)(2) 1972
+of section 109.572 of the Revised Code and shall fill out the 1973
+form the superintendent prescribes pursuant to division (C)(1) 1974
+of that section. Upon receiving an application for an electronic 1975
+instant bingo distributor endorsement, the attorney general 1976
+shall request the superintendent, or a vendor approved by the 1977
+bureau, to conduct a criminal records check based on the 1978
+applicant's fingerprint impressions in accordance with division 1979
+(A)(18) of that section. The applicant shall pay any fee 1980
+required under division (C)(3) of that section. 1981
+
+Sub. H. B. No. 476 Page 69
+As Concurred by the House
+(3) The attorney general shall not issue an electronic 1982
+instant bingo distributor endorsement to an applicant unless the 1983
+attorney general has received the results of the criminal 1984
+records check described in division (F)(2) of this section. The 1985
+attorney general shall not issue an electronic instant bingo 1986
+distributor endorsement to an applicant if the applicant, any 1987
+officer or partner of the applicant, or any person who has an 1988
+ownership interest of ten per cent or more in the applicant has 1989
+violated any provision of this chapter or any rule adopted by 1990
+the attorney general under this chapter or has violated any 1991
+existing or former law or rule of this state, any other state, 1992
+or the United States that is substantially equivalent to any 1993
+provision of this chapter or any rule adopted by the attorney 1994
+general under this chapter. 1995
+(4) An electronic instant bingo distributor endorsement 1996
+issued under this section shall be valid for the period of the 1997
+underlying distributor license. 1998
+(G) (G)(1) No distributor shall knowingly sell, offer to 1999
+sell, or otherwise provide or offer to provide an online raffle 2000
+platform to any person for use in this state, or install, 2001
+maintain, update, or repair an online raffle platform, without 2002
+first obtaining an online raffle platform distributor 2003
+endorsement to the person's distributor license issued under 2004
+this section. An applicant for a distributor license under this 2005
+section may apply simultaneously for an online raffle platform 2006
+distributor endorsement to that license. 2007
+(2) An applicant for an online raffle platform distributor 2008
+endorsement shall submit the application on a form prescribed by 2009
+the attorney general and shall submit one complete set of 2010
+fingerprints directly to the superintendent of the bureau of 2011
+
+Sub. H. B. No. 476 Page 70
+As Concurred by the House
+criminal identification and investigation for the purpose of 2012
+conducting a criminal records check. If the applicant is 2013
+applying simultaneously for an electronic instant bingo 2014
+distributor endorsement, the applicant shall submit only one set 2015
+of fingerprints and shall undergo only one criminal records 2016
+check. The applicant shall provide the fingerprints using a 2017
+method the superintendent prescribes pursuant to division (C)(2) 2018
+of section 109.572 of the Revised Code and shall fill out the 2019
+form the superintendent prescribes pursuant to division (C)(1) 2020
+of that section. Upon receiving an application for an online 2021
+raffle platform distributor endorsement, the attorney general 2022
+shall request the superintendent, or a vendor approved by the 2023
+bureau, to conduct a criminal records check based on the 2024
+applicant's fingerprint impressions in accordance with division 2025
+(A)(18) of that section. The applicant shall pay any fee 2026
+required under division (C)(3) of that section. 2027
+(3) The attorney general shall not issue an online raffle 2028
+platform distributor endorsement to an applicant unless the 2029
+attorney general has received the results of the criminal 2030
+records check described in division (F)(2) of this section. The 2031
+attorney general shall not issue an online raffle platform 2032
+distributor endorsement to an applicant if the applicant, any 2033
+officer or partner of the applicant, or any person who has an 2034
+ownership interest of ten per cent or more in the applicant has 2035
+violated any provision of this chapter or any rule adopted by 2036
+the attorney general under this chapter or has violated any 2037
+existing or former law or rule of this state, any other state, 2038
+or the United States that is substantially equivalent to any 2039
+provision of this chapter or any rule adopted by the attorney 2040
+general under this chapter. 2041
+(4) An online raffle platform distributor endorsement 2042
+
+Sub. H. B. No. 476 Page 71
+As Concurred by the House
+issued under this section shall be valid for the period of the 2043
+underlying distributor license. 2044
+(H) The attorney general may suspend, place limits, 2045
+restrictions, or probationary conditions on, or revoke a 2046
+distributor license or an electronic instant bingo distributor 2047
+endorsement, for a limited or indefinite period of time at the 2048
+attorney general's discretion, for any of the following reasons: 2049
+(1) Any reason for which the attorney general may refuse 2050
+to issue the license or endorsement; 2051
+(2) The distributor holding the license or endorsement 2052
+violates any provision of this chapter or any rule adopted by 2053
+the attorney general under this chapter; 2054
+(3) The distributor or any officer, partner, or other 2055
+person who has an ownership interest of ten per cent or more in 2056
+the distributor is convicted of either of the following: 2057
+(a) A felony under the laws of this state, another state, 2058
+or the United States; 2059
+(b) Any gambling offense. 2060
+(H) (I) The attorney general may adopt rules for the 2061
+application, acceptance, denial, suspension, revocation, 2062
+limitation, restriction, or condition of a distributor license 2063
+or endorsement, and to enforce any other provisions of this 2064
+section, in accordance with Chapter 119. of the Revised Code. 2065
+(I) (J) An entity that has a current and valid type IV 2066
+bingo license is not required to be licensed as a manufacturer 2067
+or distributor in order to operate an online raffle platform 2068
+solely for the purpose of conducting the entity's own online 2069
+raffles, so long as the attorney general approves the online 2070
+
+Sub. H. B. No. 476 Page 72
+As Concurred by the House
+raffle platform under section 2915.18 of the Revised Code. 2071
+(K) The attorney general may impose a civil fine on a 2072
+distributor licensed or permitted under this chapter for failure 2073
+to comply with any restrictions, limits, or probationary 2074
+conditions on its license, or for failure to comply with this 2075
+chapter or any rule adopted under this chapter, according to a 2076
+schedule of fines that the attorney general shall adopt in 2077
+accordance with Chapter 119. of the Revised Code. 2078
+(J) (L) Whoever violates division (A), (E), or (F), or (G) 2079
+of this section is guilty of illegally operating as a 2080
+distributor. Except as otherwise provided in this division, 2081
+illegally operating as a distributor is a misdemeanor of the 2082
+first degree. If the offender previously has been convicted of a 2083
+violation of division (A), (E), or (F), or (G) of this section, 2084
+illegally operating as a distributor is a felony of the fifth 2085
+degree. 2086
+Sec. 2915.082. (A) No manufacturer shall sell, offer to 2087
+sell, or otherwise provide or offer to provide bingo supplies 2088
+for use in this state without having obtained a license from the 2089
+attorney general under this section. 2090
+(B)(1) The attorney general may issue a manufacturer 2091
+license to any person that meets the requirements of this 2092
+section. The application for the license shall be on a form 2093
+prescribed by the attorney general and be accompanied by the 2094
+annual fee prescribed by this section. The license is valid for 2095
+a period of one year, and the annual fee for the license is five 2096
+thousand dollars. 2097
+(2) Upon applying for or renewing a license under this 2098
+section, an applicant shall file with and have approved by the 2099
+
+Sub. H. B. No. 476 Page 73
+As Concurred by the House
+attorney general a bond in which the applicant shall be the 2100
+principal obligor, in the sum of fifty thousand dollars, with 2101
+one or more sureties authorized to do business in this state. 2102
+The applicant shall maintain the bond in effect as long as the 2103
+license is valid; however, the liability of the surety under the 2104
+bond shall not exceed an all-time aggregate liability of fifty 2105
+thousand dollars. The bond, which may be in the form of a rider 2106
+to a larger blanket liability bond, shall run to the state and 2107
+to any person who may have a cause of action against the 2108
+principal obligor of the bond for any liability arising out of a 2109
+violation by the obligor of any provision of this chapter or any 2110
+rule adopted pursuant to this chapter. 2111
+(C) The attorney general may refuse to issue a 2112
+manufacturer license to any person to which any of the following 2113
+applies, or to any person that has an officer, partner, or other 2114
+person who has an ownership interest of ten per cent or more and 2115
+to whom any of the following applies: 2116
+(1) The person, officer, or partner has been convicted of 2117
+a disqualifying offense as determined in accordance with section 2118
+9.79 of the Revised Code. 2119
+(2) The person, officer, or partner has made an incorrect 2120
+or false statement that is material to the granting of a license 2121
+in an application submitted to the attorney general under this 2122
+section or in a similar application submitted to a gambling 2123
+licensing authority in another jurisdiction if the statement 2124
+resulted in license revocation through administrative action in 2125
+the other jurisdiction. 2126
+(3) The person, officer, or partner has submitted any 2127
+incorrect or false information relating to the application to 2128
+the attorney general under this section, if the information is 2129
+
+Sub. H. B. No. 476 Page 74
+As Concurred by the House
+material to the granting of the license. 2130
+(4) The person, officer, or partner has failed to correct 2131
+any incorrect or false information that is material to the 2132
+granting of the license in the records required to be maintained 2133
+under division (G) of section 2915.10 of the Revised Code. 2134
+(5) The person, officer, or partner has had a license 2135
+related to gambling revoked or suspended under the laws of this 2136
+state, another state, or the United States. 2137
+(6) The attorney general has good cause to believe that 2138
+the person, officer, or partner has committed a breach of 2139
+fiduciary duty, theft, or other type of misconduct, related to a 2140
+charitable organization an entity that has obtained a conducts 2141
+bingo license under this chapter. 2142
+(D)(1) No manufacturer shall sell, offer to sell, or 2143
+otherwise provide or offer to provide bingo supplies to any 2144
+person for use in this state except to a distributor that has 2145
+been issued a license under section 2915.081 of the Revised 2146
+Code. No manufacturer shall accept payment for the sale of bingo 2147
+supplies other than by check or electronic fund transfer. 2148
+(2) No manufacturer shall knowingly solicit, offer, pay, 2149
+or receive any kickback, bribe, or undocumented rebate, directly 2150
+or indirectly, overtly or covertly, in cash or in kind, in 2151
+return for providing bingo supplies to any person in this state. 2152
+(E)(1) No manufacturer shall knowingly sell, offer to 2153
+sell, or otherwise provide or offer to provide an electronic 2154
+instant bingo system to any person for use in this state, or 2155
+submit an electronic instant bingo system for testing and 2156
+approval under section 2915.15 of the Revised Code, without 2157
+first obtaining an electronic instant bingo manufacturer 2158
+
+Sub. H. B. No. 476 Page 75
+As Concurred by the House
+endorsement to the person's manufacturer license issued under 2159
+this section. An applicant for a manufacturer license under this 2160
+section may apply simultaneously for an electronic instant bingo 2161
+manufacturer endorsement to that license. 2162
+(2) A manufacturer licensed under this section may only 2163
+sell, offer to sell, or otherwise provide or offer to provide 2164
+electronic instant bingo systems that contain proprietary 2165
+software owned by or licensed to the manufacturer. If the 2166
+proprietary software is licensed to the manufacturer, the 2167
+manufacturer shall provide a copy of the license along with the 2168
+application for an endorsement under this section. 2169
+(3) An applicant for an electronic instant bingo 2170
+manufacturer endorsement shall submit the application on a form 2171
+prescribed by the attorney general and shall submit one complete 2172
+set of fingerprints directly to the superintendent of the bureau 2173
+of criminal identification and investigation for the purpose of 2174
+conducting a criminal records check. The applicant shall provide 2175
+the fingerprints using a method the superintendent prescribes 2176
+pursuant to division (C)(2) of section 109.572 of the Revised 2177
+Code and shall fill out the form the superintendent prescribes 2178
+pursuant to division (C)(1) of that section. Upon receiving an 2179
+application for an electronic instant bingo manufacturer 2180
+endorsement, the attorney general shall request the 2181
+superintendent, or a vendor approved by the bureau, to conduct a 2182
+criminal records check based on the applicant's fingerprint 2183
+impressions in accordance with division (A)(18) of that section. 2184
+The applicant shall pay any fee required under division (C)(3) 2185
+of that section. 2186
+(4) The attorney general shall not issue an electronic 2187
+instant bingo manufacturer endorsement to an applicant unless 2188
+
+Sub. H. B. No. 476 Page 76
+As Concurred by the House
+the attorney general has received the results of the criminal 2189
+records check described in division (E)(3) of this section. The 2190
+attorney general shall not issue an electronic instant bingo 2191
+manufacturer endorsement to an applicant if the applicant, any 2192
+officer or partner of the applicant, or any person who has an 2193
+ownership interest of ten per cent or more in the applicant has 2194
+violated any existing or former law or rule of this state, any 2195
+other state, or the United States that is substantially 2196
+equivalent to any provision of this chapter or any rule adopted 2197
+by the attorney general under this chapter. 2198
+(F)(1) The attorney general may suspend, place limits, 2199
+restrictions, or probationary conditions on, or revoke a 2200
+manufacturer license or an electronic instant bingo manufacturer 2201
+endorsement for a limited or indefinite period of time for any 2202
+of the following reasons: 2203
+(a) Any reason for which the attorney general may refuse 2204
+to issue the license or endorsement; 2205
+(b) The manufacturer holding the license or endorsement 2206
+violates any provision of this chapter or any rule adopted by 2207
+the attorney general under this chapter; 2208
+(c) The manufacturer or any officer, partner, or other 2209
+person who has an ownership interest of ten per cent or more in 2210
+the manufacturer is convicted of either of the following: 2211
+(i) A felony under the laws of this state, another state, 2212
+or the United States; 2213
+(ii) Any gambling offense. 2214
+(2) The attorney general may perform an onsite inspection 2215
+of a manufacturer of bingo supplies that is selling, offering to 2216
+sell, or otherwise providing or offering to provide bingo 2217
+
+Sub. H. B. No. 476 Page 77
+As Concurred by the House
+supplies or that is applying for a license to sell, offer to 2218
+sell, or otherwise provide or offer to provide bingo supplies in 2219
+this state. 2220
+(3)(a) The attorney general shall establish by rule an 2221
+application and renewal fee for an electronic instant bingo 2222
+manufacturer endorsement in an amount sufficient to cover the 2223
+costs the attorney general incurs in processing applications for 2224
+electronic instant bingo manufacturer endorsements and 2225
+investigating an applicant's suitability. 2226
+(b) If the cost of processing a particular application and 2227
+investigating the applicant's suitability exceeds the amount of 2228
+the application and renewal fee, the attorney general may charge 2229
+the applicant an additional fee as necessary to cover that cost. 2230
+(c) The attorney general shall not issue an electronic 2231
+instant bingo manufacturer endorsement unless the attorney 2232
+general has received payment in full from the applicant for all 2233
+fees to be charged under this section. 2234
+(G) The attorney general may adopt rules for the 2235
+application, acceptance, denial, suspension, revocation, 2236
+limitation, restriction, or condition of a manufacturer license 2237
+or endorsement described in this section, and to enforce any 2238
+other provisions of this section, in accordance with Chapter 2239
+119. of the Revised Code. 2240
+(H) The attorney general may impose a civil fine on a 2241
+manufacturer licensed or permitted under this chapter for 2242
+failure to comply with any restrictions, limits, or probationary 2243
+conditions on its license, and for failure to comply with this 2244
+chapter or any rule adopted under this chapter, according to a 2245
+schedule of fines that the attorney general shall adopt in 2246
+
+Sub. H. B. No. 476 Page 78
+As Concurred by the House
+accordance with Chapter 119. of the Revised Code. 2247
+(I) An entity that has a current and valid type IV bingo 2248
+license is not required to be licensed as a manufacturer or 2249
+distributor in order to operate an online raffle platform solely 2250
+for the purpose of conducting the entity's own online raffles, 2251
+so long as the attorney general approves the online raffle 2252
+platform under section 2915.18 of the Revised Code. 2253
+(J) Whoever violates division (A), (D), or (E) of this 2254
+section is guilty of illegally operating as a manufacturer. 2255
+Except as otherwise provided in this division, illegally 2256
+operating as a manufacturer is a misdemeanor of the first 2257
+degree. If the offender previously has been convicted of a 2258
+violation of division (A), (D), or (E) of this section, 2259
+illegally operating as a manufacturer is a felony of the fifth 2260
+degree. 2261
+Sec. 2915.093. (A) As used in this section, "retail income 2262
+from all commercial activity" means the income that a person 2263
+receives from the provision of goods, services, or activities 2264
+that are provided at the location where instant bingo other than 2265
+at a bingo session is conducted, including the sale of instant 2266
+bingo tickets. A religious organization that is exempt from 2267
+federal income taxation under subsection 501(a) and described in 2268
+subsection 501(c)(3) of the Internal Revenue Code, at not more 2269
+than one location at which it conducts its charitable programs, 2270
+may include donations from its members and guests as retail 2271
+income. 2272
+(B)(1) If a charitable instant bingo organization conducts 2273
+instant bingo other than at a bingo session under a type III 2274
+license issued under section 2915.08 of the Revised Code, the 2275
+charitable instant bingo organization shall enter into a written 2276
+
+Sub. H. B. No. 476 Page 79
+As Concurred by the House
+contract with the owner or lessor of the location at which the 2277
+instant bingo is conducted to allow the owner or lessor to 2278
+assist in the conduct of instant bingo other than at a bingo 2279
+session, identify each location where the instant bingo other 2280
+than at a bingo session is being conducted, and identify the 2281
+owner or lessor of each location. 2282
+(2) A charitable instant bingo organization that conducts 2283
+instant bingo other than at a bingo session under a type III 2284
+license issued under section 2915.08 of the Revised Code is not 2285
+required to enter into a written contract with the owner or 2286
+lessor of the location at which the instant bingo is conducted, 2287
+provided that the owner or lessor is not assisting in the 2288
+conduct of the instant bingo other than at a bingo session and 2289
+provided that the conduct of the instant bingo other than at a 2290
+bingo session at that location is not more than five days per 2291
+calendar year and not more than ten hours per day. 2292
+(C) Except as provided in division (F) of this section, no 2293
+charitable instant bingo organization shall conduct instant 2294
+bingo other than at a bingo session at a location where the 2295
+primary source of retail income from all commercial activity at 2296
+that location is the sale of instant bingo tickets other than at 2297
+a bingo session. 2298
+(D) The owner or lessor of a location that enters into a 2299
+contract pursuant to division (B) of this section shall pay the 2300
+full gross profit to the charitable instant bingo organization, 2301
+in return for the deal of instant bingo tickets. The owner or 2302
+lessor may retain the money that the owner or lessor receives 2303
+for selling the instant bingo tickets, provided, however, that 2304
+after the deal has been sold, the owner or lessor shall pay to 2305
+the charitable instant bingo organization the value of any 2306
+
+Sub. H. B. No. 476 Page 80
+As Concurred by the House
+unredeemed instant bingo prizes remaining in the deal of instant 2307
+bingo tickets. 2308
+The charitable instant bingo organization shall pay six 2309
+per cent of the total gross receipts of any deal of instant 2310
+bingo tickets for the purpose of reimbursing the owner or lessor 2311
+for expenses described in this division. 2312
+As used in this division, "expenses" means those items 2313
+provided for in divisions (GG)(4), (5), (6), (7), (8), (12), and 2314
+(13) of section 2915.01 of the Revised Code and that percentage 2315
+of the owner's or lessor's rent for the location where instant 2316
+bingo is conducted. "Expenses," in the aggregate, shall not 2317
+exceed six per cent of the total gross receipts of any deal of 2318
+instant bingo tickets. 2319
+As used in this division, "full gross profit" means the 2320
+amount by which the total receipts of all instant bingo tickets, 2321
+if the deal had been sold in full, exceeds the amount that would 2322
+be paid out if all prizes were redeemed. 2323
+(E) A charitable instant bingo organization shall provide 2324
+the attorney general with all of the following information: 2325
+(1) That the charitable instant bingo organization has 2326
+terminated a contract entered into pursuant to division (B) of 2327
+this section with an owner or lessor of a location; 2328
+(2) That the charitable instant bingo organization has 2329
+entered into a written contract pursuant to division (B) of this 2330
+section with a new owner or lessor of a location; 2331
+(3) That the charitable instant bingo organization is 2332
+aware of conduct by the owner or lessor of a location at which 2333
+instant bingo is conducted that is in violation of this chapter. 2334
+
+Sub. H. B. No. 476 Page 81
+As Concurred by the House
+(F) Division (C) of this section does not apply to a 2335
+volunteer firefighter's organization that is exempt from federal 2336
+income taxation under subsection 501(a) and described in 2337
+subsection 501(c)(3) of the Internal Revenue Code, that conducts 2338
+instant bingo other than at a bingo session on the premises 2339
+where the organization conducts firefighter training, that has 2340
+conducted instant bingo continuously for at least five years 2341
+prior to July 1, 2003, and that, during each of those five 2342
+years, had gross receipts of at least one million five hundred 2343
+thousand dollars. 2344
+Sec. 2915.10. (A) No charitable organization entity that 2345
+conducts bingo or conducts a game of chance pursuant to division 2346
+(D) of section 2915.02 of the Revised Code shall fail to 2347
+maintain the following records for at least three years from the 2348
+date on which the bingo or game of chance is conducted: 2349
+(1) An itemized list of the gross receipts of each bingo 2350
+session, each game of instant bingo by serial number, each 2351
+electronic instant bingo game by serial number, each raffle, 2352
+each punch board game, and each game of chance, and an itemized 2353
+list of the gross profits of each game of instant bingo by 2354
+serial number and each electronic instant bingo game by serial 2355
+number; 2356
+(2) An itemized list of all expenses, other than prizes, 2357
+that are incurred in conducting bingo, the name of each person 2358
+to whom the expenses are paid, and a receipt for all of the 2359
+expenses; 2360
+(3) A list of all prizes awarded during each bingo 2361
+session, each raffle, each punch board game, and each game of 2362
+chance conducted by the charitable organization, the total 2363
+prizes awarded from each game of instant bingo by serial number 2364
+
+Sub. H. B. No. 476 Page 82
+As Concurred by the House
+and each electronic instant bingo game by serial number, and the 2365
+name, address, and social security number of all persons who are 2366
+winners of prizes of six hundred dollars or more in value; 2367
+(4) An itemized list of the recipients of the net profit 2368
+of the bingo or game of chance, including the name and address 2369
+of each recipient to whom the money is distributed, and if the 2370
+organization uses the net profit of bingo, or the money or 2371
+assets received from a game of chance, for any charitable or 2372
+other purpose set forth in division (V) of section 2915.01, 2373
+division (D) of section 2915.02, or section 2915.101 of the 2374
+Revised Code, a list of each purpose and an itemized list of 2375
+each expenditure for each purpose; 2376
+(5) The number of persons who participate in any bingo 2377
+session, raffle, or game of chance that is conducted by the 2378
+charitable organization; 2379
+(6) A list of receipts from the sale of food and beverages 2380
+by the charitable organization entity or one of its auxiliary 2381
+units or societies, if the receipts were excluded from gross 2382
+receipts under division (T) of section 2915.01 of the Revised 2383
+Code; 2384
+(7) An itemized list of all expenses incurred at each 2385
+bingo session, each raffle, each punch board game, or each game 2386
+of instant bingo or electronic instant bingo conducted by the 2387
+charitable organization in the sale of food and beverages by the 2388
+charitable organization entity or by an auxiliary unit or 2389
+society of the charitable organization entity, the name of each 2390
+person to whom the expenses are paid, and a receipt for all of 2391
+the expenses. 2392
+(B) A charitable organization An entity shall keep the 2393
+
+Sub. H. B. No. 476 Page 83
+As Concurred by the House
+records that it is required to maintain pursuant to division (A) 2394
+of this section at its principal place of business in this state 2395
+or at its headquarters in this state and shall notify the 2396
+attorney general of the location at which those records are 2397
+kept. 2398
+(C) The gross profit from each bingo session or game 2399
+described in division (O)(1) or (2) of section 2915.01 of the 2400
+Revised Code shall be deposited into a checking account devoted 2401
+exclusively to the bingo session or game. Payments for allowable 2402
+expenses incurred in conducting the bingo session or game and 2403
+payments to recipients of some or all of the net profit of the 2404
+bingo session or game shall be made only by checks or electronic 2405
+fund transfers drawn on the bingo session or game account. 2406
+(D) Each charitable organization entity shall conduct and 2407
+record an inventory of all of its bingo supplies as of the first 2408
+day of November of each year. 2409
+(E) The attorney general may adopt rules in accordance 2410
+with Chapter 119. of the Revised Code that establish standards 2411
+of accounting, record keeping, and reporting to ensure that 2412
+gross receipts from bingo or games of chance are properly 2413
+accounted for. 2414
+(F) A distributor shall maintain, for a period of three 2415
+years after the date of its sale or other provision, a record of 2416
+each instance of its selling or otherwise providing to another 2417
+person bingo supplies for use in this state. The record shall 2418
+include all of the following for each instance: 2419
+(1) The name of the manufacturer from which the 2420
+distributor purchased the bingo supplies and the date of the 2421
+purchase; 2422
+
+Sub. H. B. No. 476 Page 84
+As Concurred by the House
+(2) The name and address of the charitable organization 2423
+entity or other distributor to which the bingo supplies were 2424
+sold or otherwise provided; 2425
+(3) A description that clearly identifies the bingo 2426
+supplies; 2427
+(4) Invoices that include the nonrepeating serial numbers 2428
+of all paper bingo cards and sheets and all instant bingo deals 2429
+sold or otherwise provided to each charitable organization. 2430
+(G) A manufacturer shall maintain, for a period of three 2431
+years after the date of its sale or other provision, a record of 2432
+each instance of its selling or otherwise providing bingo 2433
+supplies for use in this state. The record shall include all of 2434
+the following for each instance: 2435
+(1) The name and address of the distributor to whom the 2436
+bingo supplies were sold or otherwise provided; 2437
+(2) A description that clearly identifies the bingo 2438
+supplies, including serial numbers; 2439
+(3) Invoices that include the nonrepeating serial numbers 2440
+of all paper bingo cards and sheets and all instant bingo deals 2441
+sold or otherwise provided to each distributor. 2442
+(H) The attorney general or any law enforcement agency may 2443
+do all of the following: 2444
+(1) Investigate any charitable organization, entity 2445
+described in division (A)(1) of section 2915.16 of the Revised 2446
+Code, distributor, or manufacturer or any officer, agent, 2447
+trustee, member, or employee of the organization, entity, 2448
+distributor, or manufacturer; 2449
+(2) Examine the accounts and records of the charitable 2450
+
+Sub. H. B. No. 476 Page 85
+As Concurred by the House
+organization, entity described in division (A)(1) of section 2451
+2915.16 of the Revised Code, distributor, or manufacturer or of 2452
+any officer, agent, trustee, member, or employee of the 2453
+organization, distributor, or manufacturer; 2454
+(3) Conduct inspections, audits, and observations of bingo 2455
+or games of chance; 2456
+(4) Conduct inspections of the premises where bingo or 2457
+games of chance are conducted or where bingo supplies are 2458
+manufactured or distributed; 2459
+(5) Take any other necessary and reasonable action to 2460
+determine if a violation of any provision of this chapter has 2461
+occurred and to determine whether section 2915.11 of the Revised 2462
+Code has been complied with. 2463
+If any law enforcement agency has reasonable grounds to 2464
+believe that a charitable organization, entity described in 2465
+division (A)(1) of section 2915.16 of the Revised Code, 2466
+distributor, or manufacturer or an officer, agent, trustee, 2467
+member, or employee of the organization, entity, distributor, or 2468
+manufacturer has violated any provision of this chapter, the law 2469
+enforcement agency may proceed by action in the proper court to 2470
+enforce this chapter, provided that the law enforcement agency 2471
+shall give written notice to the attorney general when 2472
+commencing an action as described in this division. 2473
+(I) No person shall destroy, alter, conceal, withhold, or 2474
+deny access to any accounts or records of a charitable 2475
+organization, entity described in division (A)(1) of section 2476
+2915.16 of the Revised Code, distributor, or manufacturer that 2477
+have been requested for examination, or obstruct, impede, or 2478
+interfere with any inspection, audit, or observation of bingo or 2479
+
+Sub. H. B. No. 476 Page 86
+As Concurred by the House
+a game of chance, of premises where bingo or a game of chance is 2480
+conducted, or of premises where bingo supplies are manufactured 2481
+or distributed, or refuse to comply with any reasonable request 2482
+of, or obstruct, impede, or interfere with any other reasonable 2483
+action undertaken by, the attorney general or a law enforcement 2484
+agency pursuant to division (H) of this section. 2485
+(J) Whoever violates division (A) or (I) of this section 2486
+is guilty of a misdemeanor of the first degree. 2487
+Sec. 2915.101. Except as otherwise provided by law, a 2488
+charitable (A)(1) A veteran's organization, fraternal 2489
+organization, or sporting organization that is not an 2490
+organization described in division (V)(1) of section 2915.01 of 2491
+the Revised Code and that conducts instant bingo or electronic 2492
+instant bingo, and an entity described in division (A)(1)(c) of 2493
+section 2915.16 of the Revised Code that conducts an online 2494
+raffle, shall distribute the net profit from the proceeds of the 2495
+sale of instant bingo or , electronic instant bingo, or online 2496
+raffles as follows: 2497
+(A)(1) If a veteran's organization, a fraternal 2498
+organization, or a sporting organization conducted the instant 2499
+bingo or electronic instant bingo, the organization shall 2500
+distribute the net profit from the proceeds of the sale of 2501
+instant bingo or electronic instant bingo, as follows: 2502
+(a) For the first two hundred fifty thousand dollars, or a 2503
+greater amount prescribed by the attorney general to adjust for 2504
+changes in prices as measured by the consumer price index as 2505
+defined in section 325.18 of the Revised Code and other factors 2506
+affecting the organization's or entity's expenses, as defined in 2507
+division (GG) of section 2915.01 of the Revised Code, or less of 2508
+net profit from the proceeds of the sale of instant bingo or , 2509
+
+Sub. H. B. No. 476 Page 87
+As Concurred by the House
+electronic instant bingo, or online raffles generated in a 2510
+calendar year: 2511
+(i) At least twenty-five per cent shall be distributed to 2512
+an organization described in division (V)(1) of section 2915.01 2513
+of the Revised Code or to a department or agency of the federal 2514
+government, the state, or any political subdivision. 2515
+(ii) Not more than seventy-five per cent may be deducted 2516
+and retained by the organization or entity for reimbursement of 2517
+or for the organization's or entity's expenses, as defined in 2518
+division (GG) of section 2915.01 of the Revised Code, in 2519
+conducting the instant bingo or , electronic instant bingo game, 2520
+or online raffles. 2521
+(b) For any net profit from the proceeds of the sale of 2522
+instant bingo or , electronic instant bingo, or online raffles 2523
+of more than two hundred fifty thousand dollars or an adjusted 2524
+amount generated in a calendar year: 2525
+(i) A minimum of fifty per cent shall be distributed to an 2526
+organization described in division (V)(1) of section 2915.01 of 2527
+the Revised Code or to a department or agency of the federal 2528
+government, the state, or any political subdivision. 2529
+(ii) Five per cent may be distributed for the 2530
+organization's or entity's own charitable purposes or to a 2531
+community action agency. 2532
+(iii) Forty-five per cent may be deducted and retained by 2533
+the organization or entity for reimbursement of or for the 2534
+organization's or entity's expenses, as defined in division (GG) 2535
+of section 2915.01 of the Revised Code, in conducting the 2536
+instant bingo or , electronic instant bingo game, or online 2537
+raffle. 2538
+
+Sub. H. B. No. 476 Page 88
+As Concurred by the House
+(2) If a veteran's organization, a fraternal organization, 2539
+or a sporting organization an organization or entity that is 2540
+subject to division (A)(1) of this section does not distribute 2541
+the full percentages specified in divisions (A)(1)(a) and (b) of 2542
+this section for the purposes specified in those divisions, the 2543
+organization or entity shall distribute the balance of the net 2544
+profit from the proceeds of the sale of instant bingo or , 2545
+electronic instant bingo, or online raffles not distributed or 2546
+retained for those purposes to an organization described in 2547
+division (V)(1) of section 2915.01 of the Revised Code. 2548
+(B) If a Any other charitable organization other than a 2549
+veteran's organization, a fraternal organization, or a sporting 2550
+organization conducted the that conducts instant bingo or 2551
+electronic instant bingo, the organization shall distribute 2552
+cause one hundred per cent of the net profit from the proceeds 2553
+of the sale of instant bingo or electronic instant bingo to be 2554
+used for the organization's own purposes or distributed to an 2555
+organization another entity described in division (V)(1) of 2556
+section 2915.01 of the Revised Code or to a department or agency 2557
+of the federal government, the state, or any political 2558
+subdivision. 2559
+(C) Nothing in this section prohibits a veteran's 2560
+organization, a fraternal organization, or a sporting an 2561
+organization or entity from distributing any net profit from the 2562
+proceeds of the sale of instant bingo or , electronic instant 2563
+bingo, or online raffles to an organization that is described in 2564
+subsection 501(c)(3) of the Internal Revenue Code when the 2565
+organization that is described in subsection 501(c)(3) of the 2566
+Internal Revenue Code is one that makes donations to other 2567
+organizations and permits donors to advise or direct such 2568
+donations so long as the donations comply with requirements 2569
+
+Sub. H. B. No. 476 Page 89
+As Concurred by the House
+established in or pursuant to subsection 501(c)(3) of the 2570
+Internal Revenue Code. 2571
+Sec. 2915.14. (A) No charitable organization shall conduct 2572
+electronic instant bingo unless all of the following are true: 2573
+(1) The organization is a veteran's organization described 2574
+in division (J) of section 2915.01 of the Revised Code, or is a 2575
+fraternal organization described in division (L) of section 2576
+2915.01 of the Revised Code, and the organization qualified as a 2577
+veteran's organization or fraternal organization, as applicable, 2578
+on or before June 30, 2021. 2579
+(2) The organization is a veteran's organization described 2580
+in subsection 501(c)(4) of the Internal Revenue Code or is, and 2581
+has received from the internal revenue service a determination 2582
+letter that is currently in effect stating that the organization 2583
+is, exempt from federal income taxation under subsection 501(a), 2584
+and is described in subsection 501(c)(7), 501(c)(8), 501(c)(10), 2585
+or 501(c)(19) of the Internal Revenue Code. 2586
+(3) The organization has not conducted a raffle in 2587
+violation of division (B) of section 2915.092 of the Revised 2588
+Code, as that section existed immediately before the effective 2589
+date of this amendment, or in violation of section 2915.19 of 2590
+the Revised Code, using an electronic raffle machine, as 2591
+described in Ohio Veterans and Fraternal Charitable Coalition v. 2592
+DeWine, Case No. 13-CV-13610 (C.P. Franklin Co. February 23, 2593
+2018), at any time on or after January 1, 2022. 2594
+(B) No charitable organization that conducts electronic 2595
+instant bingo shall do any of the following: 2596
+(1) Possess an electronic instant bingo system that was 2597
+not obtained in accordance with this chapter or with any rule 2598
+
+Sub. H. B. No. 476 Page 90
+As Concurred by the House
+adopted under this chapter; 2599
+(2) Conduct electronic instant bingo on any day, at any 2600
+time, or on any premises not specified on the organization's 2601
+type II or type III license issued under section 2915.08 of the 2602
+Revised Code; 2603
+(3) Hold more than one valid license to conduct electronic 2604
+instant bingo at any one time; 2605
+(4) Conduct electronic instant bingo on more than one 2606
+premises or on any premises other than the charitable 2607
+organization's principal place of business; 2608
+(5) Operate more than ten electronic bingo systems at the 2609
+premises on which the charitable organization conducts 2610
+electronic instant bingo under its license; 2611
+(6) Fail to display both of the following conspicuously at 2612
+the premises on which the charitable organization conducts 2613
+electronic instant bingo: 2614
+(a) The charitable organization's bingo license; 2615
+(b) The serial number of each deal of electronic instant 2616
+bingo tickets being sold. 2617
+(7) Permit any person the charitable organization knows, 2618
+or should have known, to be under eighteen years of age to play 2619
+electronic instant bingo; 2620
+(8) Sell or provide to any person an electronic instant 2621
+bingo ticket for a price different from the price displayed on 2622
+the game flare for that deal, except that the charitable 2623
+organization may give a participant who wins an electronic 2624
+instant bingo game an electronic instant bingo ticket as a prize 2625
+in place of a cash prize; 2626
+
+Sub. H. B. No. 476 Page 91
+As Concurred by the House
+(9) Fail, once an electronic instant bingo deal is begun, 2627
+to continue to sell tickets in that deal until all prizes have 2628
+been awarded; 2629
+(10) Permit any person whom the organization knows, or 2630
+should have known, has been convicted of a felony or gambling 2631
+offense in any jurisdiction to be a bingo game operator in the 2632
+conduct of electronic instant bingo; 2633
+(11) Permit a bingo game operator to play electronic 2634
+instant bingo; 2635
+(12)(a) Except as otherwise provided in division (B)(12) 2636
+(b) of this section, pay compensation to a bingo game operator 2637
+for conducting electronic instant bingo. 2638
+(b) Division (B)(12)(a) of this section does not prohibit 2639
+an employee of a veteran's organization or fraternal 2640
+organization from redeeming electronic instant bingo tickets or 2641
+vouchers for the organization's members or invited guests, so 2642
+long as no portion of the employee's compensation is paid from 2643
+any bingo receipts. 2644
+(13) Pay consulting fees to any person in relation to 2645
+electronic instant bingo. 2646
+(C) No person shall sell, offer to sell, or otherwise 2647
+provide or offer to provide an electronic instant bingo system 2648
+to any person for use in this state unless the electronic 2649
+instant bingo system has been approved under section 2915.15 of 2650
+the Revised Code. 2651
+(D) The attorney general shall adopt rules under Chapter 2652
+119. of the Revised Code to ensure the integrity of electronic 2653
+instant bingo, including, but not limited to, rules governing 2654
+all of the following: 2655
+
+Sub. H. B. No. 476 Page 92
+As Concurred by the House
+(1) The requirements to receive a license or endorsement 2656
+to conduct electronic instant bingo; 2657
+(2) The location and number of electronic instant bingo 2658
+systems in use, which shall not exceed ten at the single 2659
+licensed location per organization; 2660
+(3) The times when electronic instant bingo may be 2661
+offered; 2662
+(4) Signage requirements in facilities where electronic 2663
+instant bingo is offered; 2664
+(5) Electronic instant bingo device and system 2665
+specifications, including reveal features and game themes; 2666
+(6) Procedures and standards for the review, approval, 2667
+inspection, and monitoring of electronic instant bingo systems, 2668
+as described in section 2915.15 of the Revised Code; 2669
+(7) Procedures and standards for the review and approval 2670
+of any changes to technology, systems, or games licensed or 2671
+permitted under this chapter; 2672
+(8) The fees to be charged under section 2915.15 of the 2673
+Revised Code for review, approval, inspection, and monitoring of 2674
+electronic instant bingo systems; 2675
+(9) Procedures allowing the attorney general to seek a 2676
+summary suspension of a license to conduct electronic instant 2677
+bingo or a license to manufacture or distribute electronic 2678
+instant bingo systems if the attorney general has good cause to 2679
+believe that the person or organization licensed to conduct 2680
+electronic instant bingo, or the person or organization licensed 2681
+to manufacture or distribute electronic instant bingo systems, 2682
+or any of the organization's employees, officers, directors, 2683
+
+Sub. H. B. No. 476 Page 93
+As Concurred by the House
+agents, representatives, or partners, has violated this chapter 2684
+or a rule adopted under this chapter. 2685
+(E) Whoever knowingly violates division (A), (B), or (C) 2686
+of this section or a rule adopted under division (D) of this 2687
+section is guilty of illegal electronic instant bingo conduct. 2688
+Illegal electronic instant bingo conduct is a misdemeanor of the 2689
+first degree, except that if the offender previously has been 2690
+convicted of a violation of division (A) or (B) of this section 2691
+or of a rule adopted under division (D) of this section, illegal 2692
+instant bingo conduct is a felony of the fifth degree. 2693
+Sec. 2915.092 2915.16. (A)(1) Subject to division (A)(2) 2694
+of this section, a person or An entity to which any of the 2695
+following apply and that has been in continuous existence in 2696
+this state as such for a period of two years may conduct a 2697
+raffle to raise money for the person or entity and does not need 2698
+a license to conduct bingo in order to conduct a raffle drawing 2699
+that is not for profit if the person or entity is any of the 2700
+following: 2701
+(a) Exempt It is exempt from federal income taxation under 2702
+subsection 501(a) and described in subsection 501(c)(3) of the 2703
+Internal Revenue Code;. 2704
+(b) A It is a school district, community school 2705
+established under Chapter 3314. of the Revised Code, STEM school 2706
+established under Chapter 3326. of the Revised Code, or 2707
+chartered nonpublic school;. 2708
+(c) Exempt It is exempt from federal income taxation under 2709
+subsection 501(a) and described in subsection 501(c)(4), 501(c) 2710
+(6), 501(c)(7), 501(c)(8), 501(c)(10), or 501(c)(19) of the 2711
+Internal Revenue Code. 2712
+
+Sub. H. B. No. 476 Page 94
+As Concurred by the House
+(2) If a person or When an entity that is described in 2713
+division (A)(1)(a) or (b) of this section conducts a raffle, the 2714
+entity may keep the entire net profit from the raffle for 2715
+itself. 2716
+(3)(a) When an entity that is described in division (A)(1) 2717
+(c) of this section conducts a traditional raffle, the person or 2718
+entity or a hybrid raffle, the entity shall use or distribute at 2719
+least fifty per cent of the net profit from the raffle to for a 2720
+charitable purpose described in division (V) of section 2915.01 2721
+of the Revised Code, or distribute it to a department or agency 2722
+of the federal government, the state, or any political 2723
+subdivision, and may keep the remainder of the net profit for 2724
+itself. 2725
+(B) Except as provided in division (A) of this section, no 2726
+person shall conduct a raffle drawing that is for profit or a 2727
+raffle drawing that is not for profit. 2728
+(C) Whoever violates division (B) of this section is 2729
+guilty of illegal conduct of a raffle. Except as otherwise 2730
+provided in this division, illegal conduct of a raffle is a 2731
+misdemeanor of the first degree. If the offender previously has 2732
+been convicted of a violation of division (B) of this section, 2733
+illegal conduct of a raffle is a felony of the fifth degree. (b) 2734
+When an entity that is described in division (A)(1)(c) of this 2735
+section conducts an online raffle, the entity shall distribute 2736
+the net profit from the proceeds of the sale of the online 2737
+raffle in accordance with division (A) of section 2915.101 of 2738
+the Revised Code. 2739
+(B) All of the following apply with respect to a 2740
+traditional raffle or a hybrid raffle conducted under this 2741
+section: 2742
+
+Sub. H. B. No. 476 Page 95
+As Concurred by the House
+(1) The entity conducting the raffle may accept electronic 2743
+payment from a participant for a ticket. 2744
+(2) A participant is not required to be physically present 2745
+at the drawing to win a prize. 2746
+(3)(a) Except as otherwise provided in division (B)(3)(b) 2747
+of this section, the entity conducting the raffle may award a 2748
+raffle prize in the form of tangible personal property, real 2749
+property, cash, or a cash equivalent, including a gift card or 2750
+other prepaid or stored value card. 2751
+(b) Except as permitted under division (B)(3)(c) of this 2752
+section, the entity shall not award a raffle prize in the form 2753
+of a ticket, gift card, or credit to participate in bingo or 2754
+other charitable gaming, lottery gaming, sports gaming, casino 2755
+gaming, wagering on horse racing, skill-based amusement 2756
+machines, fantasy contests, schemes of chance, or bookmaking or 2757
+any equivalent of those activities, in this state or in any 2758
+other jurisdiction. 2759
+(c) Division (B)(3)(b) of this section does not prohibit 2760
+an entity from awarding a raffle prize in the form of either of 2761
+the following: 2762
+(i) A raffle ticket for another raffle conducted by the 2763
+entity or a bingo card, instant bingo ticket, or electronic 2764
+instant bingo ticket for other bingo conducted by the entity; 2765
+(ii) A cash equivalent that may be redeemed at any 2766
+business that accepts payment from the issuer of the cash 2767
+equivalent and is not redeemable only at businesses that offer 2768
+gambling. 2769
+(4) If any prize is in the form of cash or a cash 2770
+equivalent, the entity conducting the raffle shall hold the 2771
+
+Sub. H. B. No. 476 Page 96
+As Concurred by the House
+drawing at an event at which participants are invited to be 2772
+physically present. 2773
+(C) In addition to the provisions of division (B) of this 2774
+section, both of the following apply to an entity that conducts 2775
+a hybrid raffle under this section: 2776
+(1) When the entity sells a ticket to a participant over 2777
+the internet or by other remote means, it shall do all of the 2778
+following: 2779
+(a) Inform the participant of all of the following: 2780
+(i) The dates and times during which tickets for the 2781
+raffle are available for sale; 2782
+(ii) When the winner or winners will be determined; 2783
+(iii) A general description of the raffle prizes. 2784
+(b) Require the participant to affirm that the participant 2785
+is at least eighteen years of age and is participating in the 2786
+raffle in compliance with all applicable state and federal laws; 2787
+(c) Provide the participant with the toll-free telephone 2788
+number established under section 3772.062 of the Revised Code 2789
+and a description of the services available at that number; 2790
+(d) Before the drawing is held, either deliver the 2791
+physical ticket to the participant or deliver the ticket's 2792
+unique identifier to the participant in the form of a message to 2793
+which both of the following apply: 2794
+(i) It contains only text, a static image, or both. 2795
+(ii) It does not mimic any other form of bingo or other 2796
+charitable gaming, lottery gaming, sports gaming, casino gaming, 2797
+wagering on horse racing, skill-based amusement machines, 2798
+
+Sub. H. B. No. 476 Page 97
+As Concurred by the House
+fantasy contests, schemes of chance, or bookmaking or any 2799
+equivalent of those activities. 2800
+(2) The entity shall not conduct, promote, or advertise 2801
+the hybrid raffle in any location whose owner or lessor has a 2802
+current contract under section 2915.093 of the Revised Code to 2803
+assist a charitable instant bingo organization in conducting 2804
+instant bingo at that location. 2805
+(D) All of the following apply with respect to an online 2806
+raffle conducted under this section: 2807
+(1) The entity conducting the raffle shall use an online 2808
+raffle platform that is approved by the attorney general under 2809
+section 2915.18 of the Revised Code. 2810
+(2) The entity conducting the raffle shall not permit any 2811
+person the entity knows, or should have known, to be under 2812
+eighteen years of age to participate in the raffle. 2813
+(3) The entity conducting the raffle shall inform each 2814
+participant of all of the following: 2815
+(a) The dates and times during which tickets for the 2816
+raffle are available for sale; 2817
+(b) When the winner or winners will be determined; 2818
+(c) A general description of the raffle prizes. 2819
+(4) The entity conducting the raffle shall provide each 2820
+participant with the toll-free telephone number established 2821
+under section 3772.062 of the Revised Code and a description of 2822
+the services available at that number. 2823
+(5) The entity shall not conduct, promote, or advertise 2824
+the online raffle in any location whose owner or lessor has a 2825
+
+Sub. H. B. No. 476 Page 98
+As Concurred by the House
+current contract under section 2915.093 of the Revised Code to 2826
+assist a charitable instant bingo organization in conducting 2827
+instant bingo at that location. 2828
+(6) No person shall sell, or offer to sell, any ticket for 2829
+the raffle to a participant in a retail business location by 2830
+having the participant directly use or interact with any kiosk, 2831
+machine, or other device, other than the participant's personal 2832
+device. 2833
+(7) No person shall conduct the raffle in a manner that 2834
+mimics any other form of bingo or other charitable gaming, 2835
+lottery gaming, sports gaming, casino gaming, wagering on horse 2836
+racing, skill-based amusement machines, fantasy contests, 2837
+schemes of chance, or bookmaking or any equivalent of those 2838
+activities. 2839
+(8)(a) Except as otherwise provided in division (D)(8)(b) 2840
+of this section, the entity conducting the raffle shall conduct 2841
+the drawing at least twenty-four hours after the last ticket is 2842
+sold for that drawing. 2843
+(b) Division (D)(8)(a) of this section does not apply to 2844
+an online raffle conducted by a designated charitable affiliate 2845
+of a professional or collegiate sports organization. 2846
+(9) A participant in an online raffle is not required to 2847
+be physically present at the drawing to win a prize. 2848
+(10)(a) Except as otherwise provided in division (D)(10) 2849
+(b) of this section, the entity conducting the raffle may award 2850
+a raffle prize only in the form of tangible personal property or 2851
+real property and shall not do either of the following: 2852
+(i) Award any prize in the form of cash or a cash 2853
+equivalent, including a gift card or other prepaid or stored 2854
+
+Sub. H. B. No. 476 Page 99
+As Concurred by the House
+value card, or any prize that would be prohibited under division 2855
+(B)(3)(b) of this section if the raffle were a traditional or 2856
+hybrid raffle; 2857
+(ii) Purchase any tangible personal property or real 2858
+property awarded to a participant as a prize from the 2859
+participant and give the participant cash or a cash equivalent 2860
+in exchange for the property. 2861
+(b) Division (D)(10)(a) of this section does not apply to 2862
+an online raffle conducted by a designated charitable affiliate 2863
+of a professional or collegiate sports organization. The 2864
+designated charitable affiliate may award any raffle prize that 2865
+would be permitted under division (B)(3) of this section if the 2866
+raffle were a traditional or hybrid raffle. 2867
+(E)(1) An entity is not required to register or have a 2868
+license issued under this chapter to conduct a traditional 2869
+raffle. 2870
+(2) Beginning in 2028, an entity shall register with the 2871
+attorney general under section 2915.17 of the Revised Code 2872
+before conducting a hybrid raffle. 2873
+(3) An entity shall obtain a type IV bingo license under 2874
+section 2915.08 of the Revised Code before conducting an online 2875
+raffle. 2876
+Sec. 2915.17. (A)(1) Beginning in 2028, an entity 2877
+described in division (A)(1) of section 2915.16 of the Revised 2878
+Code that desires to conduct a hybrid raffle shall register with 2879
+the attorney general under this section before doing so. 2880
+(2) An initial or renewed raffle registration is valid for 2881
+one year. A registrant shall renew the registrant's registration 2882
+in the same manner as the registrant submitted the registrant's 2883
+
+Sub. H. B. No. 476 Page 100
+As Concurred by the House
+initial registration. 2884
+(3) At the time of an initial or renewed registration, the 2885
+registrant shall pay the attorney general a fee as follows, 2886
+based on the registrant's gross profit from the conduct of 2887
+raffles in the previous calendar year: 2888
+2889
+1 2
+A Gross profit from the conduct of Fee
+raffles in the previous calendar
+year
+B $0 - 24,999 None
+C $25,000 - 49,999 $125
+D $50,000 - 249,999 $300 plus 0.1% of gross profit from
+the conduct of raffles in the
+previous calendar year
+E $250,000 - 499,999 $500 plus 0.1% of gross profit from
+the conduct of raffles in the
+previous calendar year
+F $500,000 - 999,999 $800 plus 0.1% of gross profit from
+the conduct of raffles in the
+previous calendar year
+G $1,000,000 or more $1,000 plus 0.1% of gross profit
+from the conduct of raffles in the
+previous calendar year
+(B) The registration shall be on a form prescribed by the 2890
+
+Sub. H. B. No. 476 Page 101
+As Concurred by the House
+attorney general, shall be signed and sworn to by the 2891
+registrant, and shall contain all of the following: 2892
+(1) The name and post office address of the registrant; 2893
+(2) A statement that the registrant is an entity described 2894
+in division (A)(1) of section 2915.16 of the Revised Code and 2895
+that it has been in continuous existence as such in this state 2896
+for two years immediately preceding the making of the 2897
+registration; 2898
+(3) In the case of a registrant who has not previously 2899
+submitted a registration under this section or been issued a 2900
+bingo license under section 2915.08 of the Revised Code, a 2901
+statement of the registrant's previous history, record, and 2902
+association that is sufficient to establish that the registrant 2903
+is an entity described in division (A)(1) of section 2915.16 of 2904
+the Revised Code, including, if applicable, a copy of a 2905
+determination letter issued by the internal revenue service; 2906
+(4) The amount of the registrant's gross profit from the 2907
+sale of raffle tickets in the previous calendar year; 2908
+(5) An estimate of the registrant's expected gross profit 2909
+from the sale of raffle tickets in the current calendar year; 2910
+(6) Identification of each internet web site through which 2911
+the registrant intends to sell raffle tickets. If the registrant 2912
+later wishes to sell raffle tickets through a different web 2913
+site, the registrant shall submit a notice to the attorney 2914
+general, on a form prescribed by the attorney general, 2915
+identifying the web site before the registrant sells raffle 2916
+tickets through it. 2917
+(7) Any other necessary and reasonable information 2918
+required by the attorney general by rule adopted pursuant to 2919
+
+Sub. H. B. No. 476 Page 102
+As Concurred by the House
+section 111.15 of the Revised Code. 2920
+(C) As soon as practicable after receiving a raffle 2921
+registration under this section, the attorney general shall 2922
+issue the registrant a statement of registration that includes 2923
+the period of validity and any other information the attorney 2924
+general determines is necessary. 2925
+Sec. 2915.18. (A)(1) Before permitting an online raffle 2926
+platform to be used to conduct an online raffle, the distributor 2927
+or manufacturer of an online raffle platform or an entity that 2928
+operates its own online raffle platform as described in division 2929
+(J) of section 2915.081 and division (I) of section 2915.082 of 2930
+the Revised Code shall submit the platform, along with any 2931
+associated equipment or software used to operate, manage, 2932
+monitor, or document any aspect of an online raffle, to an 2933
+independent testing laboratory that is approved by the attorney 2934
+general for testing and evaluation to determine whether the 2935
+platform and associated equipment or software meet the 2936
+requirements of this chapter and of rules adopted under this 2937
+chapter. The testing and evaluation shall include an examination 2938
+of the mechanisms by which the platform randomly selects winning 2939
+raffle tickets and allows for the attorney general to audit the 2940
+platform's compliance with this chapter and rules adopted under 2941
+this chapter. The distributor, manufacturer, or entity shall pay 2942
+all costs of that testing and evaluation. 2943
+(2) If the independent testing laboratory certifies that 2944
+the online raffle platform and associated equipment or software 2945
+meet the requirements of this chapter and of rules adopted under 2946
+this chapter, the distributor, manufacturer, or entity may 2947
+submit the platform and associated equipment or software, along 2948
+with a copy of the laboratory's certification and a fee 2949
+
+Sub. H. B. No. 476 Page 103
+As Concurred by the House
+established by the attorney general by rule under Chapter 119. 2950
+of the Revised Code, to the attorney general for review and 2951
+approval. 2952
+(3) The attorney general shall approve the online raffle 2953
+platform for use in this state if the attorney general 2954
+determines that the platform meets the requirements of this 2955
+chapter and of the rules adopted under this chapter. The rules 2956
+shall include a prohibition against an online raffle platform 2957
+incorporating any entertainment theme that resembles a slot 2958
+machine, such as spinning reels or wheels, or mimicking any 2959
+other form of bingo or other charitable gaming, lottery gaming, 2960
+sports gaming, casino gaming, wagering on horse racing, skill- 2961
+based amusement machines, fantasy contests, schemes of chance, 2962
+or bookmaking or any equivalent of those activities. 2963
+(B) The distributor or operating entity of an approved 2964
+online raffle platform promptly shall notify the attorney 2965
+general of any planned significant change to the operation of 2966
+the platform, as defined by the attorney general by rule. Before 2967
+any such significant change takes effect, the attorney general 2968
+may order that the distributor or entity resubmit the platform, 2969
+along with any associated equipment or software, to an 2970
+independent testing laboratory under division (A) of this 2971
+section as a condition of continued approval of the platform. 2972
+(C) The attorney general may inspect an approved online 2973
+raffle platform and any associated equipment or software at any 2974
+time to ensure that the platform is in compliance with this 2975
+chapter and with the rules adopted under this chapter. If the 2976
+attorney general determines that any person or any online raffle 2977
+platform is in violation of any provision of this chapter or of 2978
+any rule adopted under this chapter, the attorney general may 2979
+
+Sub. H. B. No. 476 Page 104
+As Concurred by the House
+order that the violation immediately cease and may revoke the 2980
+approval of the platform. 2981
+(D) The attorney general may establish by rule adopted 2982
+under Chapter 119. of the Revised Code an annual fee to be paid 2983
+by the distributors or operating entities of online raffle 2984
+platforms in order to pay the cost of monitoring and inspecting 2985
+the platforms under this section. 2986
+Sec. 2915.19. (A) Except as permitted under section 2987
+2915.16 of the Revised Code, no person or entity shall knowingly 2988
+conduct a raffle that is for profit or a raffle that is not for 2989
+profit. 2990
+(B) No entity that conducts a traditional raffle shall 2991
+knowingly fail to conduct the raffle in accordance with division 2992
+(B) of section 2915.16 of the Revised Code. 2993
+(C) No entity that conducts a hybrid raffle shall 2994
+knowingly do either of the following: 2995
+(1) Fail to conduct the raffle in accordance with 2996
+divisions (B) and (C) of section 2915.16 of the Revised Code; 2997
+(2) On or after January 1, 2028, fail to register with the 2998
+attorney general under section 2915.17 of the Revised Code 2999
+before conducting a hybrid raffle. 3000
+(D) No entity that conducts an online raffle shall 3001
+knowingly do either of the following: 3002
+(1) Fail to conduct the raffle in accordance with division 3003
+(D) of section 2915.16 of the Revised Code; 3004
+(2) Fail to have a current and valid type IV bingo license 3005
+issued under section 2915.08 of the Revised Code. 3006
+
+Sub. H. B. No. 476 Page 105
+As Concurred by the House
+(E) No entity described in division (A)(1)(c) of section 3007
+2915.16 of the Revised Code shall knowingly fail to distribute 3008
+the net profit of a raffle in accordance with division (A)(3) of 3009
+that section. 3010
+(C) Whoever violates this section is guilty of illegal 3011
+raffle conduct. Except as otherwise provided in this division, 3012
+illegal raffle conduct is a misdemeanor of the first degree. If 3013
+the offender previously has been convicted of a violation of 3014
+this section, illegal raffle conduct is a felony of the fifth 3015
+degree. 3016
+Section 2. That existing sections 109.32, 109.572, 3017
+2915.01, 2915.07, 2915.08, 2915.081, 2915.082, 2915.092, 3018
+2915.093, 2915.10, 2915.101, and 2915.14 of the Revised Code are 3019
+hereby repealed. 3020
+Section 3. This act does not apply to a raffle for which 3021
+the entity conducting the raffle began selling tickets before 3022
+the effective date of this section. 3023
+Section 4. Notwithstanding any contrary provision of this 3024
+act, an eligible entity that wishes to conduct online raffles 3025
+may apply for a type IV bingo license under section 2915.08 of 3026
+the Revised Code, as amended by this act, only after both of the 3027
+following apply: 3028
+(A) All rules the Attorney General is required to adopt 3029
+under this act with respect to online raffles have taken effect. 3030
+(B) The Attorney General has approved at least one online 3031
+raffle platform for use in this state under section 2915.18 of 3032
+the Revised Code, as enacted by this act. 3033

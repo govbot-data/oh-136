@@ -42,6 +42,10 @@
     {
       "note": "long title",
       "title": "To amend sections 3335.39, 3339.06, 3344.07, 3345.382, 3345.58, 3352.16, and 3364.07 and to enact sections 122.1714 and 3345.162 of the Revised Code to create the Ohio Israel Trade and Innovation Partnership and regarding academic civics centers and American civic literacy courses."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 3335.39, 3339.06, 3344.07, 3345.382, 3345.58, 3352.16, and 3364.07 and to enact sections 122.1714 and 3345.162 of the Revised Code to create the Ohio Israel Trade and Innovation Partnership and regarding academic civics centers and American civic literacy courses."
     }
   ],
   "other_identifiers": [
@@ -176,6 +180,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-19T12:05:36Z"
+      }
+    },
+    {
+      "description": "Sent To The Governor",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:48:37Z"
       }
     }
   ],
@@ -608,6 +624,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb188/06_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb188/06_EN/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -784,6 +815,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb188/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb188/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -794,7 +829,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T12:05:36Z",
+    "logs_latest_update": "2026-12-22T13:48:37Z",
     "text_extraction_latest_update": "2026-12-19T12:08:51.012154Z",
     "text_extraction_from_logs_update": "2026-12-19T12:05:36Z"
   }

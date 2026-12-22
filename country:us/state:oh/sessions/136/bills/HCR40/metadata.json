@@ -36,6 +36,10 @@
     {
       "note": "long title",
       "title": "To urge the Congress of the United States to enact the Ohio River Restoration Program Act to bring clean water, enhanced fish and aquatic wildlife, economic benefits, expanded recreation opportunities, and public health protections to Ohio."
+    },
+    {
+      "note": "long title",
+      "title": "To urge the Congress of the United States to enact the Ohio River Restoration Program Act to bring clean water, enhanced fish and aquatic wildlife, economic benefits, expanded recreation opportunities, and public health protections to Ohio."
     }
   ],
   "other_identifiers": [
@@ -300,6 +304,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr40/05_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr40/05_EN/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -307,6 +326,10 @@
   "sources": [
     {
       "url": "https://www.legislature.ohio.gov/legislation/136/hcr40",
+      "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr40/",
       "note": ""
     },
     {

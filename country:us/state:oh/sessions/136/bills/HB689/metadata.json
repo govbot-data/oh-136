@@ -41,6 +41,10 @@
     {
       "note": "long title",
       "title": "To amend sections 9.39, 109.42, 109.57, 109.573, 109.60, 109.87, 113.051, 149.43, 1901.02, 1901.021, 1901.08, 1901.31, 1905.033, 1907.20, 2335.35, 2743.191, 2930.04, 2930.07, 2930.09, 2930.131, 2935.09, 2935.10, 2935.11, 2951.03, 2953.32, 3781.06, 3781.061, 4503.10, 4505.06, 4505.11, 4507.09, 5122.311, 5321.19, 5321.20, 5322.06, 5589.21, 5589.211, 5713.30, and 5739.029 of the Revised Code and to amend Section 221.40 of H.B. 96 of the 136th General Assembly as subsequently amended to align and modernize fingerprinting and disposition reporting, to allow disclosure of information related to actions to determine paternity, to provide victims with access to the presentence investigation report, to make changes to unclaimed crime victims reparations funds management, to require personal knowledge and a determination of sufficient averments in a private citizen affidavit for arrest or prosecution prior to proceeding, to rename the Garfield Heights Municipal Court to the Newburgh Heights Municipal Court and to require the Court to sit in Newburgh Heights, to make changes to the telemarketing law, to make changes regarding reporting requirements of mayor's courts, to authorize a motor vehicle dealer to apply for a certificate of title on behalf of a nonresident buyer in the buyer's home state, to exempt certain court records and documents from the Public Records Law, to modify the threshold of liability relating to self-service storage spaces, to prohibit political subdivisions from restricting certain actions taken by landlords, to modify the law governing motor vehicle driver's license expiration notifications, to allow electronic signatures for a salvage certificate of title application under certain circumstances, to amend the law related to the custodians of custodial funds, relating to temporary greenhouses and building codes, to establish the Urban Farmer Youth Initiative Pilot Program, to codify certain property tax requirements for agricultural land, and to make an appropriation."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 9.39, 109.42, 109.57, 109.573, 109.60, 109.87, 113.051, 149.43, 1901.02, 1901.021, 1901.08, 1901.31, 1905.033, 1907.20, 2335.35, 2743.191, 2930.04, 2930.07, 2930.09, 2930.131, 2935.09, 2935.10, 2935.11, 2951.03, 2953.32, 3781.06, 3781.061, 4503.10, 4505.06, 4505.11, 4507.09, 5122.311, 5321.19, 5321.20, 5322.06, 5589.21, 5589.211, 5713.30, and 5739.029 of the Revised Code and to amend Section 221.40 of H.B. 96 of the 136th General Assembly as subsequently amended to align and modernize fingerprinting and disposition reporting, to allow disclosure of information related to actions to determine paternity, to provide victims with access to the presentence investigation report, to make changes to unclaimed crime victims reparations funds management, to require personal knowledge and a determination of sufficient averments in a private citizen affidavit for arrest or prosecution prior to proceeding, to rename the Garfield Heights Municipal Court to the Newburgh Heights Municipal Court and to require the Court to sit in Newburgh Heights, to make changes to the telemarketing law, to make changes regarding reporting requirements of mayor's courts, to authorize a motor vehicle dealer to apply for a certificate of title on behalf of a nonresident buyer in the buyer's home state, to exempt certain court records and documents from the Public Records Law, to modify the threshold of liability relating to self-service storage spaces, to prohibit political subdivisions from restricting certain actions taken by landlords, to modify the law governing motor vehicle driver's license expiration notifications, to allow electronic signatures for a salvage certificate of title application under certain circumstances, to amend the law related to the custodians of custodial funds, relating to temporary greenhouses and building codes, to establish the Urban Farmer Youth Initiative Pilot Program, to codify certain property tax requirements for agricultural land, and to make an appropriation."
     }
   ],
   "other_identifiers": [
@@ -176,6 +180,18 @@
       "_processing": {
         "log_file_created": "2026-12-19T12:05:37Z"
       }
+    },
+    {
+      "description": "Sent To The Governor",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:48:38Z"
+      }
     }
   ],
   "sponsorships": [
@@ -295,6 +311,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/06_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/06_EN/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -336,6 +367,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=27185",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: Final Fiscal Note",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29711",
           "media_type": "application/pdf"
         }
       ],
@@ -449,6 +491,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb689/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -459,7 +505,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T12:05:37Z",
+    "logs_latest_update": "2026-12-22T13:48:38Z",
     "text_extraction_latest_update": "2026-12-19T12:08:35.665274Z",
     "text_extraction_from_logs_update": "2026-12-19T12:05:37Z"
   }

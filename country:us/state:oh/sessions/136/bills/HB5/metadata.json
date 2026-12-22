@@ -39,6 +39,10 @@
     {
       "note": "long title",
       "title": "To amend sections 2923.11, 2923.125, 2923.13, and 2923.14 of the Revised Code to make changes to the weapons disability law and the process for relief from disability and to amend section 2923.11 of the Revised Code, as amended by S.B. 278 of the 136th General Assembly, contingent on S.B. 278 of the 136th General Assembly becoming law."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 2923.11, 2923.125, 2923.13, and 2923.14 of the Revised Code to make changes to the weapons disability law and the process for relief from disability and to amend section 2923.11 of the Revised Code, as amended by S.B. 278 of the 136th General Assembly, contingent on S.B. 278 of the 136th General Assembly becoming law."
     }
   ],
   "other_identifiers": [
@@ -173,6 +177,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-19T12:05:36Z"
+      }
+    },
+    {
+      "description": "Sent To The Governor",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:48:37Z"
       }
     }
   ],
@@ -502,6 +518,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb5/05_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb5/05_EN/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -663,6 +694,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb5/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb5/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -673,7 +708,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T12:05:36Z",
+    "logs_latest_update": "2026-12-22T13:48:37Z",
     "text_extraction_latest_update": "2026-12-19T12:08:38.632291Z",
     "text_extraction_from_logs_update": "2026-12-19T12:05:36Z"
   }

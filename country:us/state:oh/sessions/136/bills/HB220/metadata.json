@@ -41,6 +41,10 @@
     {
       "note": "long title",
       "title": "To amend sections 1751.72, 3923.041, and 5160.34 of the Revised Code regarding health insurance and Medicaid program prior authorization requirements."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 1751.72, 3923.041, and 5160.34 of the Revised Code regarding health insurance and Medicaid program prior authorization requirements."
     }
   ],
   "other_identifiers": [
@@ -175,6 +179,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-19T12:05:37Z"
+      }
+    },
+    {
+      "description": "Sent To The Governor",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:48:38Z"
       }
     }
   ],
@@ -424,6 +440,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb220/05_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb220/05_EN/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -563,6 +594,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb220/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb220/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -573,7 +608,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T12:05:37Z",
+    "logs_latest_update": "2026-12-22T13:48:38Z",
     "text_extraction_latest_update": "2026-12-19T12:09:03.635647Z",
     "text_extraction_from_logs_update": "2026-12-19T12:05:37Z"
   }

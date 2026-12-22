@@ -38,6 +38,10 @@
     {
       "note": "long title",
       "title": "To amend section 742.63 and to enact sections 1349.13, 1349.14, 1349.141, 1349.142, 1349.15, 1349.151, 1349.152, 5101.703, 5119.081, and 5123.131 of the Revised Code regarding the carrying of firearms by certain special police officers, to prevent financial exploitation, and to name certain provisions of this act the Protect Our Parents Act."
+    },
+    {
+      "note": "long title",
+      "title": "To amend section 742.63 and to enact sections 1349.13, 1349.14, 1349.141, 1349.142, 1349.15, 1349.151, 1349.152, 5101.703, 5119.081, and 5123.131 of the Revised Code regarding the carrying of firearms by certain special police officers, to prevent financial exploitation, and to name certain provisions of this act the Protect Our Parents Act."
     }
   ],
   "other_identifiers": [
@@ -172,6 +176,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-17T14:26:42Z"
+      }
+    },
+    {
+      "description": "Sent To The Governor",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:48:38Z"
       }
     }
   ],
@@ -445,6 +461,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb321/05_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb321/05_EN/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -486,6 +517,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=27012",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: Final Fiscal Note",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29710",
           "media_type": "application/pdf"
         }
       ],
@@ -584,6 +626,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb321/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb321/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -594,7 +640,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T12:05:36Z",
+    "logs_latest_update": "2026-12-22T13:48:38Z",
     "text_extraction_latest_update": "2026-12-19T12:07:04.915069Z",
     "text_extraction_from_logs_update": "2026-12-19T12:05:36Z"
   }

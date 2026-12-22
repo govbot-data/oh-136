@@ -39,6 +39,10 @@
     {
       "note": "long title",
       "title": "To amend sections 1336.04, 1336.05, 1336.09, 1337.34, 1337.36, 1337.42, 1337.52, 2106.20, 2109.21, 2113.03, 2113.06, 2117.02, 5301.071, 5303.01, 5701.11, 5801.04, 5801.07, 5806.02, 5806.03, 5808.19, 5810.08, 5812.43, 5815.25, and 5816.11; to enact sections 5301.131, 5808.161, 5818.01, 5818.011, 5818.02, 5818.03, 5818.04, 5818.05, 5818.06, 5818.07, 5818.08, 5818.09, 5818.10, 5818.11, 5818.12, 5818.13, 5818.14, 5818.15, 5818.16, 5818.17, 5818.18, 5818.19, 5818.20, 5818.21, 5818.22, 5818.23, 5818.24, 5818.25, 5818.26, 5818.27, 5818.28, 5818.29, 5818.30, 5818.31, 5818.32, 5818.33, 5818.34, 5818.35, 5818.36, and 5818.37; and to repeal section 5808.08 of the Revised Code to modify trust and probate laws, to codify the process of obtaining a Governor's deed for land controlled by the Department of Natural Resources, and to expand actions to quiet title."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 1336.04, 1336.05, 1336.09, 1337.34, 1337.36, 1337.42, 1337.52, 2106.20, 2109.21, 2113.03, 2113.06, 2117.02, 5301.071, 5303.01, 5701.11, 5801.04, 5801.07, 5806.02, 5806.03, 5808.19, 5810.08, 5812.43, 5815.25, and 5816.11; to enact sections 5301.131, 5808.161, 5818.01, 5818.011, 5818.02, 5818.03, 5818.04, 5818.05, 5818.06, 5818.07, 5818.08, 5818.09, 5818.10, 5818.11, 5818.12, 5818.13, 5818.14, 5818.15, 5818.16, 5818.17, 5818.18, 5818.19, 5818.20, 5818.21, 5818.22, 5818.23, 5818.24, 5818.25, 5818.26, 5818.27, 5818.28, 5818.29, 5818.30, 5818.31, 5818.32, 5818.33, 5818.34, 5818.35, 5818.36, and 5818.37; and to repeal section 5808.08 of the Revised Code to modify trust and probate laws, to codify the process of obtaining a Governor's deed for land controlled by the Department of Natural Resources, and to expand actions to quiet title."
     }
   ],
   "other_identifiers": [
@@ -174,6 +178,18 @@
       "_processing": {
         "log_file_created": "2026-12-17T14:26:42Z"
       }
+    },
+    {
+      "description": "Sent To The Governor",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:48:38Z"
+      }
     }
   ],
   "sponsorships": [
@@ -278,6 +294,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb446/05_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb446/05_EN/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -319,6 +350,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=26039",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: Final Fiscal Note",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29708",
           "media_type": "application/pdf"
         }
       ],
@@ -439,6 +481,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb446/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb446/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -449,7 +495,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T12:05:36Z",
+    "logs_latest_update": "2026-12-22T13:48:38Z",
     "text_extraction_latest_update": "2026-12-19T12:07:47.425990Z",
     "text_extraction_from_logs_update": "2026-12-19T12:05:36Z"
   }

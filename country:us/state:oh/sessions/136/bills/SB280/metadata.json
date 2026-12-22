@@ -39,6 +39,10 @@
     {
       "note": "long title",
       "title": "To amend sections 4501.01, 4505.08, 4505.111, 4506.03, 4506.101, 4506.11, 4506.13, 4506.14, 4506.161, 4507.01, 4507.06, 4507.09, 4507.11, 4507.50, 4507.501, and 4513.02 and to enact sections 4503.184, 4505.073, 4506.091, 4506.91, 4507.113, 4513.381, and 4517.222 of the Revised Code to allow for the registration of a high mobility multipurpose wheeled vehicle manufactured for military purposes, commonly known as a humvee, and to make changes to the laws governing driver's licenses, including commercial driver's licenses, and classic motor vehicle auctions."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 4501.01, 4505.08, 4505.111, 4506.03, 4506.101, 4506.11, 4506.13, 4506.14, 4506.161, 4507.01, 4507.06, 4507.09, 4507.11, 4507.50, 4507.501, and 4513.02 and to enact sections 4503.184, 4505.073, 4506.091, 4506.91, 4507.113, 4513.381, and 4517.222 of the Revised Code to allow for the registration of a high mobility multipurpose wheeled vehicle manufactured for military purposes, commonly known as a humvee, and to make changes to the laws governing driver's licenses, including commercial driver's licenses, and classic motor vehicle auctions."
     }
   ],
   "other_identifiers": [
@@ -173,6 +177,18 @@
       ],
       "_processing": {
         "log_file_created": "2026-12-19T12:05:36Z"
+      }
+    },
+    {
+      "description": "Sent To The Governor",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:48:37Z"
       }
     }
   ],
@@ -321,6 +337,21 @@
         },
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb280/04_PH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb280/05_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb280/05_EN/html/",
           "media_type": "text/html"
         }
       ],
@@ -476,6 +507,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb280/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb280/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -486,7 +521,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T12:05:36Z",
+    "logs_latest_update": "2026-12-22T13:48:37Z",
     "text_extraction_latest_update": "2026-12-19T12:06:52.444486Z",
     "text_extraction_from_logs_update": "2026-12-19T12:05:36Z"
   }

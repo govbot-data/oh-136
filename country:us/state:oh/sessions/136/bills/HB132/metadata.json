@@ -39,6 +39,10 @@
     {
       "note": "long title",
       "title": "To amend sections 2903.06, 2903.08, 4508.02, 4511.213, 4737.043, and 4738.03 and to enact section 5501.28 of the Revised Code to increase penalties for failing to slow down or change lanes when approaching specified stationary vehicles, to increase penalties for vehicular homicide and vehicular assault resulting from that offense, to allow licensed motor vehicle salvage dealers to acquire catalytic converters, to exempt certain catalytic converter sales from record keeping and reporting requirements, and to name certain sections of this act Philip Wigal's Law."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 2903.06, 2903.08, 4508.02, 4511.213, 4737.043, and 4738.03 and to enact section 5501.28 of the Revised Code to increase penalties for failing to slow down or change lanes when approaching specified stationary vehicles, to increase penalties for vehicular homicide and vehicular assault resulting from that offense, to allow licensed motor vehicle salvage dealers to acquire catalytic converters, to exempt certain catalytic converter sales from record keeping and reporting requirements, and to name certain sections of this act Philip Wigal's Law."
     }
   ],
   "other_identifiers": [
@@ -174,6 +178,18 @@
       "_processing": {
         "log_file_created": "2026-12-18T13:47:08Z"
       }
+    },
+    {
+      "description": "Sent To The Governor",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:48:37Z"
+      }
     }
   ],
   "sponsorships": [
@@ -305,6 +321,21 @@
         },
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb132/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb132/05_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb132/05_EN/html/",
           "media_type": "text/html"
         }
       ],
@@ -449,6 +480,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb132/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb132/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -459,7 +494,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T12:05:36Z",
+    "logs_latest_update": "2026-12-22T13:48:37Z",
     "text_extraction_latest_update": "2026-12-19T12:07:14.007301Z",
     "text_extraction_from_logs_update": "2026-12-19T12:05:36Z"
   }

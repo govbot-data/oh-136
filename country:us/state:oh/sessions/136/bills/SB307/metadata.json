@@ -37,6 +37,10 @@
     {
       "note": "long title",
       "title": "To amend section 5709.40 of the Revised Code to allow funding for police, firefighting, and emergency medical service facilities in tax increment financing arrangements."
+    },
+    {
+      "note": "long title",
+      "title": "To amend section 5709.40 of the Revised Code to allow funding for police, firefighting, and emergency medical service facilities in tax increment financing arrangements."
     }
   ],
   "other_identifiers": [
@@ -172,6 +176,18 @@
       "_processing": {
         "log_file_created": "2026-12-19T12:05:36Z"
       }
+    },
+    {
+      "description": "Sent To The Governor",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:48:37Z"
+      }
     }
   ],
   "sponsorships": [
@@ -279,6 +295,21 @@
         },
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb307/05_PH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb307/06_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb307/06_EN/html/",
           "media_type": "text/html"
         }
       ],
@@ -423,6 +454,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb307/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb307/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -433,7 +468,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T12:05:36Z",
+    "logs_latest_update": "2026-12-22T13:48:37Z",
     "text_extraction_latest_update": "2026-12-19T12:06:34.344374Z",
     "text_extraction_from_logs_update": "2026-12-19T12:05:36Z"
   }

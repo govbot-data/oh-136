@@ -41,6 +41,10 @@
     {
       "note": "long title",
       "title": "To amend sections 2903.06, 2903.08, 4511.01, 4511.132, 4511.20, 4511.202, 4511.204, 4511.205, 4511.21, 4511.25, 4511.251, 4511.26, 4511.27, 4511.28, 4511.29, 4511.30, 4511.31, 4511.32, 4511.33, 4511.34, 4511.35, 4511.36, 4511.37, 4511.38, 4511.39, 4511.41, 4511.42, 4511.43, 4511.431, 4511.44, 4511.441, 4511.46, 4511.54, 4511.60, 4511.711, 4511.712, 4511.98, and 5501.27 and to enact section 4510.039 of the Revised Code to increase penalties for traffic offenses in construction zones, to increase penalties for vehicular assault and vehicular homicide within an active school zone, to allow a court to impose doubled fines for specified traffic violations in portions of an active school zone, and to name this act Aspen Runnels' Law."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 2903.06, 2903.08, 4511.01, 4511.132, 4511.20, 4511.202, 4511.204, 4511.205, 4511.21, 4511.25, 4511.251, 4511.26, 4511.27, 4511.28, 4511.29, 4511.30, 4511.31, 4511.32, 4511.33, 4511.34, 4511.35, 4511.36, 4511.37, 4511.38, 4511.39, 4511.41, 4511.42, 4511.43, 4511.431, 4511.44, 4511.441, 4511.46, 4511.54, 4511.60, 4511.711, 4511.712, 4511.98, and 5501.27 and to enact section 4510.039 of the Revised Code to increase penalties for traffic offenses in construction zones, to increase penalties for vehicular assault and vehicular homicide within an active school zone, to allow a court to impose doubled fines for specified traffic violations in portions of an active school zone, and to name this act Aspen Runnels' Law."
     }
   ],
   "other_identifiers": [
@@ -175,6 +179,18 @@
       ],
       "_processing": {
         "log_file_created": "2026-12-18T13:47:08Z"
+      }
+    },
+    {
+      "description": "Sent To The Governor",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:48:38Z"
       }
     }
   ],
@@ -608,6 +624,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb203/05_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb203/05_EN/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -649,6 +680,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=24952",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: Final Fiscal Note",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29712",
           "media_type": "application/pdf"
         }
       ],
@@ -747,6 +789,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb203/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb203/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -757,7 +803,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T12:05:36Z",
+    "logs_latest_update": "2026-12-22T13:48:38Z",
     "text_extraction_latest_update": "2026-12-19T12:07:10.418391Z",
     "text_extraction_from_logs_update": "2026-12-19T12:05:36Z"
   }

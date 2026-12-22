@@ -36,6 +36,10 @@
     {
       "note": "long title",
       "title": "To amend sections 4717.01, 4717.12, 4717.24, and 4717.30 and to enact section 517.33 of the Revised Code regarding embalmers, funeral directors, and crematories, and to specify unlawful removal of a gravestone or marker constitutes the crime of receiving stolen property."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 4717.01, 4717.12, 4717.24, and 4717.30 and to enact section 517.33 of the Revised Code regarding embalmers, funeral directors, and crematories, and to specify unlawful removal of a gravestone or marker constitutes the crime of receiving stolen property."
     }
   ],
   "other_identifiers": [
@@ -171,6 +175,18 @@
       "_processing": {
         "log_file_created": "2026-12-19T12:05:37Z"
       }
+    },
+    {
+      "description": "Sent To The Governor",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:48:38Z"
+      }
     }
   ],
   "sponsorships": [
@@ -262,6 +278,21 @@
         },
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb582/04_PS/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb582/05_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb582/05_EN/html/",
           "media_type": "text/html"
         }
       ],
@@ -417,6 +448,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb582/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb582/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -427,7 +462,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T12:05:37Z",
+    "logs_latest_update": "2026-12-22T13:48:38Z",
     "text_extraction_latest_update": "2026-12-19T12:09:00.927162Z",
     "text_extraction_from_logs_update": "2026-12-19T12:05:37Z"
   }

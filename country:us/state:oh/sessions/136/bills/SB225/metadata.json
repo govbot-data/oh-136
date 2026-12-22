@@ -36,6 +36,10 @@
     {
       "note": "long title",
       "title": "To amend sections 111.41, 111.42, 111.99, 149.43, 321.04, 1345.032, 2937.011, 3503.13, 3503.24, and 5103.17 and to enact sections 3107.018, 3107.019, 3513.053, 4501.273, 5103.171, 5180.23, and 5503.102 of the Revised Code to expand the Address Confidentiality Program, to exempt judges', prosecutors', and court of common pleas clerks' addresses from disclosure, to make related changes to the Election Law, to address county treasurer conflicts of interest, to establish requirements for soliciting a fee for providing a copy of a military discharge record, to require a surety to include specific descriptions of property offered as security in the surety's affidavit and any additional evidence of financial responsibility, and regarding availability of information on an advertisement of adoptable children."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 111.41, 111.42, 111.99, 149.43, 321.04, 1345.032, 2937.011, 3503.13, 3503.24, and 5103.17 and to enact sections 3107.018, 3107.019, 3513.053, 4501.273, 5103.171, 5180.23, and 5503.102 of the Revised Code to expand the Address Confidentiality Program, to exempt judges', prosecutors', and court of common pleas clerks' addresses from disclosure, to make related changes to the Election Law, to address county treasurer conflicts of interest, to establish requirements for soliciting a fee for providing a copy of a military discharge record, to require a surety to include specific descriptions of property offered as security in the surety's affidavit and any additional evidence of financial responsibility, and regarding availability of information on an advertisement of adoptable children."
     }
   ],
   "other_identifiers": [
@@ -171,6 +175,18 @@
       "_processing": {
         "log_file_created": "2026-12-17T14:26:42Z"
       }
+    },
+    {
+      "description": "Sent To The Governor",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:48:38Z"
+      }
     }
   ],
   "sponsorships": [
@@ -254,6 +270,21 @@
         },
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb225/04_PH/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb225/05_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb225/05_EN/html/",
           "media_type": "text/html"
         }
       ],
@@ -424,6 +455,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb225/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb225/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -434,7 +469,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T12:05:37Z",
+    "logs_latest_update": "2026-12-22T13:48:38Z",
     "text_extraction_latest_update": "2026-12-19T12:07:22.416299Z",
     "text_extraction_from_logs_update": "2026-12-19T12:05:37Z"
   }

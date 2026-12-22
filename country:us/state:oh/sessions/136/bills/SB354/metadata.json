@@ -36,6 +36,10 @@
     {
       "note": "long title",
       "title": "To amend sections 3301.16, 3313.671, 4723.487, 4723.488, 4729.09, 4729.85, 4730.01, 4730.08, 4730.49, 4730.53, 4731.04, 4731.055, 4731.19, 4731.191, 4731.281, 4743.09, 4760.031, 4772.081, 4772.12, and 5104.014 and to enact sections 2919.08, 3301.532, 4731.12, 4731.121, and 4760.081 of the Revised Code to enact the Interstate Podiatric Medical Licensure Compact; to revise the laws governing anesthesiologist assistants, pharmacist license reciprocity, and continuing education for massage therapists; to affirm the right to continue one's pregnancy; regarding the Ohio Automated Rx Reporting System, ketamine, and telehealth prescribing; and to require parental notification of available exemptions to childhood immunization requirements and to name certain provisions the Parental Clarity on Health Options and Information on Conscientious Exemptions or Parental \"C.H.O.I.C.E.\" Act."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 3301.16, 3313.671, 4723.487, 4723.488, 4729.09, 4729.85, 4730.01, 4730.08, 4730.49, 4730.53, 4731.04, 4731.055, 4731.19, 4731.191, 4731.281, 4743.09, 4760.031, 4772.081, 4772.12, and 5104.014 and to enact sections 2919.08, 3301.532, 4731.12, 4731.121, and 4760.081 of the Revised Code to enact the Interstate Podiatric Medical Licensure Compact; to revise the laws governing anesthesiologist assistants, pharmacist license reciprocity, and continuing education for massage therapists; to affirm the right to continue one's pregnancy; regarding the Ohio Automated Rx Reporting System, ketamine, and telehealth prescribing; and to require parental notification of available exemptions to childhood immunization requirements and to name certain provisions the Parental Clarity on Health Options and Information on Conscientious Exemptions or Parental \"C.H.O.I.C.E.\" Act."
     }
   ],
   "other_identifiers": [
@@ -171,6 +175,18 @@
       "_processing": {
         "log_file_created": "2026-12-19T12:05:37Z"
       }
+    },
+    {
+      "description": "Sent To The Governor",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:48:38Z"
+      }
     }
   ],
   "sponsorships": [
@@ -283,6 +299,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb354/05_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb354/05_EN/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -324,6 +355,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=27724",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: Final Fiscal Note",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29704",
           "media_type": "application/pdf"
         }
       ],
@@ -422,6 +464,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb354/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb354/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -432,7 +478,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T12:05:37Z",
+    "logs_latest_update": "2026-12-22T13:48:38Z",
     "text_extraction_latest_update": "2026-12-19T12:06:49.536568Z",
     "text_extraction_from_logs_update": "2026-12-19T12:05:37Z"
   }

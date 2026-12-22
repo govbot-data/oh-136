@@ -37,6 +37,10 @@
     {
       "note": "long title",
       "title": "To amend sections 135.61, 135.62, 135.621, 135.623, 1733.04, and 1733.24 and to enact section 135.67 of the Revised Code to create the small defense business linked deposit program."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 135.61, 135.62, 135.621, 135.623, 1733.04, and 1733.24 and to enact section 135.67 of the Revised Code to create the small defense business linked deposit program."
     }
   ],
   "other_identifiers": [
@@ -169,6 +173,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-17T14:26:42Z"
+      }
+    },
+    {
+      "description": "Sent To The Governor",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:48:37Z"
       }
     }
   ],
@@ -562,6 +578,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb332/05_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb332/05_EN/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -701,6 +732,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb332/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb332/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -711,7 +746,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-17T14:26:42Z",
+    "logs_latest_update": "2026-12-22T13:48:37Z",
     "text_extraction_latest_update": "2026-12-17T14:28:34.785609Z",
     "text_extraction_from_logs_update": "2026-12-17T14:26:42Z"
   }

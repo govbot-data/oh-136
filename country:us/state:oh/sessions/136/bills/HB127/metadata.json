@@ -40,6 +40,10 @@
     {
       "note": "long title",
       "title": "To amend sections 149.381, 149.43, 3301.16, 3313.753, 3319.2210, 3319.24, 3319.316, 3319.321, 3319.391, and 3327.10 and to enact sections 2307.59, 3301.165, 3301.166, and 3323.015 of the Revised Code regarding student directory information, \"cheating\" resources, RAPBACK notifications, out-of-state educator license reading coursework, IEP teams, nonpublic school chartering, and student cellular telephone use."
+    },
+    {
+      "note": "long title",
+      "title": "To amend sections 149.381, 149.43, 3301.16, 3313.753, 3319.2210, 3319.24, 3319.316, 3319.321, 3319.391, and 3327.10 and to enact sections 2307.59, 3301.165, 3301.166, and 3323.015 of the Revised Code regarding student directory information, \"cheating\" resources, RAPBACK notifications, out-of-state educator license reading coursework, IEP teams, nonpublic school chartering, and student cellular telephone use."
     }
   ],
   "other_identifiers": [
@@ -174,6 +178,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-12-19T12:05:36Z"
+      }
+    },
+    {
+      "description": "Sent To The Governor",
+      "date": "2026-12-21T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-22T13:48:38Z"
       }
     }
   ],
@@ -686,6 +702,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "As Enrolled",
+      "links": [
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb127/06_EN/pdf/",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb127/06_EN/html/",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -851,6 +882,10 @@
     {
       "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb127/",
       "note": ""
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb127/",
+      "note": ""
     }
   ],
   "extras": {},
@@ -861,7 +896,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-19T12:05:36Z",
+    "logs_latest_update": "2026-12-22T13:48:38Z",
     "text_extraction_latest_update": "2026-12-19T12:09:07.854637Z",
     "text_extraction_from_logs_update": "2026-12-19T12:05:36Z"
   }

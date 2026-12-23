@@ -453,10 +453,10 @@
       "classification": ""
     },
     {
-      "note": "Analysis: As Re-reported By House Committee",
+      "note": "Analysis: As Re-referred By House Committee",
       "links": [
         {
-          "url": "https://www.legislature.ohio.gov//download?key=28476",
+          "url": "https://www.legislature.ohio.gov//download?key=28358",
           "media_type": "application/pdf"
         }
       ],
@@ -464,10 +464,10 @@
       "classification": ""
     },
     {
-      "note": "Analysis: As Re-referred By House Committee",
+      "note": "Analysis: As Re-reported By House Committee",
       "links": [
         {
-          "url": "https://www.legislature.ohio.gov//download?key=28358",
+          "url": "https://www.legislature.ohio.gov//download?key=28476",
           "media_type": "application/pdf"
         }
       ],
@@ -490,6 +490,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=26188",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Notes: Final Fiscal Note",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29723",
           "media_type": "application/pdf"
         }
       ],

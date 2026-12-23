@@ -631,10 +631,21 @@
       "classification": ""
     },
     {
+      "note": "Fiscal Notes: Final Fiscal Note",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov//download?key=29728",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Fiscal Notes: As Passed By Senate",
       "links": [
         {
-          "url": "https://www.legislature.ohio.gov//download?key=29663",
+          "url": "https://www.legislature.ohio.gov//download?key=29727",
           "media_type": "application/pdf"
         }
       ],

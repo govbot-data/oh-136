@@ -1111,10 +1111,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb54/00_IN/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb54/00_IN/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -1126,10 +1122,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb54/01_RH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb54/01_RH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -1141,10 +1133,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb54/02_PH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb54/02_PH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -1156,10 +1144,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb54/03_PSC/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb54/03_PSC/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -1171,10 +1155,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb54/04_RS/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb54/04_RS/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -1186,10 +1166,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb54/05_PS/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb54/05_PS/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -1201,10 +1177,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb54/06_CH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb54/06_CH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -1216,10 +1188,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb54/07_EN/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb54/07_EN/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",

@@ -452,10 +452,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hr241/00_IN/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hr241/00_IN/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -467,10 +463,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hr241/01_AH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hr241/01_AH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",

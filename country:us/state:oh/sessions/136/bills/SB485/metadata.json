@@ -80,10 +80,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb485/00_IN/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb485/00_IN/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",

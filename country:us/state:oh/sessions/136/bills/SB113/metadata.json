@@ -239,10 +239,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/00_IN/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/00_IN/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -254,10 +250,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/01_RS/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/01_RS/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -269,10 +261,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/02_PS/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/02_PS/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -284,10 +272,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/03_RH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/03_RH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -299,10 +283,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/04_PH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/04_PH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -314,10 +294,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/05_EN/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb113/05_EN/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -440,6 +416,17 @@
       "links": [
         {
           "url": "https://www.legislature.ohio.gov//download?key=24907",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Additional Documents: Veto Message",
+      "links": [
+        {
+          "url": "https://www.legislature.ohio.gov/assets/legislation/legislation-documents/136/VetoMessageSB113.pdf",
           "media_type": "application/pdf"
         }
       ],

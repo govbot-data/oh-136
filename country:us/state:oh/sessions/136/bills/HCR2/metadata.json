@@ -80,10 +80,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr2/01_AH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr2/01_AH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -95,10 +91,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr2/02_AS/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr2/02_AS/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -110,10 +102,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr2/03_EN/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hcr2/03_EN/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",

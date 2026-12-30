@@ -362,10 +362,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/00_IN/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/00_IN/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -377,10 +373,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/01_RS/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/01_RS/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -392,10 +384,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/02_PS/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/02_PS/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -409,16 +397,8 @@
           "media_type": "application/pdf"
         },
         {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/03_RH/html/",
-          "media_type": "text/html"
-        },
-        {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/05_RH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/05_RH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -430,10 +410,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/04_RCH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/04_RCH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -445,10 +421,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/06_PH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/06_PH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -460,10 +432,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/07_EN/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb306/07_EN/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",

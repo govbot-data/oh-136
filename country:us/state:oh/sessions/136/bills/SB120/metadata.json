@@ -281,10 +281,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/00_IN/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/00_IN/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -296,10 +292,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/01_RS/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/01_RS/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -311,10 +303,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/02_PS/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/02_PS/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -326,10 +314,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/03_RH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/03_RH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -341,10 +325,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/04_RCH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/04_RCH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -356,10 +336,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/05_RH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/05_RH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -371,10 +347,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/06_PH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb120/06_PH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",

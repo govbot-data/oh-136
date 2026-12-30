@@ -160,10 +160,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb423/00_IN/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb423/00_IN/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -175,10 +171,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb423/02_RH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb423/02_RH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -190,10 +182,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb423/03_PH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb423/03_PH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",

@@ -258,10 +258,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sr271/00_IN/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sr271/00_IN/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -273,10 +269,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sr271/01_RS/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sr271/01_RS/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -288,10 +280,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sr271/02_AS/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sr271/02_AS/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -303,10 +291,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sr271/03_EN/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sr271/03_EN/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",

@@ -166,10 +166,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb677/00_IN/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb677/00_IN/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -181,10 +177,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb677/01_RH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb677/01_RH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -196,10 +188,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb677/02_RCH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb677/02_RCH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",

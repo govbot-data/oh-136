@@ -292,6 +292,18 @@
       "_processing": {
         "log_file_created": "2026-12-22T13:48:38Z"
       }
+    },
+    {
+      "description": "Signed By The Governor",
+      "date": "2026-12-28T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T14:01:40Z"
+      }
     }
   ],
   "sponsorships": [
@@ -784,10 +796,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb3/00_IN/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb3/00_IN/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -799,10 +807,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb3/01_RH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb3/01_RH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -814,10 +818,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb3/02_RCH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb3/02_RCH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -829,10 +829,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb3/03_RH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb3/03_RH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -844,10 +840,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb3/04_PH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb3/04_PH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -859,10 +851,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb3/05_RS/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb3/05_RS/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -874,10 +862,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb3/06_PS/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb3/06_PS/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -889,10 +873,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb3/07_CR/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb3/07_CR/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -904,10 +884,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb3/08_EN/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb3/08_EN/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -1162,7 +1138,7 @@
     "division_id": "ocd-division/country:us/state:oh"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-22T13:48:38Z",
+    "logs_latest_update": "2026-12-30T14:01:40Z",
     "text_extraction_latest_update": "2026-12-22T13:50:40.276631Z",
     "text_extraction_from_logs_update": "2026-12-22T13:48:38Z"
   }

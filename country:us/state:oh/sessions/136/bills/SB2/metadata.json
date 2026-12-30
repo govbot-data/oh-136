@@ -324,10 +324,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb2/00_IN/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb2/00_IN/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -341,24 +337,12 @@
           "media_type": "application/pdf"
         },
         {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb2/01_PSC/html/",
-          "media_type": "text/html"
-        },
-        {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb2/02_PSC/pdf/",
           "media_type": "application/pdf"
         },
         {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb2/02_PSC/html/",
-          "media_type": "text/html"
-        },
-        {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb2/03_PSC/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb2/03_PSC/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -370,10 +354,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb2/04_RS/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb2/04_RS/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",
@@ -385,10 +365,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb2/05_PS/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb2/05_PS/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",

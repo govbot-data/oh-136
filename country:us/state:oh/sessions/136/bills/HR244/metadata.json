@@ -56,10 +56,6 @@
         {
           "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hr244/01_AH/pdf/",
           "media_type": "application/pdf"
-        },
-        {
-          "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hr244/01_AH/html/",
-          "media_type": "text/html"
         }
       ],
       "date": "",

@@ -1,10 +1,878 @@
-Title: sb321_04_PH
+Title: 
 Official Title: 
 Source: versions - As Passed by the House
-Media Type: text/html
-Extracted With: BeautifulSoup html.parser
-Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
 
-sb321_04_PH As Passed by the House 136th General Assembly Regular Session	Sub. S. B. No. 321 2025-2026 Senator Schaffer Cosponsors: Senators Patton, Johnson, Antonio, Blackshear, Brenner, Chavez, Cirino, Craig, DeMora, Gavarone, Hicks-Hudson, Ingram, Koehler, Landis, Manning, O'Brien, Reynolds, Roegner, Romanchuk, Timken, Weinstein, Wilkin, Wilson Representatives Abrams, Thomas, C., Ghanbari, LaRe, Plummer, Willis, Brennan, Claggett, Craig, Daniels, Fischer, Hall, D., Holmes, Johnson, Mathews, A., Miller, K., Mullins, Richardson, Robb Blasdel, Roemer, Salvo, Santucci, Schmidt, Sigrist, Somani, Stephens, Troy, White, A., Young To amend section 742.63 and to enact sections 1349.13, 1349.14, 1349.141, 1349.142, 1349.15, 1349.151, 1349.152, 5101.703, 5119.081, and 5123.131 of the Revised Code regarding the carrying of firearms by certain special police officers, to prevent financial exploitation, and to name certain provisions of this act the Protect Our Parents Act. BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO: Section 1. That section 742.63 be amended and sections 1349.13, 1349.14, 1349.141, 1349.142, 1349.15, 1349.151, 1349.152, 5101.703, 5119.081, and 5123.131 of the Revised Code be enacted to read as follows: Sec. 742.63. The board of trustees of the Ohio police and fire pension fund shall adopt rules for the management of the Ohio public safety officers death benefit fund and for disbursements of benefits as set forth in this section. (A) As used in this section: (1) "Member" means all of the following: (a) A member of the Ohio police and fire pension fund, including a member of the fund who has elected to participate in the deferred retirement option plan established under section 742.43 of the Revised Code or a member of or contributor to a police or firemen's relief and pension fund established under former Chapter 521. or 741. of the Revised Code; (b) A member of the state highway patrol retirement system, including a member who is participating in the deferred retirement option plan established under section 5505.50 of the Revised Code; (c) A member of the public employees retirement system who at the time of the member's death was one of the following: (i) A county sheriff or deputy sheriff; (ii) A full-time regular police officer in a municipal corporation or township; (iii) A full-time regular firefighter employed by the state, an instrumentality of the state, a municipal corporation, a township, a joint fire district, or another political subdivision; (iv) A full-time park district ranger or patrol trooper; (v) A full-time law enforcement officer of the department of natural resources; (vi) A full-time department of public safety enforcement agent; (vii) A full-time law enforcement officer of parks, waterway lands, or reservoir lands under the control of a municipal corporation; (viii) A full-time law enforcement officer of a conservancy district; (ix) A correction officer at an institution under the control of a county, a group of counties, a municipal corporation, or the department of rehabilitation and correction; (x) A state university law enforcement officer; (xi) An investigator, as defined in section 109.541 of the Revised Code, or an investigator commissioned as a special agent of the bureau of criminal identification and investigation; (xii) A drug agent, as defined in section 145.01 of the Revised Code; (xiii) A gaming agent, as defined in section 3772.01 of the Revised Code; (xiv) An employee of the department of taxation who has been delegated investigation powers pursuant to section 5743.45 of the Revised Code for the enforcement of Chapters 5728., 5735., 5739., 5741., 5743., and 5747. of the Revised Code (xv) A full-time regional transit authority police officer appointed pursuant to section 306.35 of the Revised Code; (xvi) A full-time port authority special police officer appointed pursuant to section 4582.04 or 4582.28 of the Revised Code. (d) A member of a retirement system operated by a municipal corporation who at the time of death was a full-time law enforcement officer of parks, waterway lands, or reservoir lands under the control of the municipal corporation. (2) Notwithstanding section 742.01 of the Revised Code, "fire or police department" includes a fire department of the state or an instrumentality of the state or of a municipal corporation, township, joint fire district, or other political subdivision, the state highway patrol, a county sheriff's office, the security force of an institution under the control of the department of rehabilitation and correction, the security force of a jail or workhouse under the control of a county, group of counties, or municipal corporation, the security force of a metropolitan, county, or township park district, the security force of lands under the control of the department of natural resources, department of public safety enforcement agents, the security force of parks, waterway lands, or reservoir lands under the control of a municipal corporation, the security force of a conservancy district, the police department of a township or municipal corporation, and the police force of a state university. (3) "Firefighter or police officer" includes a state highway patrol trooper, a county sheriff or deputy sheriff, a correction officer at an institution under the control of a county, a group of counties, a municipal corporation, or the department of rehabilitation and correction, a police officer employed by a township or municipal corporation, a firefighter employed by the state, an instrumentality of the state, a municipal corporation, a township, a joint fire district, or another political subdivision, a full-time park district ranger or patrol trooper, a full-time law enforcement officer of the department of natural resources, a full-time department of public safety enforcement agent, a full-time law enforcement officer of parks, waterway lands, or reservoir lands under the control of a municipal corporation, a full-time law enforcement officer of a conservancy district, and a state university law enforcement officer. (4) "Correction officer" includes, in addition to any correction officer, any correction corporal, sergeant, lieutenant, or captain, and the equivalents of all such persons. (5) "A park district ranger or patrol trooper" means a peace officer commissioned to make arrests, execute warrants, and preserve the peace upon lands under the control of a board of park commissioners of a metropolitan, county, or township park district. (6) "Metropolitan, county, or township park district" means a park district created under the authority of Chapter 511. or 1545. of the Revised Code. (7) "Conservancy district" means a conservancy district created under the authority of Chapter 6101. of the Revised Code. (8) "Law enforcement officer" means an officer commissioned to make arrests, execute warrants, and preserve the peace upon lands under the control of the governmental entity granting the commission. (9) "Department of natural resources law enforcement officer" includes a forest-fire investigator appointed pursuant to section 1503.09 of the Revised Code, a wildlife officer designated pursuant to section 1531.13 of the Revised Code, and a natural resources officer appointed pursuant to section 1501.24 of the Revised Code. (10) "Retirement eligibility date" means the last day of the month in which a deceased member would have first become eligible, had the member lived, for the retirement pension provided under section 145.332, Chapter 145., 521., or 741., division (C)(1) of section 742.37, or division (A)(1) of section 5505.17 of the Revised Code or provided by a retirement system operated by a municipal corporation. (11) "Death benefit amount" means an amount equal to the full monthly salary received by a deceased member prior to death plus any increases in salary that would have been granted the deceased member. (12) "Killed in the line of duty" means either of the following: (a) Death in the line of duty; (b) Death from injury sustained in the line of duty, including heart attack or other fatal injury or illness caused while in the line of duty. (13) "Maximum pension eligibility date" means the date on which a deceased member would have become eligible for the maximum annual retirement allowance or pension that may be paid to a member from the member's retirement system, as specified in section 145.33, 145.332, 742.37, or 5505.17 of the Revised Code or as provided by a retirement system operated by a municipal corporation, had the member continued to accrue service credit from that system. (B) A spouse of a deceased member shall receive a death benefit each month equal to the full death benefit amount, provided that the deceased member was a firefighter or police officer killed in the line of duty and there are no surviving children eligible for a benefit under this section. The spouse shall receive this benefit during the spouse's natural life until the deceased member's maximum pension eligibility date, on which date the benefit provided under this division shall terminate. (C)(1) If a member killed in the line of duty as a firefighter or police officer is survived only by a child or children, the child or children shall receive a benefit each month equal to the full death benefit amount. If there is more than one surviving child, the benefit shall be divided equally among these children. (2) If the death benefit paid under this division is divided among two or more surviving children and any of the children become ineligible to continue receiving a portion of the benefit as provided in division (H) of this section, the full death benefit amount shall be paid to the remaining eligible child or divided among the eligible children so that the benefit paid to the remaining eligible child or children equals the full death benefit amount. (3) Notwithstanding divisions (C)(1) and (2) of this section, all death benefits paid under this division shall terminate on the deceased member's maximum pension eligibility date. (D) If a member killed in the line of duty as a firefighter or police officer is survived by both a spouse and a child or children, the monthly benefit provided shall be as follows: (1)(a) If there is a surviving spouse and one surviving child, the spouse shall receive an amount each month equal to one-half of the full death benefit amount and the child shall receive an amount equal to one-half of the full death benefit amount. (b) If the surviving spouse dies or the child becomes ineligible as provided in division (H) of this section, the surviving spouse or child remaining eligible shall receive the full death benefit amount. (2)(a) If there is a surviving spouse and more than one child, the spouse shall receive an amount each month equal to one-third of the full death benefit amount and the children shall receive an amount, equally divided among them, equal to two-thirds of the full death benefit amount. (b) If a spouse and more than one child each are receiving a death benefit under division (D)(2)(a) of this section and the spouse dies, the children shall receive an amount each month, equally divided among them, equal to the full death benefit amount. (c) If a spouse and more than one child each are receiving a benefit under division (D)(2)(a) of this section and any of the children becomes ineligible to receive a benefit as provided in division (H) of this section, the spouse and remaining eligible child or children shall receive a death benefit as follows: (i) If there are two or more remaining eligible children, the spouse shall receive an amount each month equal to one-third of the full death benefit amount and the children shall receive an amount each month, equally divided among them, equal to two-thirds of the full death benefit amount; (ii) If there is one remaining eligible child, the spouse shall receive an amount each month equal to one-half of the full death benefit amount, and the child shall receive an amount each month equal to one-half of the full death benefit amount. (d) If a spouse and more than one child each are receiving a benefit under division (D)(2)(a) of this section and all of the children become ineligible to receive a benefit as provided in division (H) of this section, the spouse shall receive the full death benefit amount. (3) Notwithstanding divisions (D)(1) and (2) of this section, death benefits paid under this division to a surviving spouse shall terminate on the member's maximum pension eligibility date. Death benefits paid to a surviving child or children shall terminate on the deceased member's maximum pension eligibility date unless earlier terminated pursuant to division (H) of this section. (E) If a member, on or after January 1, 1980, is killed in the line of duty as a firefighter or police officer and is survived by only a parent or parents dependent upon the member for support, the parent or parents shall receive an amount each month equal to the full death benefit amount. If there is more than one surviving parent dependent upon the deceased member for support, the death benefit amount shall be divided equally among the surviving parents. On the death of one of the surviving parents, the full death benefit amount shall be paid to the other parent. (F)(1) The following shall receive a monthly death benefit under this division: (a) A surviving spouse whose benefits are terminated in accordance with division (B) or (D)(3) of this section on the deceased member's maximum pension eligibility date, or who would qualify for a benefit under division (B) or (D) of this section except that the deceased member reached the member's maximum pension eligibility date prior to the member's death; (b) A qualified surviving spouse of a deceased member of or contributor to a police or firemen's relief and pension fund established under former Chapter 521. or 741. of the Revised Code who was a firefighter or police officer killed in the line of duty. (2) The monthly death benefit shall be seventy-five per cent of an amount equal to the monthly salary received by the deceased member prior to the member's death, plus any salary increases the deceased member would have received prior to the member's maximum pension eligibility date. The benefit shall terminate on the surviving spouse's death. (3) A benefit granted to a surviving spouse under division (F)(1)(b) of this section shall commence on the first day of the month immediately following receipt by the board of a completed application on a form provided by the board and any evidence the board may require to establish that the deceased spouse was killed in the line of duty. (G)(1) If there is not a surviving spouse eligible to receive a death benefit under division (F) of this section or the surviving spouse receiving a death benefit under that division dies, a surviving child or children whose benefits under division (C) or (D) of this section are or have been terminated pursuant to division (C)(3) or (D)(3) of this section or who would qualify for a benefit under division (C) or (D) of this section except that the deceased member reached the member's maximum pension eligibility date prior to the member's death shall receive a monthly death benefit under this division. The monthly death benefit shall be seventy-five per cent of an amount equal to the monthly salary received by the deceased member prior to the member's death, plus any salary increases the member would have received prior to the member's maximum pension eligibility date. If there is more than one surviving child, the benefit shall be divided equally among the surviving children. (2) If two or more surviving children each are receiving a benefit under this division and any of those children becomes ineligible to continue receiving a benefit as provided in division (H) of this section, the remaining eligible child or children shall receive an amount equal to seventy-five per cent of the monthly salary received by the deceased member prior to death, plus any salary increases the deceased member would have received prior to the member's maximum pension eligibility date. If there is more than one remaining eligible child, the benefit shall be divided equally among the eligible children. (H)(1) Except as provided in division (H)(3) of this section, before January 1, 2017, a death benefit paid to a surviving child under division (C), (D), or (G) of this section shall terminate on the earlier of the death of the child or the child attaining age eighteen, unless the child is unmarried, under age twenty-two, and is attending an institution of learning or training pursuant to a program designed to complete in each school year the equivalent of at least two-thirds of the full-time curriculum requirements of the institution, as determined by the trustees of the fund. (2) Except as provided in division (H)(3) of this section, effective January 1, 2017, a death benefit paid to a surviving child under division (C), (D), or (G) of this section shall terminate on the earlier of the death of the child, the child attaining twenty-two years of age, or marriage. Benefits to a surviving child who is at least eighteen years of age but under twenty-two years of age that under a former version of this section never commenced or were terminated due to a lack of attendance at an institution of learning or training and not commenced or resumed before January 1, 2017, shall commence or resume on the first day of the month immediately following receipt by the board of an application on a form provided by the board if the application is received on or before December 31, 2017. These benefits terminate on the child attaining twenty-two years of age. (3) If, regardless of age, a surviving child who at the time of the member's death because of physical or mental disability is totally dependent upon the deceased member for support at the time of death, the death benefit shall terminate on the child's death or when the child has recovered from the disability. (I) Acceptance of any death benefit under this section does not prohibit a spouse or child from receiving other benefits provided under the Ohio police and fire pension fund, the state highway patrol retirement system, the public employees retirement system, or a retirement system operated by a municipal corporation. (J) No person shall receive a benefit under this section if any of the following occur: (1) The member's accumulated contributions under this chapter or Chapter 145. or 5505. of the Revised Code are refunded unless the member had been a member of the public employees retirement system and had fewer than eighteen months of total service credit at the time of death. (2) In the case of a full-time park district ranger or patrol trooper, a full-time law enforcement officer of the department of natural resources, a full-time law enforcement officer of parks, waterway lands, or reservoir lands under the control of a municipal corporation, a full-time law enforcement officer of a conservancy district, a correction officer at an institution under the control of a county, group of counties, or municipal corporation, or a member of a retirement system operated by a municipal corporation who at the time of the member's death was a full-time law enforcement officer of parks, waterway lands, or reservoir lands under the control of the municipal corporation, the member died prior to April 9, 1981, in the case of a benefit under division (B), (C), or (D) of this section, or prior to January 1, 1980, in the case of a benefit under division (E) of this section. (3) In the case of a full-time department of public safety enforcement agent who prior to June 30, 1999, was a liquor control investigator of the department of public safety, the member died prior to December 23, 1986; (4) In the case of a full-time department of public safety enforcement agent other than an enforcement agent who, prior to June 30, 1999, was a liquor control investigator, the member died prior to June 30, 1999. (K) A surviving spouse whose benefit was terminated prior to June 30, 1999, due to remarriage shall receive a benefit under division (B), (D), or (F) of this section beginning on the first day of the month following receipt by the board of an application on a form provided by the board. The benefit amount shall be determined as of that date. (1) If the benefit will begin prior to the deceased member's maximum pension eligibility date, it shall be paid under division (B) or (D) of this section and shall terminate as provided in those divisions. A benefit paid to a surviving spouse under division (D) of this section shall be determined in accordance with that division, even if benefits paid to surviving children are reduced as a result. (2) If the benefit will begin on or after the deceased member's maximum pension eligibility date, it shall be paid under division (F) of this section and shall terminate as provided in that division. A benefit paid to a surviving spouse under division (F) of this section shall be determined in accordance with that division, even if benefits paid to surviving children are terminated as a result. (L)(1) If both of the following apply, death benefit payments to a surviving spouse or surviving child under division (B) or (C) of this section that under a former version of this section terminated before the effective date of this amendment December 27, 2018, shall resume in accordance with division (L)(2) of this section: (a) Death benefit payments under the applicable division terminated on the deceased member's retirement eligibility date under division (B), (C), or (D)(3) of this section as it existed at the time of the benefit termination; (b) The deceased member's maximum pension eligibility date is after the effective date of this amendment December 27, 2018. (2) A surviving spouse or surviving child's death benefit payment that resumes under division (L) of this section shall be paid as provided in division (B) or (C) of this section, as applicable. The benefit shall continue until the deceased member's maximum pension eligibility date, at which time the benefit shall terminate. A surviving spouse or surviving child is not entitled to any additional payment under this division for the time between the deceased member's retirement eligibility date under a former version of this section and the effective date of this amendment December 27, 2018. (3) Any monthly death benefit a surviving spouse or surviving child receives under division (F) of this section ceases during the time that the spouse or child receives benefit payments under division (L)(2) of this section. The monthly death benefit payable under division (F) of this section shall resume following the deceased member's maximum pension eligibility date in the manner specified in that division. Sec. 1349.13. As used in sections 1349.13 to 1349.152 of the Revised Code: (A) "Depository institution" means a bank, savings bank, savings and loan association, or credit union that is subject to regulation or supervision by the United States or any state. "Depository institution" includes an employee of any such institution. (B) "Division" means the division of financial institutions in the department of commerce or the superintendent of financial institutions. (C) "Eligible adult" means either of the following: (1) A person sixty years of age or older; (2) A vulnerable adult eligible to receive protective services pursuant to sections 5101.60 to 5101.71 of the Revised Code. (D) "Financial exploitation" means any of the following: (1) The wrongful or unauthorized taking, withholding, directing, appropriation, or use of money, assets, or property of an eligible adult; (2) Any act or omission by a person, including through the use of a power of attorney or guardianship of an eligible adult, to do either of the following: (a) Obtain control, through deception, intimidation, or undue influence, of money, assets, or property of an eligible adult and thereby deprive the eligible adult of the ownership, use, benefit, or possession of the money, assets, or property; (b) Convert money, assets, or property of an eligible adult and thereby deprive the eligible adult of the ownership, use, benefit, or possession of the money, assets, or property; (3) Conduct that is theft in violation of section 2913.02 of the Revised Code; (4) Exploitation as defined in section 5101.60 of the Revised Code. (E) "Transaction" includes a disbursement from an account. (F)(1) "Trusted contact" means a natural person eighteen years of age or older whom the eligible adult has expressly identified and recorded in a depository institution's books and records as the person who may be contacted about the account or the eligible adult to address possible financial exploitation or to confirm the specifics of any of the following: (a) The eligible adult's current contact information or health status; (b) The identity of any conservator, executor, trustee, or individual or entity granted a power of attorney; (c) Any other concern reasonably related to the administration of the account. (2) "Trusted contact" may include a joint account owner, an individual or entity who has been granted a power of attorney, a family member, a legal guardian, or another person reasonably associated with the eligible adult. (G) "Vulnerable adult" means a person who meets all of the following: (1) Is sixty years of age or older; (2) Is disabled by the infirmities of aging or who has a physical or mental impairment that prevents the person from providing for the person's own care or protection; (3) Resides in an independent living arrangement, as defined in section 5101.60 of the Revised Code. Sec. 1349.14. (A) If a depository institution has reasonable cause to believe that an eligible adult may be subject to past, current, or attempted financial exploitation, then both of the following apply: (1) The depository institution shall follow any internal written policy, program, plan, or procedure adopted by the depository institution for the purpose of establishing protocols for the reporting of past, current, or attempted financial exploitation. (2)(a)(i) The depository institution may place a hold on any transaction impacted by the past, current, or attempted financial exploitation for as long as necessary to resolve the situation as quickly as reasonably practicable. (ii) Except as provided in division (A)(2)(b) of this section, such a hold shall not exceed sixty days. (b) At any time, the division, a law enforcement agency that has jurisdiction in the matter, the county department of job and family services acting within its jurisdiction, or a court of competent jurisdiction may terminate or extend a hold placed under division (A)(2)(a) this section. (c) The depository institution that placed a hold under division (A)(2)(a) of this section may terminate the hold at any time, subject to any binding court order or other lawful directive. (B)(1) The depository institution shall report any transactional hold placed pursuant to division (A)(2) of this section, along with a summary of the facts and circumstances leading up to the hold, in writing, immediately to the county department of job and family services for the county in which the eligible adult resides, to a law enforcement agency that has jurisdiction over the matter, or both, as the depository institution reasonably and in good faith determines appropriate based on the information then known. Uncertainty regarding the appropriate recipient under this division does not, by itself, require the report be submitted to both potential recipients. (2) The summary required by division (B)(1) of this section may be reported via electronic means. (3) Nothing in division (B)(1) of this section delays or excuses a report required under section 5101.63 of the Revised Code or federal law. (C)(1) The depository institution making a report pursuant to division (B) of this section may continue the transactional hold in either of the following circumstances: (a) At the request of an investigating federal agency, state agency, or local agency; (b) While awaiting a response from an entity to which the depository institution submitted a report under division (B) of this section. (2) A continuation described in division (C)(1) of this section remains subject to division (A)(2)(a)(ii) of this section, unless the continuation is an extension authorized in division (A)(2)(b) of this section. (3) Failure of an entity described in division (C)(1)(b) of this section to respond does not alone authorize continuation of a hold beyond the period described in (A)(2)(a)(ii) of this section without an extension described in division (A)(2)(b) of this section. (4) An acknowledgement of receipt or a screening decision based solely on lack of jurisdiction from an entity described in division (C)(1)(a) or (b) of this section does not, by itself, require termination of an otherwise authorized hold. (D) Nothing in this section shall be construed as limiting a depository institution's ability to seek injunctive relief from a court of competent jurisdiction at any time for any past, current, or attempted financial exploitation. Sec. 1349.141. (A)(1) Except as provided in division (C) of this section, if the depository institution places a hold pursuant to section 1349.14 of the Revised Code, then it may notify, in writing, one or more parties authorized to transact business on the account of the hold and the reason for the hold. (2) In addition to the notice provided under division (A)(1) of this section, the depository institution, at the institution's discretion, may also provide the notification to any trusted contact on the account. (B) The notification provided under division (A) of this section may be provided by electronic means. (C) Except to the extent otherwise required by law, a depository institution shall not send a notification under this section to any party it reasonably believes has engaged in, is engaging in, has attempted to engage in, or will attempt to engage in the suspected financial exploitation of the eligible adult. (D) This section does not do either of the following: (1) Prohibit a depository institution from providing a notification independently required by another law; (2) Authorize a depository institution to make a disclosure prohibited by another law. Sec. 1349.142. Any record of a transactional hold under sections 1349.13 to 1349.152 of the Revised Code, any report relating to the hold, and any notification of the hold shall be maintained by the depository institution for not less than five years. Sec. 1349.15. (A) Before placing a hold on a disbursement or transaction pursuant to section 1349.14 of the Revised Code, a depository institution shall do both of the following: (1) Conduct training for employees described in division (B) of this section as soon as reasonably practicable and maintain a written record of all training conducted, if such training is developed. With respect to an individual who begins employment with a depository institution after the effective date of this section, such training, if developed, shall be conducted within one year after the date on which the individual becomes employed by, or affiliated or associated with, the depository institution; (2) Develop, maintain, and enforce written procedures regarding the manner in which suspected financial exploitation is reviewed internally, including, if applicable, the manner in which suspected financial exploitation is required to be reported to supervisory personnel. (B)(1) A depository institution may develop training policies or programs reasonably designed to educate employees who perform or approve transactions on behalf of customers on issues pertaining to financial exploitation of eligible adults. (2) A depository institution may use training materials or best practices developed by the attorney general. (C) Training completed in accordance with the Bank Secrecy Act, 31 U.S.C. 5311 et seq., or similar anti-fraud programs satisfy the training requirement imposed under division (A)(1) of this section, if the training addresses financial exploitation or fraud. Sec. 1349.151. (A) Any person participating in good faith in any of the following pursuant to sections 1349.13 to 1349.152 of the Revised Code is immune from any civil or administrative liability arising from that participation: (1) Making a report pursuant to section 1349.14 of the Revised Code; (2) Placing, maintaining, modifying, extending, or terminating a transactional hold, as authorized by law; (3) Providing or withholding a notification under section 1349.141 of the Revised Code. (B) Nothing in sections 1349.13 to 1349.152 of the Revised Code does either of the following: (1) Creates an affirmative duty or obligation for a person to place a transactional hold. No civil or administrative liability arises solely from a person's decision not to place a transactional hold under those sections. Nothing in division (B)(1) of this section delays or excuses a report required under section 5101.63 of the Revised Code or federal law. (2) Creates a duty or obligation for a depository institution to seek or obtain injunctive relief, an order extending a hold, or other judicial relief. No civil or administrative liability arises solely from a person's decision not to seek or obtain that relief or order under those sections. (C) A depository institution acting in good faith in reliance on a direction or order concerning a transactional hold issued by the division, a law enforcement agency, a county department of job and family services, a federal agency, a state agency, or a court is immune from civil or administrative liability arising from that reliance, unless the institution has actual knowledge that the direction or order is invalid or is no longer in effect. (D) An immaterial technical or procedural error does not, by itself, defeat immunity otherwise available under this section Sec. 1349.152. The superintendent of financial institutions may adopt rules in accordance with Chapter 119. of the Revised Code to implement the requirements of sections 1349.13 to 1349.151 of the Revised Code. Sec. 5101.703. (A) As used in this section: (1) "Petitioner" means the county department of job and family services, the department's designee, or the county prosecutor that brings a petition pursuant to section 5101.701 or 5101.702 of the Revised Code, an adult, or a person empowered to act on behalf of an adult pursuant to Chapter 1337. of the Revised Code. (2) "Unascertainable person" means a person whose identity cannot be determined or whose identity is unknown, and who has communicated with an adult through any means that make tracing the person's identity impractical. (B)(1) If the petitioner seeks a temporary protection order against an unascertainable person or seeks to stop the proposed transfer of the adult's funds or property to an unascertainable person, the petitioner shall file with the court a sworn affidavit that includes the following: (a) The facts leading the petitioner to believe that the person is an unascertainable person; (b) Information regarding how the unascertainable person and the adult have been in contact; (c) All identifying information for the unascertainable person that is known to the petitioner or the adult, including pseudonyms, tax identification numbers, electronic mail addresses, telephone numbers, software application programs used, or social media usernames and handles; (d) The facts leading the petitioner to believe that a proposed or initiated transfer of funds or property by the adult is a response to a fraudulent request by the unascertainable person; (e) A description of the petitioner's attempts to identify the unascertainable person, including whether the same method of communication that the unascertainable person used to communicate with the adult was used. (2) If the court determines that the person is an unascertainable person based on the petitioner's affidavit, the court shall enter an order requiring the petitioner to serve the unascertainable person through the same means of communication that the unascertainable person used to communicate with the adult or through another means of communication the court determines is reasonably calculated to provide notice to the unascertainable person under the circumstances. The substitute service shall be made not later than two working days after the date the court issues the order. (3) The petitioner shall file with the court proof, including a sworn affidavit with screenshots if available, that the petitioner has attempted to serve the unascertainable person in accordance with division (B)(2) of this section. This constitutes substitute service on the unascertainable person. (C) In accordance with an order issued under section 5101.701 or 5101.702 of the Revised Code, and if using substitute service in accordance with this section, a proposed transfer of funds or property in dispute may be held for up to thirty days, beginning on the date of the issuance of the order, before such funds or property may be distributed for the benefit of the adult. (D) The provisions of this section shall be construed in such a way as to best operate for the benefit and protection of an adult in need of protective services. Sec. 5119.081. (A) As used in this section: (1) "Firearm" has the same meaning as in section 2923.11 of the Revised Code. (2) "Special police officer" means a special police officer designated under section 5119.08 of the Revised Code. (B) Subject to divisions (C), (D), and (E) of this section, the director of behavioral health shall not prohibit a special police officer, while on duty on the behalf of an institution under the jurisdiction of the department of behavioral health, from carrying or possessing a firearm in any of the following circumstances: (1) When escorting a patient outside of the institution; (2) When operating one or more of the institution's metal detectors; (3) When patrolling the institution's grounds. (C) A special police officer shall not possess, carry, or discharge a firearm while on duty on the behalf of an institution under the jurisdiction of the department unless the special police officer does all of the following: (1) Obtains all necessary firearm certifications in accordance with policies adopted by the department; (2) Satisfies all training requirements adopted by the department; (3) Satisfies any other firearm policies adopted by the department. (D) A special police officer shall not possess, carry, or discharge a firearm or possess, carry, or use ammunition while on duty on the behalf of an institution under the jurisdiction of the department unless the firearm or ammunition has been issued to the special police officer by the department or otherwise approved by the department. (E) A special police officer who is under investigation for alleged violations of standards of conduct, including work rules, policies, or having pending criminal charges, is prohibited from carrying or possessing a firearm under division (B) of this section until a pending investigation is resolved or authorization is granted by the director of behavioral health. (F) Notwithstanding section 2743.02 of the Revised Code, the state does not waive its immunity from liability, nor does it consent to be sued for damage, injury, or death caused by or related to the possession or use of a firearm by a special police officer. Sec. 5123.131. (A) As used in this section: (1) "Firearm" has the same meaning as in section 2923.11 of the Revised Code. (2) "Special police officer" means a special police officer designated under section 5123.13 of the Revised Code. (B) Subject to divisions (C), (D), and (E) of this section, the director of developmental disabilities shall not prohibit a special police officer, while on duty on the behalf of an institution under the jurisdiction of the department of developmental disabilities, from carrying or possessing a firearm in any of the following circumstances: (1) When escorting a resident outside of the institution; (2) When operating one or more of the institution's metal detectors; (3) When patrolling the institution's grounds. (C) A special police officer shall not possess, carry, or discharge a firearm while on duty on the behalf of an institution under the jurisdiction of the department unless the special police officer does all of the following: (1) Obtains all necessary firearm certifications in accordance with policies adopted by the department; (2) Satisfies all training requirements adopted by the department; (3) Satisfies any other firearm policies adopted by the department. (D) A special police officer shall not possess, carry, or discharge a firearm or possess, carry, or use ammunition while on duty on the behalf of an institution under the jurisdiction of the department unless the firearm or ammunition has been issued to the special police officer by the department or otherwise approved by the department. (E) A special police officer who is under investigation for alleged violations of standards of conduct, including work rules, policies, or having pending criminal charges, is prohibited from carrying or possessing a firearm under division (B) of this section until a pending investigation is resolved or authorization is granted by the director of developmental disabilities. (F) Notwithstanding section 2743.02 of the Revised Code, the state does not waive its immunity from liability, nor does it consent to be sued for damage, injury, or death caused by or related to the possession or use of a firearm by a special police officer. Section 2. That existing section 742.63 of the Revised Code is hereby repealed. Section 3. Sections 1349.13 to 1349.152 and 5101.703 of the Revised Code, as enacted by this act, shall be known as the Protect Our Parents Act.
+As Passed by the House
+136th General Assembly
+Regular Session Sub. S. B. No. 321
+2025-2026
+Senator Schaffer
+Cosponsors: Senators Patton, Johnson, Antonio, Blackshear, Brenner, Chavez,
+Cirino, Craig, DeMora, Gavarone, Hicks-Hudson, Ingram, Koehler, Landis,
+Manning, O'Brien, Reynolds, Roegner, Romanchuk, Timken, Weinstein, Wilkin,
+Wilson
+Representatives Abrams, Thomas, C., Ghanbari, LaRe, Plummer, Willis, Brennan,
+Claggett, Craig, Daniels, Fischer, Hall, D., Holmes, Johnson, Mathews, A., Miller,
+K., Mullins, Richardson, Robb Blasdel, Roemer, Salvo, Santucci, Schmidt, Sigrist,
+Somani, Stephens, Troy, White, A., Young
+To amend section 742.63 and to enact sections 1
+1349.13, 1349.14, 1349.141, 1349.142, 1349.15, 2
+1349.151, 1349.152, 5101.703, 5119.081, and 3
+5123.131 of the Revised Code regarding the 4
+carrying of firearms by certain special police 5
+officers, to prevent financial exploitation, and 6
+to name certain provisions of this act the 7
+Protect Our Parents Act. 8
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO:
+Section 1. That section 742.63 be amended and sections 9
+1349.13, 1349.14, 1349.141, 1349.142, 1349.15, 1349.151, 10
+1349.152, 5101.703, 5119.081, and 5123.131 of the Revised Code 11
+be enacted to read as follows: 12
+Sec. 742.63. The board of trustees of the Ohio police and 13
+fire pension fund shall adopt rules for the management of the 14
+
+Sub. S. B. No. 321 Page 2
+As Passed by the House
+Ohio public safety officers death benefit fund and for 15
+disbursements of benefits as set forth in this section. 16
+(A) As used in this section: 17
+(1) "Member" means all of the following: 18
+(a) A member of the Ohio police and fire pension fund, 19
+including a member of the fund who has elected to participate in 20
+the deferred retirement option plan established under section 21
+742.43 of the Revised Code or a member of or contributor to a 22
+police or firemen's relief and pension fund established under 23
+former Chapter 521. or 741. of the Revised Code; 24
+(b) A member of the state highway patrol retirement 25
+system, including a member who is participating in the deferred 26
+retirement option plan established under section 5505.50 of the 27
+Revised Code; 28
+(c) A member of the public employees retirement system who 29
+at the time of the member's death was one of the following: 30
+(i) A county sheriff or deputy sheriff; 31
+(ii) A full-time regular police officer in a municipal 32
+corporation or township; 33
+(iii) A full-time regular firefighter employed by the 34
+state, an instrumentality of the state, a municipal corporation, 35
+a township, a joint fire district, or another political 36
+subdivision; 37
+(iv) A full-time park district ranger or patrol trooper; 38
+(v) A full-time law enforcement officer of the department 39
+of natural resources; 40
+(vi) A full-time department of public safety enforcement 41
+
+Sub. S. B. No. 321 Page 3
+As Passed by the House
+agent; 42
+(vii) A full-time law enforcement officer of parks, 43
+waterway lands, or reservoir lands under the control of a 44
+municipal corporation; 45
+(viii) A full-time law enforcement officer of a 46
+conservancy district; 47
+(ix) A correction officer at an institution under the 48
+control of a county, a group of counties, a municipal 49
+corporation, or the department of rehabilitation and correction; 50
+(x) A state university law enforcement officer; 51
+(xi) An investigator, as defined in section 109.541 of the 52
+Revised Code, or an investigator commissioned as a special agent 53
+of the bureau of criminal identification and investigation; 54
+(xii) A drug agent, as defined in section 145.01 of the 55
+Revised Code; 56
+(xiii) A gaming agent, as defined in section 3772.01 of 57
+the Revised Code; 58
+(xiv) An employee of the department of taxation who has 59
+been delegated investigation powers pursuant to section 5743.45 60
+of the Revised Code for the enforcement of Chapters 5728., 61
+5735., 5739., 5741., 5743., and 5747. of the Revised Code 62
+(xv) A full-time regional transit authority police officer 63
+appointed pursuant to section 306.35 of the Revised Code; 64
+(xvi) A full-time port authority special police officer 65
+appointed pursuant to section 4582.04 or 4582.28 of the Revised 66
+Code. 67
+(d) A member of a retirement system operated by a 68
+
+Sub. S. B. No. 321 Page 4
+As Passed by the House
+municipal corporation who at the time of death was a full-time 69
+law enforcement officer of parks, waterway lands, or reservoir 70
+lands under the control of the municipal corporation. 71
+(2) Notwithstanding section 742.01 of the Revised Code, 72
+"fire or police department" includes a fire department of the 73
+state or an instrumentality of the state or of a municipal 74
+corporation, township, joint fire district, or other political 75
+subdivision, the state highway patrol, a county sheriff's 76
+office, the security force of an institution under the control 77
+of the department of rehabilitation and correction, the security 78
+force of a jail or workhouse under the control of a county, 79
+group of counties, or municipal corporation, the security force 80
+of a metropolitan, county, or township park district, the 81
+security force of lands under the control of the department of 82
+natural resources, department of public safety enforcement 83
+agents, the security force of parks, waterway lands, or 84
+reservoir lands under the control of a municipal corporation, 85
+the security force of a conservancy district, the police 86
+department of a township or municipal corporation, and the 87
+police force of a state university. 88
+(3) "Firefighter or police officer" includes a state 89
+highway patrol trooper, a county sheriff or deputy sheriff, a 90
+correction officer at an institution under the control of a 91
+county, a group of counties, a municipal corporation, or the 92
+department of rehabilitation and correction, a police officer 93
+employed by a township or municipal corporation, a firefighter 94
+employed by the state, an instrumentality of the state, a 95
+municipal corporation, a township, a joint fire district, or 96
+another political subdivision, a full-time park district ranger 97
+or patrol trooper, a full-time law enforcement officer of the 98
+department of natural resources, a full-time department of 99
+
+Sub. S. B. No. 321 Page 5
+As Passed by the House
+public safety enforcement agent, a full-time law enforcement 100
+officer of parks, waterway lands, or reservoir lands under the 101
+control of a municipal corporation, a full-time law enforcement 102
+officer of a conservancy district, and a state university law 103
+enforcement officer. 104
+(4) "Correction officer" includes, in addition to any 105
+correction officer, any correction corporal, sergeant, 106
+lieutenant, or captain, and the equivalents of all such persons. 107
+(5) "A park district ranger or patrol trooper" means a 108
+peace officer commissioned to make arrests, execute warrants, 109
+and preserve the peace upon lands under the control of a board 110
+of park commissioners of a metropolitan, county, or township 111
+park district. 112
+(6) "Metropolitan, county, or township park district" 113
+means a park district created under the authority of Chapter 114
+511. or 1545. of the Revised Code. 115
+(7) "Conservancy district" means a conservancy district 116
+created under the authority of Chapter 6101. of the Revised 117
+Code. 118
+(8) "Law enforcement officer" means an officer 119
+commissioned to make arrests, execute warrants, and preserve the 120
+peace upon lands under the control of the governmental entity 121
+granting the commission. 122
+(9) "Department of natural resources law enforcement 123
+officer" includes a forest-fire investigator appointed pursuant 124
+to section 1503.09 of the Revised Code, a wildlife officer 125
+designated pursuant to section 1531.13 of the Revised Code, and 126
+a natural resources officer appointed pursuant to section 127
+1501.24 of the Revised Code. 128
+
+Sub. S. B. No. 321 Page 6
+As Passed by the House
+(10) "Retirement eligibility date" means the last day of 129
+the month in which a deceased member would have first become 130
+eligible, had the member lived, for the retirement pension 131
+provided under section 145.332, Chapter 145., 521., or 741., 132
+division (C)(1) of section 742.37, or division (A)(1) of section 133
+5505.17 of the Revised Code or provided by a retirement system 134
+operated by a municipal corporation. 135
+(11) "Death benefit amount" means an amount equal to the 136
+full monthly salary received by a deceased member prior to death 137
+plus any increases in salary that would have been granted the 138
+deceased member. 139
+(12) "Killed in the line of duty" means either of the 140
+following: 141
+(a) Death in the line of duty; 142
+(b) Death from injury sustained in the line of duty, 143
+including heart attack or other fatal injury or illness caused 144
+while in the line of duty. 145
+(13) "Maximum pension eligibility date" means the date on 146
+which a deceased member would have become eligible for the 147
+maximum annual retirement allowance or pension that may be paid 148
+to a member from the member's retirement system, as specified in 149
+section 145.33, 145.332, 742.37, or 5505.17 of the Revised Code 150
+or as provided by a retirement system operated by a municipal 151
+corporation, had the member continued to accrue service credit 152
+from that system. 153
+(B) A spouse of a deceased member shall receive a death 154
+benefit each month equal to the full death benefit amount, 155
+provided that the deceased member was a firefighter or police 156
+officer killed in the line of duty and there are no surviving 157
+
+Sub. S. B. No. 321 Page 7
+As Passed by the House
+children eligible for a benefit under this section. The spouse 158
+shall receive this benefit during the spouse's natural life 159
+until the deceased member's maximum pension eligibility date, on 160
+which date the benefit provided under this division shall 161
+terminate. 162
+(C)(1) If a member killed in the line of duty as a 163
+firefighter or police officer is survived only by a child or 164
+children, the child or children shall receive a benefit each 165
+month equal to the full death benefit amount. If there is more 166
+than one surviving child, the benefit shall be divided equally 167
+among these children. 168
+(2) If the death benefit paid under this division is 169
+divided among two or more surviving children and any of the 170
+children become ineligible to continue receiving a portion of 171
+the benefit as provided in division (H) of this section, the 172
+full death benefit amount shall be paid to the remaining 173
+eligible child or divided among the eligible children so that 174
+the benefit paid to the remaining eligible child or children 175
+equals the full death benefit amount. 176
+(3) Notwithstanding divisions (C)(1) and (2) of this 177
+section, all death benefits paid under this division shall 178
+terminate on the deceased member's maximum pension eligibility 179
+date. 180
+(D) If a member killed in the line of duty as a 181
+firefighter or police officer is survived by both a spouse and a 182
+child or children, the monthly benefit provided shall be as 183
+follows: 184
+(1)(a) If there is a surviving spouse and one surviving 185
+child, the spouse shall receive an amount each month equal to 186
+
+Sub. S. B. No. 321 Page 8
+As Passed by the House
+one-half of the full death benefit amount and the child shall 187
+receive an amount equal to one-half of the full death benefit 188
+amount. 189
+(b) If the surviving spouse dies or the child becomes 190
+ineligible as provided in division (H) of this section, the 191
+surviving spouse or child remaining eligible shall receive the 192
+full death benefit amount. 193
+(2)(a) If there is a surviving spouse and more than one 194
+child, the spouse shall receive an amount each month equal to 195
+one-third of the full death benefit amount and the children 196
+shall receive an amount, equally divided among them, equal to 197
+two-thirds of the full death benefit amount. 198
+(b) If a spouse and more than one child each are receiving 199
+a death benefit under division (D)(2)(a) of this section and the 200
+spouse dies, the children shall receive an amount each month, 201
+equally divided among them, equal to the full death benefit 202
+amount. 203
+(c) If a spouse and more than one child each are receiving 204
+a benefit under division (D)(2)(a) of this section and any of 205
+the children becomes ineligible to receive a benefit as provided 206
+in division (H) of this section, the spouse and remaining 207
+eligible child or children shall receive a death benefit as 208
+follows: 209
+(i) If there are two or more remaining eligible children, 210
+the spouse shall receive an amount each month equal to one-third 211
+of the full death benefit amount and the children shall receive 212
+an amount each month, equally divided among them, equal to two- 213
+thirds of the full death benefit amount; 214
+(ii) If there is one remaining eligible child, the spouse 215
+
+Sub. S. B. No. 321 Page 9
+As Passed by the House
+shall receive an amount each month equal to one-half of the full 216
+death benefit amount, and the child shall receive an amount each 217
+month equal to one-half of the full death benefit amount. 218
+(d) If a spouse and more than one child each are receiving 219
+a benefit under division (D)(2)(a) of this section and all of 220
+the children become ineligible to receive a benefit as provided 221
+in division (H) of this section, the spouse shall receive the 222
+full death benefit amount. 223
+(3) Notwithstanding divisions (D)(1) and (2) of this 224
+section, death benefits paid under this division to a surviving 225
+spouse shall terminate on the member's maximum pension 226
+eligibility date. Death benefits paid to a surviving child or 227
+children shall terminate on the deceased member's maximum 228
+pension eligibility date unless earlier terminated pursuant to 229
+division (H) of this section. 230
+(E) If a member, on or after January 1, 1980, is killed in 231
+the line of duty as a firefighter or police officer and is 232
+survived by only a parent or parents dependent upon the member 233
+for support, the parent or parents shall receive an amount each 234
+month equal to the full death benefit amount. If there is more 235
+than one surviving parent dependent upon the deceased member for 236
+support, the death benefit amount shall be divided equally among 237
+the surviving parents. On the death of one of the surviving 238
+parents, the full death benefit amount shall be paid to the 239
+other parent. 240
+(F)(1) The following shall receive a monthly death benefit 241
+under this division: 242
+(a) A surviving spouse whose benefits are terminated in 243
+accordance with division (B) or (D)(3) of this section on the 244
+
+Sub. S. B. No. 321 Page 10
+As Passed by the House
+deceased member's maximum pension eligibility date, or who would 245
+qualify for a benefit under division (B) or (D) of this section 246
+except that the deceased member reached the member's maximum 247
+pension eligibility date prior to the member's death; 248
+(b) A qualified surviving spouse of a deceased member of 249
+or contributor to a police or firemen's relief and pension fund 250
+established under former Chapter 521. or 741. of the Revised 251
+Code who was a firefighter or police officer killed in the line 252
+of duty. 253
+(2) The monthly death benefit shall be seventy-five per 254
+cent of an amount equal to the monthly salary received by the 255
+deceased member prior to the member's death, plus any salary 256
+increases the deceased member would have received prior to the 257
+member's maximum pension eligibility date. The benefit shall 258
+terminate on the surviving spouse's death. 259
+(3) A benefit granted to a surviving spouse under division 260
+(F)(1)(b) of this section shall commence on the first day of the 261
+month immediately following receipt by the board of a completed 262
+application on a form provided by the board and any evidence the 263
+board may require to establish that the deceased spouse was 264
+killed in the line of duty. 265
+(G)(1) If there is not a surviving spouse eligible to 266
+receive a death benefit under division (F) of this section or 267
+the surviving spouse receiving a death benefit under that 268
+division dies, a surviving child or children whose benefits 269
+under division (C) or (D) of this section are or have been 270
+terminated pursuant to division (C)(3) or (D)(3) of this section 271
+or who would qualify for a benefit under division (C) or (D) of 272
+this section except that the deceased member reached the 273
+member's maximum pension eligibility date prior to the member's 274
+
+Sub. S. B. No. 321 Page 11
+As Passed by the House
+death shall receive a monthly death benefit under this division. 275
+The monthly death benefit shall be seventy-five per cent of an 276
+amount equal to the monthly salary received by the deceased 277
+member prior to the member's death, plus any salary increases 278
+the member would have received prior to the member's maximum 279
+pension eligibility date. If there is more than one surviving 280
+child, the benefit shall be divided equally among the surviving 281
+children. 282
+(2) If two or more surviving children each are receiving a 283
+benefit under this division and any of those children becomes 284
+ineligible to continue receiving a benefit as provided in 285
+division (H) of this section, the remaining eligible child or 286
+children shall receive an amount equal to seventy-five per cent 287
+of the monthly salary received by the deceased member prior to 288
+death, plus any salary increases the deceased member would have 289
+received prior to the member's maximum pension eligibility date. 290
+If there is more than one remaining eligible child, the benefit 291
+shall be divided equally among the eligible children. 292
+(H)(1) Except as provided in division (H)(3) of this 293
+section, before January 1, 2017, a death benefit paid to a 294
+surviving child under division (C), (D), or (G) of this section 295
+shall terminate on the earlier of the death of the child or the 296
+child attaining age eighteen, unless the child is unmarried, 297
+under age twenty-two, and is attending an institution of 298
+learning or training pursuant to a program designed to complete 299
+in each school year the equivalent of at least two-thirds of the 300
+full-time curriculum requirements of the institution, as 301
+determined by the trustees of the fund. 302
+(2) Except as provided in division (H)(3) of this section, 303
+effective January 1, 2017, a death benefit paid to a surviving 304
+
+Sub. S. B. No. 321 Page 12
+As Passed by the House
+child under division (C), (D), or (G) of this section shall 305
+terminate on the earlier of the death of the child, the child 306
+attaining twenty-two years of age, or marriage. 307
+Benefits to a surviving child who is at least eighteen 308
+years of age but under twenty-two years of age that under a 309
+former version of this section never commenced or were 310
+terminated due to a lack of attendance at an institution of 311
+learning or training and not commenced or resumed before January 312
+1, 2017, shall commence or resume on the first day of the month 313
+immediately following receipt by the board of an application on 314
+a form provided by the board if the application is received on 315
+or before December 31, 2017. These benefits terminate on the 316
+child attaining twenty-two years of age. 317
+(3) If, regardless of age, a surviving child who at the 318
+time of the member's death because of physical or mental 319
+disability is totally dependent upon the deceased member for 320
+support at the time of death, the death benefit shall terminate 321
+on the child's death or when the child has recovered from the 322
+disability. 323
+(I) Acceptance of any death benefit under this section 324
+does not prohibit a spouse or child from receiving other 325
+benefits provided under the Ohio police and fire pension fund, 326
+the state highway patrol retirement system, the public employees 327
+retirement system, or a retirement system operated by a 328
+municipal corporation. 329
+(J) No person shall receive a benefit under this section 330
+if any of the following occur: 331
+(1) The member's accumulated contributions under this 332
+chapter or Chapter 145. or 5505. of the Revised Code are 333
+
+Sub. S. B. No. 321 Page 13
+As Passed by the House
+refunded unless the member had been a member of the public 334
+employees retirement system and had fewer than eighteen months 335
+of total service credit at the time of death. 336
+(2) In the case of a full-time park district ranger or 337
+patrol trooper, a full-time law enforcement officer of the 338
+department of natural resources, a full-time law enforcement 339
+officer of parks, waterway lands, or reservoir lands under the 340
+control of a municipal corporation, a full-time law enforcement 341
+officer of a conservancy district, a correction officer at an 342
+institution under the control of a county, group of counties, or 343
+municipal corporation, or a member of a retirement system 344
+operated by a municipal corporation who at the time of the 345
+member's death was a full-time law enforcement officer of parks, 346
+waterway lands, or reservoir lands under the control of the 347
+municipal corporation, the member died prior to April 9, 1981, 348
+in the case of a benefit under division (B), (C), or (D) of this 349
+section, or prior to January 1, 1980, in the case of a benefit 350
+under division (E) of this section. 351
+(3) In the case of a full-time department of public safety 352
+enforcement agent who prior to June 30, 1999, was a liquor 353
+control investigator of the department of public safety, the 354
+member died prior to December 23, 1986; 355
+(4) In the case of a full-time department of public safety 356
+enforcement agent other than an enforcement agent who, prior to 357
+June 30, 1999, was a liquor control investigator, the member 358
+died prior to June 30, 1999. 359
+(K) A surviving spouse whose benefit was terminated prior 360
+to June 30, 1999, due to remarriage shall receive a benefit 361
+under division (B), (D), or (F) of this section beginning on the 362
+first day of the month following receipt by the board of an 363
+
+Sub. S. B. No. 321 Page 14
+As Passed by the House
+application on a form provided by the board. The benefit amount 364
+shall be determined as of that date. 365
+(1) If the benefit will begin prior to the deceased 366
+member's maximum pension eligibility date, it shall be paid 367
+under division (B) or (D) of this section and shall terminate as 368
+provided in those divisions. A benefit paid to a surviving 369
+spouse under division (D) of this section shall be determined in 370
+accordance with that division, even if benefits paid to 371
+surviving children are reduced as a result. 372
+(2) If the benefit will begin on or after the deceased 373
+member's maximum pension eligibility date, it shall be paid 374
+under division (F) of this section and shall terminate as 375
+provided in that division. A benefit paid to a surviving spouse 376
+under division (F) of this section shall be determined in 377
+accordance with that division, even if benefits paid to 378
+surviving children are terminated as a result. 379
+(L)(1) If both of the following apply, death benefit 380
+payments to a surviving spouse or surviving child under division 381
+(B) or (C) of this section that under a former version of this 382
+section terminated before the effective date of this amendment 383
+December 27, 2018, shall resume in accordance with division (L) 384
+(2) of this section: 385
+(a) Death benefit payments under the applicable division 386
+terminated on the deceased member's retirement eligibility date 387
+under division (B), (C), or (D)(3) of this section as it existed 388
+at the time of the benefit termination; 389
+(b) The deceased member's maximum pension eligibility date 390
+is after the effective date of this amendment December 27, 2018. 391
+(2) A surviving spouse or surviving child's death benefit 392
+
+Sub. S. B. No. 321 Page 15
+As Passed by the House
+payment that resumes under division (L) of this section shall be 393
+paid as provided in division (B) or (C) of this section, as 394
+applicable. The benefit shall continue until the deceased 395
+member's maximum pension eligibility date, at which time the 396
+benefit shall terminate. 397
+A surviving spouse or surviving child is not entitled to 398
+any additional payment under this division for the time between 399
+the deceased member's retirement eligibility date under a former 400
+version of this section and the effective date of this amendment 401
+December 27, 2018. 402
+(3) Any monthly death benefit a surviving spouse or 403
+surviving child receives under division (F) of this section 404
+ceases during the time that the spouse or child receives benefit 405
+payments under division (L)(2) of this section. The monthly 406
+death benefit payable under division (F) of this section shall 407
+resume following the deceased member's maximum pension 408
+eligibility date in the manner specified in that division. 409
+Sec. 1349.13. As used in sections 1349.13 to 1349.152 of 410
+the Revised Code: 411
+(A) "Depository institution" means a bank, savings bank, 412
+savings and loan association, or credit union that is subject to 413
+regulation or supervision by the United States or any state. 414
+"Depository institution" includes an employee of any such 415
+institution. 416
+(B) "Division" means the division of financial 417
+institutions in the department of commerce or the superintendent 418
+of financial institutions. 419
+(C) "Eligible adult" means either of the following: 420
+(1) A person sixty years of age or older; 421
+
+Sub. S. B. No. 321 Page 16
+As Passed by the House
+(2) A vulnerable adult eligible to receive protective 422
+services pursuant to sections 5101.60 to 5101.71 of the Revised 423
+Code. 424
+(D) "Financial exploitation" means any of the following: 425
+(1) The wrongful or unauthorized taking, withholding, 426
+directing, appropriation, or use of money, assets, or property 427
+of an eligible adult; 428
+(2) Any act or omission by a person, including through the 429
+use of a power of attorney or guardianship of an eligible adult, 430
+to do either of the following: 431
+(a) Obtain control, through deception, intimidation, or 432
+undue influence, of money, assets, or property of an eligible 433
+adult and thereby deprive the eligible adult of the ownership, 434
+use, benefit, or possession of the money, assets, or property; 435
+(b) Convert money, assets, or property of an eligible 436
+adult and thereby deprive the eligible adult of the ownership, 437
+use, benefit, or possession of the money, assets, or property; 438
+(3) Conduct that is theft in violation of section 2913.02 439
+of the Revised Code; 440
+(4) Exploitation as defined in section 5101.60 of the 441
+Revised Code. 442
+(E) "Transaction" includes a disbursement from an account. 443
+(F)(1) "Trusted contact" means a natural person eighteen 444
+years of age or older whom the eligible adult has expressly 445
+identified and recorded in a depository institution's books and 446
+records as the person who may be contacted about the account or 447
+the eligible adult to address possible financial exploitation or 448
+to confirm the specifics of any of the following: 449
+
+Sub. S. B. No. 321 Page 17
+As Passed by the House
+(a) The eligible adult's current contact information or 450
+health status; 451
+(b) The identity of any conservator, executor, trustee, or 452
+individual or entity granted a power of attorney; 453
+(c) Any other concern reasonably related to the 454
+administration of the account. 455
+(2) "Trusted contact" may include a joint account owner, 456
+an individual or entity who has been granted a power of 457
+attorney, a family member, a legal guardian, or another person 458
+reasonably associated with the eligible adult. 459
+(G) "Vulnerable adult" means a person who meets all of the 460
+following: 461
+(1) Is sixty years of age or older; 462
+(2) Is disabled by the infirmities of aging or who has a 463
+physical or mental impairment that prevents the person from 464
+providing for the person's own care or protection; 465
+(3) Resides in an independent living arrangement, as 466
+defined in section 5101.60 of the Revised Code. 467
+Sec. 1349.14. (A) If a depository institution has 468
+reasonable cause to believe that an eligible adult may be 469
+subject to past, current, or attempted financial exploitation, 470
+then both of the following apply: 471
+(1) The depository institution shall follow any internal 472
+written policy, program, plan, or procedure adopted by the 473
+depository institution for the purpose of establishing protocols 474
+for the reporting of past, current, or attempted financial 475
+exploitation. 476
+
+Sub. S. B. No. 321 Page 18
+As Passed by the House
+(2)(a)(i) The depository institution may place a hold on 477
+any transaction impacted by the past, current, or attempted 478
+financial exploitation for as long as necessary to resolve the 479
+situation as quickly as reasonably practicable. 480
+(ii) Except as provided in division (A)(2)(b) of this 481
+section, such a hold shall not exceed sixty days. 482
+(b) At any time, the division, a law enforcement agency 483
+that has jurisdiction in the matter, the county department of 484
+job and family services acting within its jurisdiction, or a 485
+court of competent jurisdiction may terminate or extend a hold 486
+placed under division (A)(2)(a) this section. 487
+(c) The depository institution that placed a hold under 488
+division (A)(2)(a) of this section may terminate the hold at any 489
+time, subject to any binding court order or other lawful 490
+directive. 491
+(B)(1) The depository institution shall report any 492
+transactional hold placed pursuant to division (A)(2) of this 493
+section, along with a summary of the facts and circumstances 494
+leading up to the hold, in writing, immediately to the county 495
+department of job and family services for the county in which 496
+the eligible adult resides, to a law enforcement agency that has 497
+jurisdiction over the matter, or both, as the depository 498
+institution reasonably and in good faith determines appropriate 499
+based on the information then known. Uncertainty regarding the 500
+appropriate recipient under this division does not, by itself, 501
+require the report be submitted to both potential recipients. 502
+(2) The summary required by division (B)(1) of this 503
+section may be reported via electronic means. 504
+(3) Nothing in division (B)(1) of this section delays or 505
+
+Sub. S. B. No. 321 Page 19
+As Passed by the House
+excuses a report required under section 5101.63 of the Revised 506
+Code or federal law. 507
+(C)(1) The depository institution making a report pursuant 508
+to division (B) of this section may continue the transactional 509
+hold in either of the following circumstances: 510
+(a) At the request of an investigating federal agency, 511
+state agency, or local agency; 512
+(b) While awaiting a response from an entity to which the 513
+depository institution submitted a report under division (B) of 514
+this section. 515
+(2) A continuation described in division (C)(1) of this 516
+section remains subject to division (A)(2)(a)(ii) of this 517
+section, unless the continuation is an extension authorized in 518
+division (A)(2)(b) of this section. 519
+(3) Failure of an entity described in division (C)(1)(b) 520
+of this section to respond does not alone authorize continuation 521
+of a hold beyond the period described in (A)(2)(a)(ii) of this 522
+section without an extension described in division (A)(2)(b) of 523
+this section. 524
+(4) An acknowledgement of receipt or a screening decision 525
+based solely on lack of jurisdiction from an entity described in 526
+division (C)(1)(a) or (b) of this section does not, by itself, 527
+require termination of an otherwise authorized hold. 528
+(D) Nothing in this section shall be construed as limiting 529
+a depository institution's ability to seek injunctive relief 530
+from a court of competent jurisdiction at any time for any past, 531
+current, or attempted financial exploitation. 532
+Sec. 1349.141. (A)(1) Except as provided in division (C) 533
+
+Sub. S. B. No. 321 Page 20
+As Passed by the House
+of this section, if the depository institution places a hold 534
+pursuant to section 1349.14 of the Revised Code, then it may 535
+notify, in writing, one or more parties authorized to transact 536
+business on the account of the hold and the reason for the hold. 537
+(2) In addition to the notice provided under division (A) 538
+(1) of this section, the depository institution, at the 539
+institution's discretion, may also provide the notification to 540
+any trusted contact on the account. 541
+(B) The notification provided under division (A) of this 542
+section may be provided by electronic means. 543
+(C) Except to the extent otherwise required by law, a 544
+depository institution shall not send a notification under this 545
+section to any party it reasonably believes has engaged in, is 546
+engaging in, has attempted to engage in, or will attempt to 547
+engage in the suspected financial exploitation of the eligible 548
+adult. 549
+(D) This section does not do either of the following: 550
+(1) Prohibit a depository institution from providing a 551
+notification independently required by another law; 552
+(2) Authorize a depository institution to make a 553
+disclosure prohibited by another law. 554
+Sec. 1349.142. Any record of a transactional hold under 555
+sections 1349.13 to 1349.152 of the Revised Code, any report 556
+relating to the hold, and any notification of the hold shall be 557
+maintained by the depository institution for not less than five 558
+years. 559
+Sec. 1349.15. (A) Before placing a hold on a disbursement 560
+or transaction pursuant to section 1349.14 of the Revised Code, 561
+
+Sub. S. B. No. 321 Page 21
+As Passed by the House
+a depository institution shall do both of the following: 562
+(1) Conduct training for employees described in division 563
+(B) of this section as soon as reasonably practicable and 564
+maintain a written record of all training conducted, if such 565
+training is developed. With respect to an individual who begins 566
+employment with a depository institution after the effective 567
+date of this section, such training, if developed, shall be 568
+conducted within one year after the date on which the individual 569
+becomes employed by, or affiliated or associated with, the 570
+depository institution; 571
+(2) Develop, maintain, and enforce written procedures 572
+regarding the manner in which suspected financial exploitation 573
+is reviewed internally, including, if applicable, the manner in 574
+which suspected financial exploitation is required to be 575
+reported to supervisory personnel. 576
+(B)(1) A depository institution may develop training 577
+policies or programs reasonably designed to educate employees 578
+who perform or approve transactions on behalf of customers on 579
+issues pertaining to financial exploitation of eligible adults. 580
+(2) A depository institution may use training materials or 581
+best practices developed by the attorney general. 582
+(C) Training completed in accordance with the Bank Secrecy 583
+Act, 31 U.S.C. 5311 et seq., or similar anti-fraud programs 584
+satisfy the training requirement imposed under division (A)(1) 585
+of this section, if the training addresses financial 586
+exploitation or fraud. 587
+Sec. 1349.151. (A) Any person participating in good faith 588
+in any of the following pursuant to sections 1349.13 to 1349.152 589
+of the Revised Code is immune from any civil or administrative 590
+
+Sub. S. B. No. 321 Page 22
+As Passed by the House
+liability arising from that participation: 591
+(1) Making a report pursuant to section 1349.14 of the 592
+Revised Code; 593
+(2) Placing, maintaining, modifying, extending, or 594
+terminating a transactional hold, as authorized by law; 595
+(3) Providing or withholding a notification under section 596
+1349.141 of the Revised Code. 597
+(B) Nothing in sections 1349.13 to 1349.152 of the Revised 598
+Code does either of the following: 599
+(1) Creates an affirmative duty or obligation for a person 600
+to place a transactional hold. No civil or administrative 601
+liability arises solely from a person's decision not to place a 602
+transactional hold under those sections. Nothing in division (B) 603
+(1) of this section delays or excuses a report required under 604
+section 5101.63 of the Revised Code or federal law. 605
+(2) Creates a duty or obligation for a depository 606
+institution to seek or obtain injunctive relief, an order 607
+extending a hold, or other judicial relief. No civil or 608
+administrative liability arises solely from a person's decision 609
+not to seek or obtain that relief or order under those sections. 610
+(C) A depository institution acting in good faith in 611
+reliance on a direction or order concerning a transactional hold 612
+issued by the division, a law enforcement agency, a county 613
+department of job and family services, a federal agency, a state 614
+agency, or a court is immune from civil or administrative 615
+liability arising from that reliance, unless the institution has 616
+actual knowledge that the direction or order is invalid or is no 617
+longer in effect. 618
+
+Sub. S. B. No. 321 Page 23
+As Passed by the House
+(D) An immaterial technical or procedural error does not, 619
+by itself, defeat immunity otherwise available under this 620
+section 621
+Sec. 1349.152. The superintendent of financial 622
+institutions may adopt rules in accordance with Chapter 119. of 623
+the Revised Code to implement the requirements of sections 624
+1349.13 to 1349.151 of the Revised Code. 625
+Sec. 5101.703. (A) As used in this section : 626
+(1) "Petitioner" means the county department of job and 627
+family services, the department's designee, or the county 628
+prosecutor that brings a petition pursuant to section 5101.701 629
+or 5101.702 of the Revised Code, an adult, or a person empowered 630
+to act on behalf of an adult pursuant to Chapter 1337. of the 631
+Revised Code. 632
+(2) "Unascertainable person" means a person whose identity 633
+cannot be determined or whose identity is unknown, and who has 634
+communicated with an adult through any means that make tracing 635
+the person's identity impractical. 636
+(B)(1) If the petitioner seeks a temporary protection 637
+order against an unascertainable person or seeks to stop the 638
+proposed transfer of the adult's funds or property to an 639
+unascertainable person, the petitioner shall file with the court 640
+a sworn affidavit that includes the following: 641
+(a) The facts leading the petitioner to believe that the 642
+person is an unascertainable person; 643
+(b) Information regarding how the unascertainable person 644
+and the adult have been in contact; 645
+(c) All identifying information for the unascertainable 646
+
+Sub. S. B. No. 321 Page 24
+As Passed by the House
+person that is known to the petitioner or the adult, including 647
+pseudonyms, tax identification numbers, electronic mail 648
+addresses, telephone numbers, software application programs 649
+used, or social media usernames and handles; 650
+(d) The facts leading the petitioner to believe that a 651
+proposed or initiated transfer of funds or property by the adult 652
+is a response to a fraudulent request by the unascertainable 653
+person; 654
+(e) A description of the petitioner's attempts to identify 655
+the unascertainable person, including whether the same method of 656
+communication that the unascertainable person used to 657
+communicate with the adult was used. 658
+(2) If the court determines that the person is an 659
+unascertainable person based on the petitioner's affidavit, the 660
+court shall enter an order requiring the petitioner to serve the 661
+unascertainable person through the same means of communication 662
+that the unascertainable person used to communicate with the 663
+adult or through another means of communication the court 664
+determines is reasonably calculated to provide notice to the 665
+unascertainable person under the circumstances. The substitute 666
+service shall be made not later than two working days after the 667
+date the court issues the order. 668
+(3) The petitioner shall file with the court proof, 669
+including a sworn affidavit with screenshots if available, that 670
+the petitioner has attempted to serve the unascertainable person 671
+in accordance with division (B)(2) of this section. This 672
+constitutes substitute service on the unascertainable person. 673
+(C) In accordance with an order issued under section 674
+5101.701 or 5101.702 of the Revised Code, and if using 675
+
+Sub. S. B. No. 321 Page 25
+As Passed by the House
+substitute service in accordance with this section, a proposed 676
+transfer of funds or property in dispute may be held for up to 677
+thirty days, beginning on the date of the issuance of the order, 678
+before such funds or property may be distributed for the benefit 679
+of the adult. 680
+(D) The provisions of this section shall be construed in 681
+such a way as to best operate for the benefit and protection of 682
+an adult in need of protective services. 683
+Sec. 5119.081. (A) As used in this section : 684
+(1) "Firearm" has the same meaning as in section 2923.11 685
+of the Revised Code. 686
+(2) "Special police officer" means a special police 687
+officer designated under section 5119.08 of the Revised Code. 688
+(B) Subject to divisions (C), (D), and (E) of this 689
+section, the director of behavioral health shall not prohibit a 690
+special police officer, while on duty on the behalf of an 691
+institution under the jurisdiction of the department of 692
+behavioral health, from carrying or possessing a firearm in any 693
+of the following circumstances: 694
+(1) When escorting a patient outside of the institution; 695
+(2) When operating one or more of the institution's metal 696
+detectors; 697
+(3) When patrolling the institution's grounds. 698
+(C) A special police officer shall not possess, carry, or 699
+discharge a firearm while on duty on the behalf of an 700
+institution under the jurisdiction of the department unless the 701
+special police officer does all of the following: 702
+
+Sub. S. B. No. 321 Page 26
+As Passed by the House
+(1) Obtains all necessary firearm certifications in 703
+accordance with policies adopted by the department; 704
+(2) Satisfies all training requirements adopted by the 705
+department; 706
+(3) Satisfies any other firearm policies adopted by the 707
+department. 708
+(D) A special police officer shall not possess, carry, or 709
+discharge a firearm or possess, carry, or use ammunition while 710
+on duty on the behalf of an institution under the jurisdiction 711
+of the department unless the firearm or ammunition has been 712
+issued to the special police officer by the department or 713
+otherwise approved by the department. 714
+(E) A special police officer who is under investigation 715
+for alleged violations of standards of conduct, including work 716
+rules, policies, or having pending criminal charges, is 717
+prohibited from carrying or possessing a firearm under division 718
+(B) of this section until a pending investigation is resolved or 719
+authorization is granted by the director of behavioral health. 720
+(F) Notwithstanding section 2743.02 of the Revised Code, 721
+the state does not waive its immunity from liability, nor does 722
+it consent to be sued for damage, injury, or death caused by or 723
+related to the possession or use of a firearm by a special 724
+police officer. 725
+Sec. 5123.131. (A) As used in this section : 726
+(1) "Firearm" has the same meaning as in section 2923.11 727
+of the Revised Code. 728
+(2) "Special police officer" means a special police 729
+officer designated under section 5123.13 of the Revised Code. 730
+
+Sub. S. B. No. 321 Page 27
+As Passed by the House
+(B) Subject to divisions (C), (D), and (E) of this 731
+section, the director of developmental disabilities shall not 732
+prohibit a special police officer, while on duty on the behalf 733
+of an institution under the jurisdiction of the department of 734
+developmental disabilities, from carrying or possessing a 735
+firearm in any of the following circumstances: 736
+(1) When escorting a resident outside of the institution; 737
+(2) When operating one or more of the institution's metal 738
+detectors; 739
+(3) When patrolling the institution's grounds. 740
+(C) A special police officer shall not possess, carry, or 741
+discharge a firearm while on duty on the behalf of an 742
+institution under the jurisdiction of the department unless the 743
+special police officer does all of the following: 744
+(1) Obtains all necessary firearm certifications in 745
+accordance with policies adopted by the department; 746
+(2) Satisfies all training requirements adopted by the 747
+department; 748
+(3) Satisfies any other firearm policies adopted by the 749
+department. 750
+(D) A special police officer shall not possess, carry, or 751
+discharge a firearm or possess, carry, or use ammunition while 752
+on duty on the behalf of an institution under the jurisdiction 753
+of the department unless the firearm or ammunition has been 754
+issued to the special police officer by the department or 755
+otherwise approved by the department. 756
+(E) A special police officer who is under investigation 757
+for alleged violations of standards of conduct, including work 758
+
+Sub. S. B. No. 321 Page 28
+As Passed by the House
+rules, policies, or having pending criminal charges, is 759
+prohibited from carrying or possessing a firearm under division 760
+(B) of this section until a pending investigation is resolved or 761
+authorization is granted by the director of developmental 762
+disabilities. 763
+(F) Notwithstanding section 2743.02 of the Revised Code, 764
+the state does not waive its immunity from liability, nor does 765
+it consent to be sued for damage, injury, or death caused by or 766
+related to the possession or use of a firearm by a special 767
+police officer. 768
+Section 2. That existing section 742.63 of the Revised 769
+Code is hereby repealed. 770
+Section 3. Sections 1349.13 to 1349.152 and 5101.703 of 771
+the Revised Code, as enacted by this act, shall be known as the 772
+Protect Our Parents Act. 773

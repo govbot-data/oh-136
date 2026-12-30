@@ -1,10 +1,1103 @@
-Title: hb5_04_PS
+Title: 
 Official Title: 
 Source: versions - As Passed by the Senate
-Media Type: text/html
-Extracted With: BeautifulSoup html.parser
-Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
 
-hb5_04_PS As Passed by the Senate 136th General Assembly Regular Session	Sub. H. B. No. 5 2025-2026 Representatives Williams, Willis Cosponsors: Representatives Bird, Click, Creech, Fischer, Fowler Arthur, Gross, Johnson, Klopfenstein, Miller, K., Miller, M., Mullins, Newman, Ray, Stewart, Barhorst, Daniels, Holmes, Kishman, Lampton, Lear, Mathews, A., McClain, Odioso, Oelslager, Plummer, Robb Blasdel, Salvo, Schmidt, Thomas, D. Senators Brenner, Cirino, Gavarone, Johnson, Koehler, Schaffer To amend sections 2923.11, 2923.125, 2923.13, and 2923.14 of the Revised Code to make changes to the weapons disability law and the process for relief from disability and to amend section 2923.11 of the Revised Code, as amended by S.B. 278 of the 136th General Assembly, contingent on S.B. 278 of the 136th General Assembly becoming law. BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO: Section 1. That sections 2923.125, 2923.13, and 2923.14 of the Revised Code be amended to read as follows: Sec. 2923.125. It is the intent of the general assembly that Ohio concealed handgun license law be compliant with the national instant criminal background check system, that the bureau of alcohol, tobacco, firearms, and explosives is able to determine that Ohio law is compliant with the national instant criminal background check system, and that no person shall be eligible to receive a concealed handgun license permit under section 2923.125 or 2923.1213 of the Revised Code unless the person is eligible lawfully to receive or possess a firearm in the United States. (A) This section applies with respect to the application for and issuance by this state of concealed handgun licenses other than concealed handgun licenses on a temporary emergency basis that are issued under section 2923.1213 of the Revised Code. Upon the request of a person who wishes to obtain a concealed handgun license with respect to which this section applies or to renew a concealed handgun license with respect to which this section applies, a sheriff, as provided in division (I) of this section, shall provide to the person free of charge an application form and the web site address at which a printable version of the application form that can be downloaded and the pamphlet described in division (B) of section 109.731 of the Revised Code may be found. A sheriff shall accept a completed application form and the fee, items, materials, and information specified in divisions (B)(1) to (5) of this section at the times and in the manners described in division (I) of this section. (B) An applicant for a concealed handgun license who is a resident of this state shall submit a completed application form and all of the material and information described in divisions (B)(1) to (6) of this section to the sheriff of the county in which the applicant resides or to the sheriff of any county adjacent to the county in which the applicant resides. An applicant for a license who resides in another state shall submit a completed application form and all of the material and information described in divisions (B)(1) to (7) of this section to the sheriff of the county in which the applicant is employed or to the sheriff of any county adjacent to the county in which the applicant is employed: (1)(a) A nonrefundable license fee as described in either of the following: (i) For an applicant who has been a resident of this state for five or more years, a fee of sixty-seven dollars; (ii) For an applicant who has been a resident of this state for less than five years or who is not a resident of this state, but who is employed in this state, a fee of sixty-seven dollars plus the actual cost of having a background check performed by the federal bureau of investigation. (b) No sheriff shall require an applicant to pay for the cost of a background check performed by the bureau of criminal identification and investigation. (c) A sheriff shall waive the payment of the license fee described in division (B)(1)(a) of this section in connection with an initial or renewal application for a license that is submitted by an applicant who is an active or reserve member of the armed forces of the United States or has retired from or was honorably discharged from military service in the active or reserve armed forces of the United States, a retired peace officer, a retired person described in division (B)(1)(b) of section 109.77 of the Revised Code, or a retired federal law enforcement officer who, prior to retirement, was authorized under federal law to carry a firearm in the course of duty, unless the retired peace officer, person, or federal law enforcement officer retired as the result of a mental disability. (d) The sheriff shall deposit all fees paid by an applicant under division (B)(1)(a) of this section into the sheriff's concealed handgun license issuance fund established pursuant to section 311.42 of the Revised Code. The county shall distribute the fees in accordance with section 311.42 of the Revised Code. (2) A color photograph of the applicant that was taken within thirty days prior to the date of the application; (3) One or more of the following competency certifications, each of which shall reflect that, regarding a certification described in division (B)(3)(a), (b), (c), (e), or (f) of this section, within the three years immediately preceding the application the applicant has performed that to which the competency certification relates and that, regarding a certification described in division (B)(3)(d) of this section, the applicant currently is an active or reserve member of the armed forces of the United States, the applicant has retired from or was honorably discharged from military service in the active or reserve armed forces of the United States, or within the ten years immediately preceding the application the retirement of the peace officer, person described in division (B)(1)(b) of section 109.77 of the Revised Code, or federal law enforcement officer to which the competency certification relates occurred: (a) An original or photocopy of a certificate of completion of a firearms safety, training, or requalification or firearms safety instructor course, class, or program that was offered by or under the auspices of a national gun advocacy organization and that complies with the requirements set forth in division (G) of this section; (b) An original or photocopy of a certificate of completion of a firearms safety, training, or requalification or firearms safety instructor course, class, or program that satisfies all of the following criteria: (i) It was open to members of the general public. (ii) It utilized qualified instructors who were certified by a national gun advocacy organization, the executive director of the Ohio peace officer training commission pursuant to section 109.75 or 109.78 of the Revised Code, or a governmental official or entity of another state. (iii) It was offered by or under the auspices of a law enforcement agency of this or another state or the United States, a public or private college, university, or other similar postsecondary educational institution located in this or another state, a firearms training school located in this or another state, or another type of public or private entity or organization located in this or another state. (iv) It complies with the requirements set forth in division (G) of this section. (c) An original or photocopy of a certificate of completion of a state, county, municipal, or department of natural resources peace officer training school that is approved by the executive director of the Ohio peace officer training commission pursuant to section 109.75 of the Revised Code and that complies with the requirements set forth in division (G) of this section, or the applicant has satisfactorily completed and been issued a certificate of completion of a basic firearms training program, a firearms requalification training program, or another basic training program described in section 109.78 or 109.801 of the Revised Code that complies with the requirements set forth in division (G) of this section; (d) A document that evidences both of the following: (i) That the applicant is an active or reserve member of the armed forces of the United States, has retired from or was honorably discharged from military service in the active or reserve armed forces of the United States, is a retired trooper of the state highway patrol, or is a retired peace officer or federal law enforcement officer described in division (B)(1) of this section or a retired person described in division (B)(1)(b) of section 109.77 of the Revised Code and division (B)(1) of this section; (ii) That, through participation in the military service or through the former employment described in division (B)(3)(d)(i) of this section, the applicant acquired experience with handling handguns or other firearms, and the experience so acquired was equivalent to training that the applicant could have acquired in a course, class, or program described in division (B)(3)(a), (b), or (c) of this section. (e) A certificate or another similar document that evidences satisfactory completion of a firearms training, safety, or requalification or firearms safety instructor course, class, or program that is not otherwise described in division (B)(3)(a), (b), (c), or (d) of this section, that was conducted by an instructor who was certified by an official or entity of the government of this or another state or the United States or by a national gun advocacy organization, and that complies with the requirements set forth in division (G) of this section; (f) An affidavit that attests to the applicant's satisfactory completion of a course, class, or program described in division (B)(3)(a), (b), (c), or (e) of this section and that is subscribed by the applicant's instructor or an authorized representative of the entity that offered the course, class, or program or under whose auspices the course, class, or program was offered; (g) A document that evidences that the applicant has successfully completed the Ohio peace officer training program described in section 109.79 of the Revised Code. (4) A certification by the applicant that the applicant has read the pamphlet prepared by the Ohio peace officer training commission pursuant to section 109.731 of the Revised Code that reviews firearms, dispute resolution, and use of deadly force matters. (5) A set of fingerprints of the applicant provided as described in section 311.41 of the Revised Code through use of an electronic fingerprint reading device or, if the sheriff to whom the application is submitted does not possess and does not have ready access to the use of such a reading device, on a standard impression sheet prescribed pursuant to division (C)(2) of section 109.572 of the Revised Code. (6) If the applicant is not a citizen or national of the United States, the name of the applicant's country of citizenship and the applicant's alien registration number issued by the United States citizenship and immigration services agency. (7) If the applicant resides in another state, adequate proof of employment in Ohio. (C) Upon receipt of the completed application form, supporting documentation, and, if not waived, license fee of an applicant under this section, a sheriff, in the manner specified in section 311.41 of the Revised Code, shall conduct or cause to be conducted the criminal records check and the incompetency records check described in section 311.41 of the Revised Code. (D)(1) Except as provided in division (D)(3) of this section, within forty-five days after a sheriff's receipt of an applicant's completed application form for a concealed handgun license under this section, the supporting documentation, and, if not waived, the license fee, the sheriff shall make available through the law enforcement automated data system in accordance with division (H) of this section the information described in that division and, upon making the information available through the system, shall issue to the applicant a concealed handgun license that shall expire as described in division (D)(2)(a) of this section if all of the following apply: (a) The applicant is legally living in the United States. For purposes of division (D)(1)(a) of this section, if a person is absent from the United States in compliance with military or naval orders as an active or reserve member of the armed forces of the United States and if prior to leaving the United States the person was legally living in the United States, the person, solely by reason of that absence, shall not be considered to have lost the person's status as living in the United States. (b) The applicant is at least twenty-one years of age. (c) The applicant is not a fugitive from justice. (d) The applicant is not under indictment for or otherwise charged with a felony; an offense under Chapter 2925., 3719., or 4729. of the Revised Code that involves the illegal possession, use, sale, administration, or distribution of or trafficking in a drug of abuse; a misdemeanor offense of violence; or a violation of section 2903.14 or 2923.1211 of the Revised Code. (e) Except as otherwise provided in division (D)(4) or (5) of this section, the applicant has not been convicted of or pleaded guilty to a felony or an offense under Chapter 2925., 3719., or 4729. of the Revised Code that involves the illegal possession, use, sale, administration, or distribution of or trafficking in a drug of abuse; has not been adjudicated a delinquent child for committing an act that if committed by an adult would be a felony or would be an offense under Chapter 2925., 3719., or 4729. of the Revised Code that involves the illegal possession, use, sale, administration, or distribution of or trafficking in a drug of abuse; has not been convicted of, pleaded guilty to, or adjudicated a delinquent child for committing a violation of section 2903.13 of the Revised Code when the victim of the violation is a peace officer, regardless of whether the applicant was sentenced under division (C)(4) of that section; and has not been convicted of, pleaded guilty to, or adjudicated a delinquent child for committing any other offense that is not previously described in this division that is a misdemeanor punishable by imprisonment for a term exceeding one year. (f) Except as otherwise provided in division (D)(4) or (5) of this section, the applicant, within three years of the date of the application, has not been convicted of or pleaded guilty to a misdemeanor offense of violence other than a misdemeanor violation of section 2921.33 of the Revised Code or a violation of section 2903.13 of the Revised Code when the victim of the violation is a peace officer, or a misdemeanor violation of section 2923.1211 of the Revised Code; and has not been adjudicated a delinquent child for committing an act that if committed by an adult would be a misdemeanor offense of violence other than a misdemeanor violation of section 2921.33 of the Revised Code or a violation of section 2903.13 of the Revised Code when the victim of the violation is a peace officer or for committing an act that if committed by an adult would be a misdemeanor violation of section 2923.1211 of the Revised Code. (g) Except as otherwise provided in division (D)(1)(e) of this section, the applicant, within five years of the date of the application, has not been convicted of, pleaded guilty to, or adjudicated a delinquent child for committing two or more violations of section 2903.13 or 2903.14 of the Revised Code. (h) Except as otherwise provided in division (D)(4) or (5) of this section, the applicant, within ten years of the date of the application, has not been convicted of, pleaded guilty to, or adjudicated a delinquent child for committing a violation of section 2921.33 of the Revised Code. (i) The applicant has not been committed to any mental institution, is not under adjudication of mental incompetence, has not been found by a court to be a person with a mental illness subject to court order, and is not an involuntary patient other than one who is a patient only for purposes of observation. As used in this division, "person with a mental illness subject to court order" and "patient" have the same meanings as in section 5122.01 of the Revised Code. (j) The applicant is not currently subject to a civil protection order, a temporary protection order, or a protection order issued by a court of another state. (k) The applicant certifies that the applicant desires a legal means to carry a concealed handgun for defense of the applicant or a member of the applicant's family while engaged in lawful activity. (l) The applicant submits a competency certification of the type described in division (B)(3) of this section and submits a certification of the type described in division (B)(4) of this section regarding the applicant's reading of the pamphlet prepared by the Ohio peace officer training commission pursuant to section 109.731 of the Revised Code. (m) The applicant currently is not subject to a suspension imposed under division (A)(2) of section 2923.128 of the Revised Code of a concealed handgun license that previously was issued to the applicant under this section or section 2923.1213 of the Revised Code or a similar suspension imposed by another state regarding a concealed handgun license issued by that state. (n) If the applicant resides in another state, the applicant is employed in this state. (o) The applicant certifies that the applicant is not an unlawful user of or addicted to any controlled substance as defined in 21 U.S.C. 802. (p) If the applicant is not a United States citizen, the applicant is an alien and has not been admitted to the United States under a nonimmigrant visa, as defined in the "Immigration and Nationality Act," 8 U.S.C. 1101(a)(26). (q) The applicant has not been discharged from the armed forces of the United States under dishonorable conditions. (r) The applicant certifies that the applicant has not renounced the applicant's United States citizenship, if applicable. (s) The applicant has not been convicted of, pleaded guilty to, or adjudicated a delinquent child for committing a violation of section 2919.25 of the Revised Code or a similar violation in another state. (2)(a) A concealed handgun license that a sheriff issues under division (D)(1) of this section shall expire five years after the date of issuance. If a sheriff issues a license under this section, the sheriff shall place on the license a unique combination of letters and numbers identifying the license in accordance with the procedure prescribed by the Ohio peace officer training commission pursuant to section 109.731 of the Revised Code. (b) If a sheriff denies an application under this section because the applicant does not satisfy the criteria described in division (D)(1) of this section, the sheriff shall specify the grounds for the denial in a written notice to the applicant. The applicant may appeal the denial pursuant to section 119.12 of the Revised Code in the county served by the sheriff who denied the application. If the denial was as a result of the criminal records check conducted pursuant to section 311.41 of the Revised Code and if, pursuant to section 2923.127 of the Revised Code, the applicant challenges the criminal records check results using the appropriate challenge and review procedure specified in that section, the time for filing the appeal pursuant to section 119.12 of the Revised Code and this division is tolled during the pendency of the request or the challenge and review. (c) If the court in an appeal under section 119.12 of the Revised Code and division (D)(2)(b) of this section enters a judgment sustaining the sheriff's refusal to grant to the applicant a concealed handgun license, the applicant may file a new application beginning one year after the judgment is entered. If the court enters a judgment in favor of the applicant, that judgment shall not restrict the authority of a sheriff to suspend or revoke the license pursuant to section 2923.128 or 2923.1213 of the Revised Code or to refuse to renew the license for any proper cause that may occur after the date the judgment is entered. In the appeal, the court shall have full power to dispose of all costs. (3) If the sheriff with whom an application for a concealed handgun license was filed under this section becomes aware that the applicant has been arrested for or otherwise charged with an offense that would disqualify the applicant from holding the license, the sheriff shall suspend the processing of the application until the disposition of the case arising from the arrest or charge. (4) If an applicant has been convicted of or pleaded guilty to an offense identified in division (D)(1)(e), (f), or (h) of this section or has been adjudicated a delinquent child for committing an act or violation identified in any of those divisions, and if a court has ordered the sealing or expungement of the records of that conviction, guilty plea, or adjudication pursuant to sections 2151.355 to 2151.358, sections 2953.31 to 2953.35, or section 2953.39 of the Revised Code or the applicant has been relieved under operation of law or legal process from the disability imposed pursuant to section 2923.13 2923.14 of the Revised Code relative to that conviction, guilty plea, or adjudication, the sheriff with whom the application was submitted shall not consider the conviction, guilty plea, or adjudication in making a determination under division (D)(1) or (F) of this section or, in relation to an application for a concealed handgun license on a temporary emergency basis submitted under section 2923.1213 of the Revised Code, in making a determination under division (B)(2) of that section. (5) If an applicant has been convicted of or pleaded guilty to a minor misdemeanor offense or has been adjudicated a delinquent child for committing an act or violation that is a minor misdemeanor offense, the sheriff with whom the application was submitted shall not consider the conviction, guilty plea, or adjudication in making a determination under division (D)(1) or (F) of this section or, in relation to an application for a concealed handgun license on a temporary basis submitted under section 2923.1213 of the Revised Code, in making a determination under division (B)(2) of that section. (E) If a concealed handgun license issued under this section is lost or is destroyed, the licensee may obtain from the sheriff who issued that license a duplicate license upon the payment of a fee of fifteen dollars and the submission of an affidavit attesting to the loss or destruction of the license. The sheriff, in accordance with the procedures prescribed in section 109.731 of the Revised Code, shall place on the replacement license a combination of identifying numbers different from the combination on the license that is being replaced. (F)(1)(a) Except as provided in division (F)(1)(b) of this section, a licensee who wishes to renew a concealed handgun license issued under this section may do so at any time before the expiration date of the license or at any time after the expiration date of the license by filing with the sheriff of the county in which the applicant resides or with the sheriff of an adjacent county, or in the case of an applicant who resides in another state with the sheriff of the county that issued the applicant's previous concealed handgun license an application for renewal of the license obtained pursuant to division (D) of this section, a certification by the applicant that, subsequent to the issuance of the license, the applicant has reread the pamphlet prepared by the Ohio peace officer training commission pursuant to section 109.731 of the Revised Code that reviews firearms, dispute resolution, and use of deadly force matters, and a nonrefundable license renewal fee in an amount determined pursuant to division (F)(4) of this section unless the fee is waived. (b) A person on active duty in the armed forces of the United States or in service with the peace corps, volunteers in service to America, or the foreign service of the United States is exempt from the license requirements of this section for the period of the person's active duty or service and for six months thereafter, provided the person was a licensee under this section at the time the person commenced the person's active duty or service or had obtained a license while on active duty or service. The spouse or a dependent of any such person on active duty or in service also is exempt from the license requirements of this section for the period of the person's active duty or service and for six months thereafter, provided the spouse or dependent was a licensee under this section at the time the person commenced the active duty or service or had obtained a license while the person was on active duty or service, and provided further that the person's active duty or service resulted in the spouse or dependent relocating outside of this state during the period of the active duty or service. This division does not prevent such a person or the person's spouse or dependent from making an application for the renewal of a concealed handgun license during the period of the person's active duty or service. (2) A sheriff shall accept a completed renewal application, the license renewal fee, and the information specified in division (F)(1) of this section at the times and in the manners described in division (I) of this section. Upon receipt of a completed renewal application, of certification that the applicant has reread the specified pamphlet prepared by the Ohio peace officer training commission, and of a license renewal fee unless the fee is waived, a sheriff, in the manner specified in section 311.41 of the Revised Code shall conduct or cause to be conducted the criminal records check and the incompetency records check described in section 311.41 of the Revised Code. The sheriff shall renew the license if the sheriff determines that the applicant continues to satisfy the requirements described in division (D)(1) of this section, except that the applicant is not required to meet the requirements of division (D)(1)(l) of this section. A renewed license shall expire five years after the date of issuance. A renewed license is subject to division (E) of this section and sections 2923.126 and 2923.128 of the Revised Code. A sheriff shall comply with divisions (D)(2) and (3) of this section when the circumstances described in those divisions apply to a requested license renewal. If a sheriff denies the renewal of a concealed handgun license, the applicant may appeal the denial, or challenge the criminal record check results that were the basis of the denial if applicable, in the same manner as specified in division (D)(2)(b) of this section and in section 2923.127 of the Revised Code, regarding the denial of a license under this section. (3) A renewal application submitted pursuant to division (F) of this section shall only require the licensee to list on the application form information and matters occurring since the date of the licensee's last application for a license pursuant to division (B) or (F) of this section. A sheriff conducting the criminal records check and the incompetency records check described in section 311.41 of the Revised Code shall conduct the check only from the date of the licensee's last application for a license pursuant to division (B) or (F) of this section through the date of the renewal application submitted pursuant to division (F) of this section. (4) An applicant for a renewal concealed handgun license under this section shall submit to the sheriff of the county in which the applicant resides or to the sheriff of any county adjacent to the county in which the applicant resides, or in the case of an applicant who resides in another state to the sheriff of the county that issued the applicant's previous concealed handgun license, a nonrefundable license fee as described in either of the following: (a) For an applicant who has been a resident of this state for five or more years, a fee of fifty dollars; (b) For an applicant who has been a resident of this state for less than five years or who is not a resident of this state but who is employed in this state, a fee of fifty dollars plus the actual cost of having a background check performed by the federal bureau of investigation. (5) The concealed handgun license of a licensee who is no longer a resident of this state or no longer employed in this state, as applicable, is valid until the date of expiration on the license, and the licensee is prohibited from renewing the concealed handgun license. (G)(1) Each course, class, or program described in division (B)(3)(a), (b), (c), or (e) of this section shall provide to each person who takes the course, class, or program the web site address at which the pamphlet prepared by the Ohio peace officer training commission pursuant to section 109.731 of the Revised Code that reviews firearms, dispute resolution, and use of deadly force matters may be found. Each such course, class, or program described in one of those divisions shall include at least eight hours of training in the safe handling and use of a firearm that shall include training, provided as described in division (G)(3) of this section, on all of the following: (a) The ability to name, explain, and demonstrate the rules for safe handling of a handgun and proper storage practices for handguns and ammunition; (b) The ability to demonstrate and explain how to handle ammunition in a safe manner; (c) The ability to demonstrate the knowledge, skills, and attitude necessary to shoot a handgun in a safe manner; (d) Gun handling training; (e) A minimum of two hours of in-person training that consists of range time and live-fire training. (2) To satisfactorily complete the course, class, or program described in division (B)(3)(a), (b), (c), or (e) of this section, the applicant shall pass a competency examination that shall include both of the following: (a) A written section, provided as described in division (G)(3) of this section, on the ability to name and explain the rules for the safe handling of a handgun and proper storage practices for handguns and ammunition; (b) An in-person physical demonstration of competence in the use of a handgun and in the rules for safe handling and storage of a handgun and a physical demonstration of the attitude necessary to shoot a handgun in a safe manner. (3)(a) Except as otherwise provided in this division, the training specified in division (G)(1)(a) of this section shall be provided to the person receiving the training in person by an instructor. If the training specified in division (G)(1)(a) of this section is provided by a course, class, or program described in division (B)(3)(a) of this section, or it is provided by a course, class, or program described in division (B)(3)(b), (c), or (e) of this section and the instructor is a qualified instructor certified by a national gun advocacy organization, the training so specified, other than the training that requires the person receiving the training to demonstrate handling abilities, may be provided online or as a combination of in-person and online training, as long as the online training includes an interactive component that regularly engages the person. (b) Except as otherwise provided in this division, the written section of the competency examination specified in division (G)(2)(a) of this section shall be administered to the person taking the competency examination in person by an instructor. If the training specified in division (G)(1)(a) of this section is provided to the person receiving the training by a course, class, or program described in division (B)(3)(a) of this section, or it is provided by a course, class, or program described in division (B)(3)(b), (c), or (e) of this section and the instructor is a qualified instructor certified by a national gun advocacy organization, the written section of the competency examination specified in division (G)(2)(a) of this section may be administered online, as long as the online training includes an interactive component that regularly engages the person. (4) The competency certification described in division (B)(3)(a), (b), (c), or (e) of this section shall be dated and shall attest that the course, class, or program the applicant successfully completed met the requirements described in division (G)(1) of this section and that the applicant passed the competency examination described in division (G)(2) of this section. (H) Upon deciding to issue a concealed handgun license, deciding to issue a replacement concealed handgun license, or deciding to renew a concealed handgun license pursuant to this section, and before actually issuing or renewing the license, the sheriff shall make available through the law enforcement automated data system all information contained on the license. If the license subsequently is suspended under division (A)(1) or (2) of section 2923.128 of the Revised Code, revoked pursuant to division (B)(1) of section 2923.128 of the Revised Code, or lost or destroyed, the sheriff also shall make available through the law enforcement automated data system a notation of that fact. The superintendent of the state highway patrol shall ensure that the law enforcement automated data system is so configured as to permit the transmission through the system of the information specified in this division. (I)(1) A sheriff shall accept a completed application form or renewal application, and the fee, items, materials, and information specified in divisions (B)(1) to (5) or division (F) of this section, whichever is applicable, and shall provide an application form or renewal application to any person during at least fifteen hours a week and shall provide the web site address at which a printable version of the application form that can be downloaded and the pamphlet described in division (B) of section 109.731 of the Revised Code may be found at any time, upon request. The sheriff shall post notice of the hours during which the sheriff is available to accept or provide the information described in this division. (2) A sheriff shall transmit a notice to the attorney general, in a manner determined by the attorney general, every time a license is issued that waived payment under division (B)(1)(c) of this section for an applicant who is an active or reserve member of the armed forces of the United States or has retired from or was honorably discharged from military service in the active or reserve armed forces of the United States. The attorney general shall monitor and inform sheriffs issuing licenses under this section when the amount of license fee payments waived and transmitted to the attorney general reach one million five hundred thousand dollars each year. Once a sheriff is informed that the payments waived reached one million five hundred thousand dollars in any year, a sheriff shall no longer waive payment of a license fee for an applicant who is an active or reserve member of the armed forces of the United States or has retired from or was honorably discharged from military service in the active or reserve armed forces of the United States for the remainder of that year. Sec. 2923.13. (A) Unless relieved from disability under operation of law or legal process, no person shall knowingly acquire, have, carry, or use any firearm or dangerous ordnance, if any of the following apply: (1) The person is a fugitive from justice. (2) The person is under indictment for or has been convicted of any felony offense of violence or has been adjudicated a delinquent child for the commission of an offense that, if committed by an adult, would have been a felony offense of violence. (3) The person is under indictment for or has been convicted of any felony offense involving the illegal possession, use, sale, administration, distribution, or trafficking in any drug of abuse or has been adjudicated a delinquent child for the commission of an offense that, if committed by an adult, would have been a felony offense involving the illegal possession, use, sale, administration, distribution, or trafficking in any drug of abuse. (4) The person has a drug dependency, is in danger of drug dependence, or has chronic alcoholism. (5) The person is under adjudication of mental incompetence, has been committed to a mental institution, has been found by a court to be a person with a mental illness subject to court order, or is an involuntary patient other than one who is a patient only for purposes of observation. As used in this division, "person with a mental illness subject to court order" and "patient" have the same meanings as in section 5122.01 of the Revised Code. (B)(B)(1) Whoever violates this section is guilty of having weapons while under disability,. Except as provided in division (B)(2), (3), (4), or (5) of this section, having weapons while under disability is a felony of the third degree. (2) Except as provided in division (B)(3), (4), or (5) of this section, if a conviction or charge is the basis of the disability under division (A) of this section, and that conviction or charge is for an offense that is a felony of the fourth degree or felony of the fifth degree, having weapons while under disability is the same degree of felony as the underlying conviction or charge. (3) Except as provided in division (B)(4) or (5) of this section, if an offender previously has been convicted of or pleaded guilty to a violation of this section, having weapons while under disability is a felony of the third degree and there is a presumption that a prison term shall be imposed for the offense. (4) Except as provided in division (B)(5) of this section, if an offender previously has been convicted of or pleaded guilty to two or more violations of this section, having weapons while under disability is a felony of the second degree and there is a presumption that a prison term shall be imposed for the offense. (5) If a conviction or charge is the basis of the disability under division (A)(2) of this section, and that conviction or charge is for an offense that is a felony of the first degree or a felony of the second degree, regardless of whether the offender has previously been convicted of or pleaded guilty to a violation of this section, having weapons while under disability is a felony of the second degree and there is a presumption that a prison term shall be imposed for the offense. (C) For the purposes of this section, "under operation of law or legal process" shall not itself include mere completion, termination, or expiration of a sentence imposed as a result of a criminal conviction. Sec. 2923.14. (A)(1) (A)(1)(a) Except as otherwise provided in division (A)(2) of this section, any of the following persons who are prohibited from carrying firearms, openly or concealed, may apply to the court of common pleas specified in division (A)(1)(b) of this section for relief from such prohibition: (i) Any person who is prohibited from acquiring, having, carrying, or using firearms may apply to the court of common pleas in the county in which the person resides for relief from such prohibition under section 2923.13 of the Revised Code; (ii) Any person who is prohibited from obtaining a concealed handgun license or a concealed handgun license on a temporary emergency basis under division (D)(1)(e), (f), or (h) of section 2923.125 of the Revised Code; (iii) Any person who is prohibited from carrying a concealed handgun as a qualifying adult under division (D)(1)(e), (f), or (h) of section 2923.125 of the Revised Code. (b) An application for relief from the prohibition shall be filed in the court of common pleas of the county in which the person resides or, if the person is not a resident of this state and the prohibition is based on an indictment, a conviction of or plea of guilty to an offense, or a delinquent child adjudication, in the county in which the indictment was entered or in which the conviction, guilty plea, or adjudication occurred. (2) Division (A)(1) of this section does not apply to a person who has been convicted of or pleaded guilty to a violation of section 2923.132 of the Revised Code or to a person who, two or more times, has been convicted of or pleaded guilty to a felony and a specification of the type described in section 2941.141, 2941.144, 2941.145, 2941.146, 2941.1412, or 2941.1424 of the Revised Code. (B) The application shall recite the following: (1) All indictments, convictions or guilty pleas, or adjudications upon which the applicant's disability is based, the sentence imposed and served, and any release granted under a community control sanction, post-release control sanction, or parole, any partial or conditional pardon granted, or other disposition of each case, or, if the disability is based upon a factor other than an indictment, a conviction or guilty plea, or an adjudication, the factor upon which the disability is based and all details related to that factor; (2) Facts showing the applicant to be a fit subject for relief under this section. (C) A copy of the application shall be served on the county prosecutor. The county prosecutor shall cause the matter to be investigated and shall raise before the court any objections to granting relief that the investigation reveals. (D) Upon hearing, the court may grant the applicant relief pursuant to this section, if all of the following apply: (1) One of the following applies: (a) If the disability is based upon an indictment, a conviction or guilty plea, or an adjudication, the applicant has been fully discharged from imprisonment, community control, post-release control, and parole, or, if the applicant is under indictment, has been released on bail or recognizance. (b) If the disability is based upon a factor other than an indictment, a conviction or guilty plea, or an adjudication, that factor no longer is applicable to the applicant. (2) The applicant has led a law-abiding life since discharge or release, and appears likely to continue to do so. (3) The applicant is not otherwise prohibited by law from acquiring, having, or using firearms. (E) Costs of the proceeding shall be charged as in other civil cases, and taxed to the applicant. (F) Relief from disability granted pursuant to this section restores the applicant to all civil firearm rights to the full extent enjoyed by any citizen, and is subject to the following conditions: (1) Applies only with respect to indictments, convictions or guilty pleas, or adjudications, or to the other factor, recited in the application as the basis for the applicant's disability; (2) Applies only with respect to firearms lawfully acquired, possessed, carried, or used by the applicant; (3) May be revoked by the court at any time for good cause shown and upon notice to the applicant; (4) Is automatically void upon commission by the applicant of any offense set forth in division (A)(2) or (3) of section 2923.13 of the Revised Code, or upon the applicant's becoming one of the class of persons named in division (A)(1), (4), or (5) of that section. (G) As used in this section: (1) "Community control sanction" has the same meaning as in section 2929.01 of the Revised Code. (2) "Post-release control" and "post-release control sanction" have the same meanings as in section 2967.01 of the Revised Code. (3) "Qualifying adult" has the same meaning as in section 2923.111 of the Revised Code. Section 2. That existing sections 2923.125, 2923.13, and 2923.14 of the Revised Code are hereby repealed. Section 3. That section 2923.11 of the Revised Code, as amended by S.B. 278 of the 136th General Assembly, contingently be amended to read as follows: Sec. 2923.11. As used in sections 2923.11 to 2923.25 of the Revised Code: (A) "Deadly weapon" means any instrument, device, or thing capable of inflicting death, and designed or specially adapted for use as a weapon, or possessed, carried, or used as a weapon. (B)(1) "Firearm" means any deadly weapon capable of expelling or propelling one or more projectiles by the action of an explosive or combustible propellant. "Firearm" includes an unloaded firearm, and any firearm that is inoperable but that can readily be rendered operable. (2) When determining whether a firearm is capable of expelling or propelling one or more projectiles by the action of an explosive or combustible propellant, the trier of fact may rely upon circumstantial evidence, including, but not limited to, the representations and actions of the individual exercising control over the firearm. (C) "Handgun" means any of the following: (1) Any firearm that has a short stock and is designed to be held and fired by the use of a single hand; (2) Any combination of parts from which a firearm of a type described in division (C)(1) of this section can be assembled. (D) "Semi-automatic firearm" means any firearm designed or specially adapted to fire a single cartridge and automatically chamber a succeeding cartridge ready to fire, with a single function of the trigger. (E) "Automatic firearm" means any firearm designed or specially adapted to fire a succession of cartridges with a single function of the trigger. (F) "Zip-gun" means any of the following: (1) Any firearm of crude and extemporized manufacture; (2) Any device, including without limitation a starter's pistol, that is not designed as a firearm, but that is specially adapted for use as a firearm; (3) Any industrial tool, signaling device, or safety device, that is not designed as a firearm, but that as designed is capable of use as such, when possessed, carried, or used as a firearm. (G) "Explosive device" means any device designed or specially adapted to cause physical harm to persons or property by means of an explosion, and consisting of an explosive substance or agency and a means to detonate it. "Explosive device" includes without limitation any bomb, any explosive demolition device, any blasting cap or detonator containing an explosive charge, and any pressure vessel that has been knowingly tampered with or arranged so as to explode. (H) "Incendiary device" means any firebomb, and any device designed or specially adapted to cause physical harm to persons or property by means of fire, and consisting of an incendiary substance or agency and a means to ignite it. (I) "Ballistic knife" means a knife with a detachable blade that is propelled by a spring-operated mechanism. (J) "Dangerous ordnance" means any of the following, except as provided in division (L)(K) of this section: (1) Any automatic firearm, zip-gun, or ballistic knife; (2) Any explosive device or incendiary device; (3) Nitroglycerin, nitrocellulose, nitrostarch, PETN, cyclonite, TNT, picric acid, and other high explosives; amatol, tritonal, tetrytol, pentolite, pecretol, cyclotol, and other high explosive compositions; plastic explosives; dynamite, blasting gelatin, gelatin dynamite, sensitized ammonium nitrate, liquid-oxygen blasting explosives, blasting powder, and other blasting agents; and any other explosive substance having sufficient brisance or power to be particularly suitable for use as a military explosive, or for use in mining, quarrying, excavating, or demolitions; (4) Any firearm, rocket launcher, mortar, artillery piece, grenade, mine, bomb, torpedo, or similar weapon, designed and manufactured for military purposes, and the ammunition for that weapon; (5) Any combination of parts that is intended by the owner for use in converting any firearm or other device into a dangerous ordnance. (K) "Dangerous ordnance" does not include any of the following: (1) Any firearm, including a military weapon and the ammunition for that weapon, and regardless of its actual age, that employs a percussion cap or other obsolete ignition system, or that is designed and safe for use only with black powder; (2) Any pistol, rifle, or shotgun, designed or suitable for sporting purposes, including a military weapon as issued or as modified, and the ammunition for that weapon, unless the firearm is an automatic firearm; (3) Any cannon or other artillery piece that, regardless of its actual age, is of a type in accepted use prior to 1887, has no mechanical, hydraulic, pneumatic, or other system for absorbing recoil and returning the tube into battery without displacing the carriage, and is designed and safe for use only with black powder; (4) Black powder, priming quills, and percussion caps possessed and lawfully used to fire a cannon of a type defined in division (K)(3) of this section during displays, celebrations, organized matches or shoots, and target practice, and smokeless and black powder, primers, and percussion caps possessed and lawfully used as a propellant or ignition device in small-arms or small-arms ammunition; (5) Dangerous ordnance that is inoperable or inert and cannot readily be rendered operable or activated, and that is kept as a trophy, souvenir, curio, or museum piece; (6) Any device that is expressly excepted from the definition of a destructive device pursuant to the "Gun Control Act of 1968," 82 Stat. 1213, 18 U.S.C. 921(a)(4), as amended, and regulations issued under that act; (7) Any firearm with an overall length of at least twenty-six inches that is approved for sale by the federal bureau of alcohol, tobacco, firearms, and explosives under the "Gun Control Act of 1968," 82 Stat. 1213, 18 U.S.C. 921(a)(3), but that is found by the bureau not to be regulated under the "National Firearms Act," 68A Stat. 725 (1934), 26 U.S.C. 5845(a). (L) "Explosive" means any chemical compound, mixture, or device, the primary or common purpose of which is to function by explosion. "Explosive" includes all materials that have been classified as division 1.1, division 1.2, division 1.3, or division 1.4 explosives by the United States department of transportation in its regulations and includes, but is not limited to, dynamite, black powder, pellet powders, initiating explosives, blasting caps, electric blasting caps, safety fuses, fuse igniters, squibs, cordeau detonant fuses, instantaneous fuses, and igniter cords and igniters. "Explosive" does not include "fireworks," as defined in section 3743.01 of the Revised Code, or any substance or material otherwise meeting the definition of explosive set forth in this section that is manufactured, sold, possessed, transported, stored, or used in any activity described in section 3743.80 of the Revised Code, provided the activity is conducted in accordance with all applicable laws, rules, and regulations, including, but not limited to, the provisions of section 3743.80 of the Revised Code and the rules of the fire marshal adopted pursuant to section 3737.82 of the Revised Code. (M)(1) "Concealed weapons license" or "license to carry a concealed weapon" means, subject to division (M)(2) of this section, any of the following: (a) A license or temporary emergency license issued on or after the effective date of this amendment under section 2923.125 or 2923.1213 of the Revised Code or that authorizes the person to whom it is issued to carry a concealed deadly weapon other than an exclusive deadly weapon; (b) A license or temporary emergency license to carry a concealed weapon issued prior to the effective date of this amendment under section 2923.125 or 2923.1213 of the Revised Code as those sections existed prior to that date that, when issued, authorized the person to whom it was issued to carry a concealed handgun and that, on and after the effective date of this amendment, authorizes the person to whom it was issued to carry a concealed deadly weapon other than an exclusive deadly weapon; (c) A license issued by another state with which the attorney general has entered into a reciprocity agreement under section 109.69 of the Revised Code that authorizes the person to whom it is issued to carry a concealed handgun, concealed firearm, or concealed deadly weapon. (2) A reference in any provision of the Revised Code to a concealed weapons license issued under section 2923.125 of the Revised Code or a license to carry a concealed weapon issued under section 2923.125 of the Revised Code means only a license of the type that is specified in that section or a license of the type described in division (M)(1)(b) of this section issued under section 2923.125 of the Revised Code as it existed prior to the effective date of this amendment. A reference in any provision of the Revised Code to a concealed weapons license issued under section 2923.1213 of the Revised Code, a license to carry a concealed weapon issued under section 2923.1213 of the Revised Code, or a license to carry a concealed weapon on a temporary emergency basis means only a license of the type that is specified in that section or a license of the type described in division (M)(1)(b) of this section issued under section 2923.1213 of the Revised Code as it existed prior to the effective date of this amendment. A reference in any provision of the Revised Code to a license issued by another state that authorizes the carrying of concealed handguns, firearms, or deadly weapons means only a license issued by another state with which the attorney general has entered into a reciprocity agreement under section 109.69 of the Revised Code. (N) "Valid concealed weapons license" or "valid license to carry a concealed weapon" means any of the following: (1) A concealed weapons license of the type described in division (M)(1)(a) or (c) of this section that is currently valid, that is not under a suspension under division (A)(1) of section 2923.128 of the Revised Code, under section 2923.1213 of the Revised Code, or under a suspension provision of the state other than this state in which the license was issued, and that has not been revoked under division (B)(1) of section 2923.128 of the Revised Code, under section 2923.1213 of the Revised Code, or under a revocation provision of the state other than this state in which the license was issued; (2) A concealed weapons license of the type described in division (M)(1)(b) of this section that is currently valid, that is not under a suspension of any type described in division (N)(1) of this section, and that has not been revoked in any manner described in division (N)(1) of this section. (O) "Misdemeanor punishable by imprisonment for a term exceeding one year" does not include any of the following: (1) Any federal or state offense pertaining to antitrust violations, unfair trade practices, restraints of trade, or other similar offenses relating to the regulation of business practices; (2) Any misdemeanor offense punishable by a term of imprisonment of two years or less. (P) "Alien registration number" means the number issued by the United States citizenship and immigration services agency that is located on the alien's permanent resident card and may also be commonly referred to as the "USCIS number" or the "alien number." (Q) "Active duty" has the same meaning as defined in 10 U.S.C. 101. Section 4. That existing section 2923.11 of the Revised Code, as amended by S.B. 278 of the 136th General Assembly, contingently is repealed. Section 5. The amendments by this act to section 2923.11 of the Revised Code, as amended by S.B. 278 of the 136th General Assembly, are contingent on S.B. 278 of the 136th General Assembly becoming law. If the contingency contemplated by this act occurs, the sections take effect on the effective date of S.B. 278 of the 136th General Assembly or on the earliest date permitted by law, whichever is later.
+As Passed by the Senate
+136th General Assembly
+Regular Session Sub. H. B. No. 5
+2025-2026
+Representatives Williams, Willis
+Cosponsors: Representatives Bird, Click, Creech, Fischer, Fowler Arthur, Gross,
+Johnson, Klopfenstein, Miller, K., Miller, M., Mullins, Newman, Ray, Stewart,
+Barhorst, Daniels, Holmes, Kishman, Lampton, Lear, Mathews, A., McClain,
+Odioso, Oelslager, Plummer, Robb Blasdel, Salvo, Schmidt, Thomas, D.
+Senators Brenner, Cirino, Gavarone, Johnson, Koehler, Schaffer
+To amend sections 2923.11, 2923.125, 2923.13, and 1
+2923.14 of the Revised Code to make changes to 2
+the weapons disability law and the process for 3
+relief from disability and to amend section 4
+2923.11 of the Revised Code, as amended by S.B. 5
+278 of the 136th General Assembly, contingent on 6
+S.B. 278 of the 136th General Assembly becoming 7
+law. 8
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO:
+Section 1. That sections 2923.125, 2923.13, and 2923.14 of 9
+the Revised Code be amended to read as follows: 10
+Sec. 2923.125. It is the intent of the general assembly 11
+that Ohio concealed handgun license law be compliant with the 12
+national instant criminal background check system, that the 13
+bureau of alcohol, tobacco, firearms, and explosives is able to 14
+determine that Ohio law is compliant with the national instant 15
+criminal background check system, and that no person shall be 16
+
+Sub. H. B. No. 5 Page 2
+As Passed by the Senate
+eligible to receive a concealed handgun license permit under 17
+section 2923.125 or 2923.1213 of the Revised Code unless the 18
+person is eligible lawfully to receive or possess a firearm in 19
+the United States. 20
+(A) This section applies with respect to the application 21
+for and issuance by this state of concealed handgun licenses 22
+other than concealed handgun licenses on a temporary emergency 23
+basis that are issued under section 2923.1213 of the Revised 24
+Code. Upon the request of a person who wishes to obtain a 25
+concealed handgun license with respect to which this section 26
+applies or to renew a concealed handgun license with respect to 27
+which this section applies, a sheriff, as provided in division 28
+(I) of this section, shall provide to the person free of charge 29
+an application form and the web site address at which a 30
+printable version of the application form that can be downloaded 31
+and the pamphlet described in division (B) of section 109.731 of 32
+the Revised Code may be found. A sheriff shall accept a 33
+completed application form and the fee, items, materials, and 34
+information specified in divisions (B)(1) to (5) of this section 35
+at the times and in the manners described in division (I) of 36
+this section. 37
+(B) An applicant for a concealed handgun license who is a 38
+resident of this state shall submit a completed application form 39
+and all of the material and information described in divisions 40
+(B)(1) to (6) of this section to the sheriff of the county in 41
+which the applicant resides or to the sheriff of any county 42
+adjacent to the county in which the applicant resides. An 43
+applicant for a license who resides in another state shall 44
+submit a completed application form and all of the material and 45
+information described in divisions (B)(1) to (7) of this section 46
+to the sheriff of the county in which the applicant is employed 47
+
+Sub. H. B. No. 5 Page 3
+As Passed by the Senate
+or to the sheriff of any county adjacent to the county in which 48
+the applicant is employed: 49
+(1)(a) A nonrefundable license fee as described in either 50
+of the following: 51
+(i) For an applicant who has been a resident of this state 52
+for five or more years, a fee of sixty-seven dollars; 53
+(ii) For an applicant who has been a resident of this 54
+state for less than five years or who is not a resident of this 55
+state, but who is employed in this state, a fee of sixty-seven 56
+dollars plus the actual cost of having a background check 57
+performed by the federal bureau of investigation. 58
+(b) No sheriff shall require an applicant to pay for the 59
+cost of a background check performed by the bureau of criminal 60
+identification and investigation. 61
+(c) A sheriff shall waive the payment of the license fee 62
+described in division (B)(1)(a) of this section in connection 63
+with an initial or renewal application for a license that is 64
+submitted by an applicant who is an active or reserve member of 65
+the armed forces of the United States or has retired from or was 66
+honorably discharged from military service in the active or 67
+reserve armed forces of the United States, a retired peace 68
+officer, a retired person described in division (B)(1)(b) of 69
+section 109.77 of the Revised Code, or a retired federal law 70
+enforcement officer who, prior to retirement, was authorized 71
+under federal law to carry a firearm in the course of duty, 72
+unless the retired peace officer, person, or federal law 73
+enforcement officer retired as the result of a mental 74
+disability. 75
+(d) The sheriff shall deposit all fees paid by an 76
+
+Sub. H. B. No. 5 Page 4
+As Passed by the Senate
+applicant under division (B)(1)(a) of this section into the 77
+sheriff's concealed handgun license issuance fund established 78
+pursuant to section 311.42 of the Revised Code. The county shall 79
+distribute the fees in accordance with section 311.42 of the 80
+Revised Code. 81
+(2) A color photograph of the applicant that was taken 82
+within thirty days prior to the date of the application; 83
+(3) One or more of the following competency 84
+certifications, each of which shall reflect that, regarding a 85
+certification described in division (B)(3)(a), (b), (c), (e), or 86
+(f) of this section, within the three years immediately 87
+preceding the application the applicant has performed that to 88
+which the competency certification relates and that, regarding a 89
+certification described in division (B)(3)(d) of this section, 90
+the applicant currently is an active or reserve member of the 91
+armed forces of the United States, the applicant has retired 92
+from or was honorably discharged from military service in the 93
+active or reserve armed forces of the United States, or within 94
+the ten years immediately preceding the application the 95
+retirement of the peace officer, person described in division 96
+(B)(1)(b) of section 109.77 of the Revised Code, or federal law 97
+enforcement officer to which the competency certification 98
+relates occurred: 99
+(a) An original or photocopy of a certificate of 100
+completion of a firearms safety, training, or requalification or 101
+firearms safety instructor course, class, or program that was 102
+offered by or under the auspices of a national gun advocacy 103
+organization and that complies with the requirements set forth 104
+in division (G) of this section; 105
+(b) An original or photocopy of a certificate of 106
+
+Sub. H. B. No. 5 Page 5
+As Passed by the Senate
+completion of a firearms safety, training, or requalification or 107
+firearms safety instructor course, class, or program that 108
+satisfies all of the following criteria: 109
+(i) It was open to members of the general public. 110
+(ii) It utilized qualified instructors who were certified 111
+by a national gun advocacy organization, the executive director 112
+of the Ohio peace officer training commission pursuant to 113
+section 109.75 or 109.78 of the Revised Code, or a governmental 114
+official or entity of another state. 115
+(iii) It was offered by or under the auspices of a law 116
+enforcement agency of this or another state or the United 117
+States, a public or private college, university, or other 118
+similar postsecondary educational institution located in this or 119
+another state, a firearms training school located in this or 120
+another state, or another type of public or private entity or 121
+organization located in this or another state. 122
+(iv) It complies with the requirements set forth in 123
+division (G) of this section. 124
+(c) An original or photocopy of a certificate of 125
+completion of a state, county, municipal, or department of 126
+natural resources peace officer training school that is approved 127
+by the executive director of the Ohio peace officer training 128
+commission pursuant to section 109.75 of the Revised Code and 129
+that complies with the requirements set forth in division (G) of 130
+this section, or the applicant has satisfactorily completed and 131
+been issued a certificate of completion of a basic firearms 132
+training program, a firearms requalification training program, 133
+or another basic training program described in section 109.78 or 134
+109.801 of the Revised Code that complies with the requirements 135
+
+Sub. H. B. No. 5 Page 6
+As Passed by the Senate
+set forth in division (G) of this section; 136
+(d) A document that evidences both of the following: 137
+(i) That the applicant is an active or reserve member of 138
+the armed forces of the United States, has retired from or was 139
+honorably discharged from military service in the active or 140
+reserve armed forces of the United States, is a retired trooper 141
+of the state highway patrol, or is a retired peace officer or 142
+federal law enforcement officer described in division (B)(1) of 143
+this section or a retired person described in division (B)(1)(b) 144
+of section 109.77 of the Revised Code and division (B)(1) of 145
+this section; 146
+(ii) That, through participation in the military service 147
+or through the former employment described in division (B)(3)(d) 148
+(i) of this section, the applicant acquired experience with 149
+handling handguns or other firearms, and the experience so 150
+acquired was equivalent to training that the applicant could 151
+have acquired in a course, class, or program described in 152
+division (B)(3)(a), (b), or (c) of this section. 153
+(e) A certificate or another similar document that 154
+evidences satisfactory completion of a firearms training, 155
+safety, or requalification or firearms safety instructor course, 156
+class, or program that is not otherwise described in division 157
+(B)(3)(a), (b), (c), or (d) of this section, that was conducted 158
+by an instructor who was certified by an official or entity of 159
+the government of this or another state or the United States or 160
+by a national gun advocacy organization, and that complies with 161
+the requirements set forth in division (G) of this section; 162
+(f) An affidavit that attests to the applicant's 163
+satisfactory completion of a course, class, or program described 164
+
+Sub. H. B. No. 5 Page 7
+As Passed by the Senate
+in division (B)(3)(a), (b), (c), or (e) of this section and that 165
+is subscribed by the applicant's instructor or an authorized 166
+representative of the entity that offered the course, class, or 167
+program or under whose auspices the course, class, or program 168
+was offered; 169
+(g) A document that evidences that the applicant has 170
+successfully completed the Ohio peace officer training program 171
+described in section 109.79 of the Revised Code. 172
+(4) A certification by the applicant that the applicant 173
+has read the pamphlet prepared by the Ohio peace officer 174
+training commission pursuant to section 109.731 of the Revised 175
+Code that reviews firearms, dispute resolution, and use of 176
+deadly force matters. 177
+(5) A set of fingerprints of the applicant provided as 178
+described in section 311.41 of the Revised Code through use of 179
+an electronic fingerprint reading device or, if the sheriff to 180
+whom the application is submitted does not possess and does not 181
+have ready access to the use of such a reading device, on a 182
+standard impression sheet prescribed pursuant to division (C)(2) 183
+of section 109.572 of the Revised Code. 184
+(6) If the applicant is not a citizen or national of the 185
+United States, the name of the applicant's country of 186
+citizenship and the applicant's alien registration number issued 187
+by the United States citizenship and immigration services 188
+agency. 189
+(7) If the applicant resides in another state, adequate 190
+proof of employment in Ohio. 191
+(C) Upon receipt of the completed application form, 192
+supporting documentation, and, if not waived, license fee of an 193
+
+Sub. H. B. No. 5 Page 8
+As Passed by the Senate
+applicant under this section, a sheriff, in the manner specified 194
+in section 311.41 of the Revised Code, shall conduct or cause to 195
+be conducted the criminal records check and the incompetency 196
+records check described in section 311.41 of the Revised Code. 197
+(D)(1) Except as provided in division (D)(3) of this 198
+section, within forty-five days after a sheriff's receipt of an 199
+applicant's completed application form for a concealed handgun 200
+license under this section, the supporting documentation, and, 201
+if not waived, the license fee, the sheriff shall make available 202
+through the law enforcement automated data system in accordance 203
+with division (H) of this section the information described in 204
+that division and, upon making the information available through 205
+the system, shall issue to the applicant a concealed handgun 206
+license that shall expire as described in division (D)(2)(a) of 207
+this section if all of the following apply: 208
+(a) The applicant is legally living in the United States. 209
+For purposes of division (D)(1)(a) of this section, if a person 210
+is absent from the United States in compliance with military or 211
+naval orders as an active or reserve member of the armed forces 212
+of the United States and if prior to leaving the United States 213
+the person was legally living in the United States, the person, 214
+solely by reason of that absence, shall not be considered to 215
+have lost the person's status as living in the United States. 216
+(b) The applicant is at least twenty-one years of age. 217
+(c) The applicant is not a fugitive from justice. 218
+(d) The applicant is not under indictment for or otherwise 219
+charged with a felony; an offense under Chapter 2925., 3719., or 220
+4729. of the Revised Code that involves the illegal possession, 221
+use, sale, administration, or distribution of or trafficking in 222
+
+Sub. H. B. No. 5 Page 9
+As Passed by the Senate
+a drug of abuse; a misdemeanor offense of violence; or a 223
+violation of section 2903.14 or 2923.1211 of the Revised Code. 224
+(e) Except as otherwise provided in division (D)(4) or (5) 225
+of this section, the applicant has not been convicted of or 226
+pleaded guilty to a felony or an offense under Chapter 2925., 227
+3719., or 4729. of the Revised Code that involves the illegal 228
+possession, use, sale, administration, or distribution of or 229
+trafficking in a drug of abuse; has not been adjudicated a 230
+delinquent child for committing an act that if committed by an 231
+adult would be a felony or would be an offense under Chapter 232
+2925., 3719., or 4729. of the Revised Code that involves the 233
+illegal possession, use, sale, administration, or distribution 234
+of or trafficking in a drug of abuse; has not been convicted of, 235
+pleaded guilty to, or adjudicated a delinquent child for 236
+committing a violation of section 2903.13 of the Revised Code 237
+when the victim of the violation is a peace officer, regardless 238
+of whether the applicant was sentenced under division (C)(4) of 239
+that section; and has not been convicted of, pleaded guilty to, 240
+or adjudicated a delinquent child for committing any other 241
+offense that is not previously described in this division that 242
+is a misdemeanor punishable by imprisonment for a term exceeding 243
+one year. 244
+(f) Except as otherwise provided in division (D)(4) or (5) 245
+of this section, the applicant, within three years of the date 246
+of the application, has not been convicted of or pleaded guilty 247
+to a misdemeanor offense of violence other than a misdemeanor 248
+violation of section 2921.33 of the Revised Code or a violation 249
+of section 2903.13 of the Revised Code when the victim of the 250
+violation is a peace officer, or a misdemeanor violation of 251
+section 2923.1211 of the Revised Code; and has not been 252
+adjudicated a delinquent child for committing an act that if 253
+
+Sub. H. B. No. 5 Page 10
+As Passed by the Senate
+committed by an adult would be a misdemeanor offense of violence 254
+other than a misdemeanor violation of section 2921.33 of the 255
+Revised Code or a violation of section 2903.13 of the Revised 256
+Code when the victim of the violation is a peace officer or for 257
+committing an act that if committed by an adult would be a 258
+misdemeanor violation of section 2923.1211 of the Revised Code. 259
+(g) Except as otherwise provided in division (D)(1)(e) of 260
+this section, the applicant, within five years of the date of 261
+the application, has not been convicted of, pleaded guilty to, 262
+or adjudicated a delinquent child for committing two or more 263
+violations of section 2903.13 or 2903.14 of the Revised Code. 264
+(h) Except as otherwise provided in division (D)(4) or (5) 265
+of this section, the applicant, within ten years of the date of 266
+the application, has not been convicted of, pleaded guilty to, 267
+or adjudicated a delinquent child for committing a violation of 268
+section 2921.33 of the Revised Code. 269
+(i) The applicant has not been committed to any mental 270
+institution, is not under adjudication of mental incompetence, 271
+has not been found by a court to be a person with a mental 272
+illness subject to court order, and is not an involuntary 273
+patient other than one who is a patient only for purposes of 274
+observation. As used in this division, "person with a mental 275
+illness subject to court order" and "patient" have the same 276
+meanings as in section 5122.01 of the Revised Code. 277
+(j) The applicant is not currently subject to a civil 278
+protection order, a temporary protection order, or a protection 279
+order issued by a court of another state. 280
+(k) The applicant certifies that the applicant desires a 281
+legal means to carry a concealed handgun for defense of the 282
+
+Sub. H. B. No. 5 Page 11
+As Passed by the Senate
+applicant or a member of the applicant's family while engaged in 283
+lawful activity. 284
+(l) The applicant submits a competency certification of 285
+the type described in division (B)(3) of this section and 286
+submits a certification of the type described in division (B)(4) 287
+of this section regarding the applicant's reading of the 288
+pamphlet prepared by the Ohio peace officer training commission 289
+pursuant to section 109.731 of the Revised Code. 290
+(m) The applicant currently is not subject to a suspension 291
+imposed under division (A)(2) of section 2923.128 of the Revised 292
+Code of a concealed handgun license that previously was issued 293
+to the applicant under this section or section 2923.1213 of the 294
+Revised Code or a similar suspension imposed by another state 295
+regarding a concealed handgun license issued by that state. 296
+(n) If the applicant resides in another state, the 297
+applicant is employed in this state. 298
+(o) The applicant certifies that the applicant is not an 299
+unlawful user of or addicted to any controlled substance as 300
+defined in 21 U.S.C. 802. 301
+(p) If the applicant is not a United States citizen, the 302
+applicant is an alien and has not been admitted to the United 303
+States under a nonimmigrant visa, as defined in the "Immigration 304
+and Nationality Act," 8 U.S.C. 1101(a)(26). 305
+(q) The applicant has not been discharged from the armed 306
+forces of the United States under dishonorable conditions. 307
+(r) The applicant certifies that the applicant has not 308
+renounced the applicant's United States citizenship, if 309
+applicable. 310
+
+Sub. H. B. No. 5 Page 12
+As Passed by the Senate
+(s) The applicant has not been convicted of, pleaded 311
+guilty to, or adjudicated a delinquent child for committing a 312
+violation of section 2919.25 of the Revised Code or a similar 313
+violation in another state. 314
+(2)(a) A concealed handgun license that a sheriff issues 315
+under division (D)(1) of this section shall expire five years 316
+after the date of issuance. 317
+If a sheriff issues a license under this section, the 318
+sheriff shall place on the license a unique combination of 319
+letters and numbers identifying the license in accordance with 320
+the procedure prescribed by the Ohio peace officer training 321
+commission pursuant to section 109.731 of the Revised Code. 322
+(b) If a sheriff denies an application under this section 323
+because the applicant does not satisfy the criteria described in 324
+division (D)(1) of this section, the sheriff shall specify the 325
+grounds for the denial in a written notice to the applicant. The 326
+applicant may appeal the denial pursuant to section 119.12 of 327
+the Revised Code in the county served by the sheriff who denied 328
+the application. If the denial was as a result of the criminal 329
+records check conducted pursuant to section 311.41 of the 330
+Revised Code and if, pursuant to section 2923.127 of the Revised 331
+Code, the applicant challenges the criminal records check 332
+results using the appropriate challenge and review procedure 333
+specified in that section, the time for filing the appeal 334
+pursuant to section 119.12 of the Revised Code and this division 335
+is tolled during the pendency of the request or the challenge 336
+and review. 337
+(c) If the court in an appeal under section 119.12 of the 338
+Revised Code and division (D)(2)(b) of this section enters a 339
+judgment sustaining the sheriff's refusal to grant to the 340
+
+Sub. H. B. No. 5 Page 13
+As Passed by the Senate
+applicant a concealed handgun license, the applicant may file a 341
+new application beginning one year after the judgment is 342
+entered. If the court enters a judgment in favor of the 343
+applicant, that judgment shall not restrict the authority of a 344
+sheriff to suspend or revoke the license pursuant to section 345
+2923.128 or 2923.1213 of the Revised Code or to refuse to renew 346
+the license for any proper cause that may occur after the date 347
+the judgment is entered. In the appeal, the court shall have 348
+full power to dispose of all costs. 349
+(3) If the sheriff with whom an application for a 350
+concealed handgun license was filed under this section becomes 351
+aware that the applicant has been arrested for or otherwise 352
+charged with an offense that would disqualify the applicant from 353
+holding the license, the sheriff shall suspend the processing of 354
+the application until the disposition of the case arising from 355
+the arrest or charge. 356
+(4) If an applicant has been convicted of or pleaded 357
+guilty to an offense identified in division (D)(1)(e), (f), or 358
+(h) of this section or has been adjudicated a delinquent child 359
+for committing an act or violation identified in any of those 360
+divisions, and if a court has ordered the sealing or expungement 361
+of the records of that conviction, guilty plea, or adjudication 362
+pursuant to sections 2151.355 to 2151.358, sections 2953.31 to 363
+2953.35, or section 2953.39 of the Revised Code or the applicant 364
+has been relieved under operation of law or legal process from 365
+the disability imposed pursuant to section 2923.13 2923.14 of 366
+the Revised Code relative to that conviction, guilty plea, or 367
+adjudication, the sheriff with whom the application was 368
+submitted shall not consider the conviction, guilty plea, or 369
+adjudication in making a determination under division (D)(1) or 370
+(F) of this section or, in relation to an application for a 371
+
+Sub. H. B. No. 5 Page 14
+As Passed by the Senate
+concealed handgun license on a temporary emergency basis 372
+submitted under section 2923.1213 of the Revised Code, in making 373
+a determination under division (B)(2) of that section. 374
+(5) If an applicant has been convicted of or pleaded 375
+guilty to a minor misdemeanor offense or has been adjudicated a 376
+delinquent child for committing an act or violation that is a 377
+minor misdemeanor offense, the sheriff with whom the application 378
+was submitted shall not consider the conviction, guilty plea, or 379
+adjudication in making a determination under division (D)(1) or 380
+(F) of this section or, in relation to an application for a 381
+concealed handgun license on a temporary basis submitted under 382
+section 2923.1213 of the Revised Code, in making a determination 383
+under division (B)(2) of that section. 384
+(E) If a concealed handgun license issued under this 385
+section is lost or is destroyed, the licensee may obtain from 386
+the sheriff who issued that license a duplicate license upon the 387
+payment of a fee of fifteen dollars and the submission of an 388
+affidavit attesting to the loss or destruction of the license. 389
+The sheriff, in accordance with the procedures prescribed in 390
+section 109.731 of the Revised Code, shall place on the 391
+replacement license a combination of identifying numbers 392
+different from the combination on the license that is being 393
+replaced. 394
+(F)(1)(a) Except as provided in division (F)(1)(b) of this 395
+section, a licensee who wishes to renew a concealed handgun 396
+license issued under this section may do so at any time before 397
+the expiration date of the license or at any time after the 398
+expiration date of the license by filing with the sheriff of the 399
+county in which the applicant resides or with the sheriff of an 400
+adjacent county, or in the case of an applicant who resides in 401
+
+Sub. H. B. No. 5 Page 15
+As Passed by the Senate
+another state with the sheriff of the county that issued the 402
+applicant's previous concealed handgun license an application 403
+for renewal of the license obtained pursuant to division (D) of 404
+this section, a certification by the applicant that, subsequent 405
+to the issuance of the license, the applicant has reread the 406
+pamphlet prepared by the Ohio peace officer training commission 407
+pursuant to section 109.731 of the Revised Code that reviews 408
+firearms, dispute resolution, and use of deadly force matters, 409
+and a nonrefundable license renewal fee in an amount determined 410
+pursuant to division (F)(4) of this section unless the fee is 411
+waived. 412
+(b) A person on active duty in the armed forces of the 413
+United States or in service with the peace corps, volunteers in 414
+service to America, or the foreign service of the United States 415
+is exempt from the license requirements of this section for the 416
+period of the person's active duty or service and for six months 417
+thereafter, provided the person was a licensee under this 418
+section at the time the person commenced the person's active 419
+duty or service or had obtained a license while on active duty 420
+or service. The spouse or a dependent of any such person on 421
+active duty or in service also is exempt from the license 422
+requirements of this section for the period of the person's 423
+active duty or service and for six months thereafter, provided 424
+the spouse or dependent was a licensee under this section at the 425
+time the person commenced the active duty or service or had 426
+obtained a license while the person was on active duty or 427
+service, and provided further that the person's active duty or 428
+service resulted in the spouse or dependent relocating outside 429
+of this state during the period of the active duty or service. 430
+This division does not prevent such a person or the person's 431
+spouse or dependent from making an application for the renewal 432
+
+Sub. H. B. No. 5 Page 16
+As Passed by the Senate
+of a concealed handgun license during the period of the person's 433
+active duty or service. 434
+(2) A sheriff shall accept a completed renewal 435
+application, the license renewal fee, and the information 436
+specified in division (F)(1) of this section at the times and in 437
+the manners described in division (I) of this section. Upon 438
+receipt of a completed renewal application, of certification 439
+that the applicant has reread the specified pamphlet prepared by 440
+the Ohio peace officer training commission, and of a license 441
+renewal fee unless the fee is waived, a sheriff, in the manner 442
+specified in section 311.41 of the Revised Code shall conduct or 443
+cause to be conducted the criminal records check and the 444
+incompetency records check described in section 311.41 of the 445
+Revised Code. The sheriff shall renew the license if the sheriff 446
+determines that the applicant continues to satisfy the 447
+requirements described in division (D)(1) of this section, 448
+except that the applicant is not required to meet the 449
+requirements of division (D)(1)(l) of this section. A renewed 450
+license shall expire five years after the date of issuance. A 451
+renewed license is subject to division (E) of this section and 452
+sections 2923.126 and 2923.128 of the Revised Code. A sheriff 453
+shall comply with divisions (D)(2) and (3) of this section when 454
+the circumstances described in those divisions apply to a 455
+requested license renewal. If a sheriff denies the renewal of a 456
+concealed handgun license, the applicant may appeal the denial, 457
+or challenge the criminal record check results that were the 458
+basis of the denial if applicable, in the same manner as 459
+specified in division (D)(2)(b) of this section and in section 460
+2923.127 of the Revised Code, regarding the denial of a license 461
+under this section. 462
+(3) A renewal application submitted pursuant to division 463
+
+Sub. H. B. No. 5 Page 17
+As Passed by the Senate
+(F) of this section shall only require the licensee to list on 464
+the application form information and matters occurring since the 465
+date of the licensee's last application for a license pursuant 466
+to division (B) or (F) of this section. A sheriff conducting the 467
+criminal records check and the incompetency records check 468
+described in section 311.41 of the Revised Code shall conduct 469
+the check only from the date of the licensee's last application 470
+for a license pursuant to division (B) or (F) of this section 471
+through the date of the renewal application submitted pursuant 472
+to division (F) of this section. 473
+(4) An applicant for a renewal concealed handgun license 474
+under this section shall submit to the sheriff of the county in 475
+which the applicant resides or to the sheriff of any county 476
+adjacent to the county in which the applicant resides, or in the 477
+case of an applicant who resides in another state to the sheriff 478
+of the county that issued the applicant's previous concealed 479
+handgun license, a nonrefundable license fee as described in 480
+either of the following: 481
+(a) For an applicant who has been a resident of this state 482
+for five or more years, a fee of fifty dollars; 483
+(b) For an applicant who has been a resident of this state 484
+for less than five years or who is not a resident of this state 485
+but who is employed in this state, a fee of fifty dollars plus 486
+the actual cost of having a background check performed by the 487
+federal bureau of investigation. 488
+(5) The concealed handgun license of a licensee who is no 489
+longer a resident of this state or no longer employed in this 490
+state, as applicable, is valid until the date of expiration on 491
+the license, and the licensee is prohibited from renewing the 492
+concealed handgun license. 493
+
+Sub. H. B. No. 5 Page 18
+As Passed by the Senate
+(G)(1) Each course, class, or program described in 494
+division (B)(3)(a), (b), (c), or (e) of this section shall 495
+provide to each person who takes the course, class, or program 496
+the web site address at which the pamphlet prepared by the Ohio 497
+peace officer training commission pursuant to section 109.731 of 498
+the Revised Code that reviews firearms, dispute resolution, and 499
+use of deadly force matters may be found. Each such course, 500
+class, or program described in one of those divisions shall 501
+include at least eight hours of training in the safe handling 502
+and use of a firearm that shall include training, provided as 503
+described in division (G)(3) of this section, on all of the 504
+following: 505
+(a) The ability to name, explain, and demonstrate the 506
+rules for safe handling of a handgun and proper storage 507
+practices for handguns and ammunition; 508
+(b) The ability to demonstrate and explain how to handle 509
+ammunition in a safe manner; 510
+(c) The ability to demonstrate the knowledge, skills, and 511
+attitude necessary to shoot a handgun in a safe manner; 512
+(d) Gun handling training; 513
+(e) A minimum of two hours of in-person training that 514
+consists of range time and live-fire training. 515
+(2) To satisfactorily complete the course, class, or 516
+program described in division (B)(3)(a), (b), (c), or (e) of 517
+this section, the applicant shall pass a competency examination 518
+that shall include both of the following: 519
+(a) A written section, provided as described in division 520
+(G)(3) of this section, on the ability to name and explain the 521
+rules for the safe handling of a handgun and proper storage 522
+
+Sub. H. B. No. 5 Page 19
+As Passed by the Senate
+practices for handguns and ammunition; 523
+(b) An in-person physical demonstration of competence in 524
+the use of a handgun and in the rules for safe handling and 525
+storage of a handgun and a physical demonstration of the 526
+attitude necessary to shoot a handgun in a safe manner. 527
+(3)(a) Except as otherwise provided in this division, the 528
+training specified in division (G)(1)(a) of this section shall 529
+be provided to the person receiving the training in person by an 530
+instructor. If the training specified in division (G)(1)(a) of 531
+this section is provided by a course, class, or program 532
+described in division (B)(3)(a) of this section, or it is 533
+provided by a course, class, or program described in division 534
+(B)(3)(b), (c), or (e) of this section and the instructor is a 535
+qualified instructor certified by a national gun advocacy 536
+organization, the training so specified, other than the training 537
+that requires the person receiving the training to demonstrate 538
+handling abilities, may be provided online or as a combination 539
+of in-person and online training, as long as the online training 540
+includes an interactive component that regularly engages the 541
+person. 542
+(b) Except as otherwise provided in this division, the 543
+written section of the competency examination specified in 544
+division (G)(2)(a) of this section shall be administered to the 545
+person taking the competency examination in person by an 546
+instructor. If the training specified in division (G)(1)(a) of 547
+this section is provided to the person receiving the training by 548
+a course, class, or program described in division (B)(3)(a) of 549
+this section, or it is provided by a course, class, or program 550
+described in division (B)(3)(b), (c), or (e) of this section and 551
+the instructor is a qualified instructor certified by a national 552
+
+Sub. H. B. No. 5 Page 20
+As Passed by the Senate
+gun advocacy organization, the written section of the competency 553
+examination specified in division (G)(2)(a) of this section may 554
+be administered online, as long as the online training includes 555
+an interactive component that regularly engages the person. 556
+(4) The competency certification described in division (B) 557
+(3)(a), (b), (c), or (e) of this section shall be dated and 558
+shall attest that the course, class, or program the applicant 559
+successfully completed met the requirements described in 560
+division (G)(1) of this section and that the applicant passed 561
+the competency examination described in division (G)(2) of this 562
+section. 563
+(H) Upon deciding to issue a concealed handgun license, 564
+deciding to issue a replacement concealed handgun license, or 565
+deciding to renew a concealed handgun license pursuant to this 566
+section, and before actually issuing or renewing the license, 567
+the sheriff shall make available through the law enforcement 568
+automated data system all information contained on the license. 569
+If the license subsequently is suspended under division (A)(1) 570
+or (2) of section 2923.128 of the Revised Code, revoked pursuant 571
+to division (B)(1) of section 2923.128 of the Revised Code, or 572
+lost or destroyed, the sheriff also shall make available through 573
+the law enforcement automated data system a notation of that 574
+fact. The superintendent of the state highway patrol shall 575
+ensure that the law enforcement automated data system is so 576
+configured as to permit the transmission through the system of 577
+the information specified in this division. 578
+(I)(1) A sheriff shall accept a completed application form 579
+or renewal application, and the fee, items, materials, and 580
+information specified in divisions (B)(1) to (5) or division (F) 581
+of this section, whichever is applicable, and shall provide an 582
+
+Sub. H. B. No. 5 Page 21
+As Passed by the Senate
+application form or renewal application to any person during at 583
+least fifteen hours a week and shall provide the web site 584
+address at which a printable version of the application form 585
+that can be downloaded and the pamphlet described in division 586
+(B) of section 109.731 of the Revised Code may be found at any 587
+time, upon request. The sheriff shall post notice of the hours 588
+during which the sheriff is available to accept or provide the 589
+information described in this division. 590
+(2) A sheriff shall transmit a notice to the attorney 591
+general, in a manner determined by the attorney general, every 592
+time a license is issued that waived payment under division (B) 593
+(1)(c) of this section for an applicant who is an active or 594
+reserve member of the armed forces of the United States or has 595
+retired from or was honorably discharged from military service 596
+in the active or reserve armed forces of the United States. The 597
+attorney general shall monitor and inform sheriffs issuing 598
+licenses under this section when the amount of license fee 599
+payments waived and transmitted to the attorney general reach 600
+one million five hundred thousand dollars each year. Once a 601
+sheriff is informed that the payments waived reached one million 602
+five hundred thousand dollars in any year, a sheriff shall no 603
+longer waive payment of a license fee for an applicant who is an 604
+active or reserve member of the armed forces of the United 605
+States or has retired from or was honorably discharged from 606
+military service in the active or reserve armed forces of the 607
+United States for the remainder of that year. 608
+Sec. 2923.13. (A) Unless relieved from disability under 609
+operation of law or legal process, no person shall knowingly 610
+acquire, have, carry, or use any firearm or dangerous ordnance, 611
+if any of the following apply: 612
+
+Sub. H. B. No. 5 Page 22
+As Passed by the Senate
+(1) The person is a fugitive from justice. 613
+(2) The person is under indictment for or has been 614
+convicted of any felony offense of violence or has been 615
+adjudicated a delinquent child for the commission of an offense 616
+that, if committed by an adult, would have been a felony offense 617
+of violence. 618
+(3) The person is under indictment for or has been 619
+convicted of any felony offense involving the illegal 620
+possession, use, sale, administration, distribution, or 621
+trafficking in any drug of abuse or has been adjudicated a 622
+delinquent child for the commission of an offense that, if 623
+committed by an adult, would have been a felony offense 624
+involving the illegal possession, use, sale, administration, 625
+distribution, or trafficking in any drug of abuse. 626
+(4) The person has a drug dependency, is in danger of drug 627
+dependence, or has chronic alcoholism. 628
+(5) The person is under adjudication of mental 629
+incompetence, has been committed to a mental institution, has 630
+been found by a court to be a person with a mental illness 631
+subject to court order, or is an involuntary patient other than 632
+one who is a patient only for purposes of observation. As used 633
+in this division, "person with a mental illness subject to court 634
+order" and "patient" have the same meanings as in section 635
+5122.01 of the Revised Code. 636
+(B)(B)(1) Whoever violates this section is guilty of 637
+having weapons while under disability,. Except as provided in 638
+division (B)(2), (3), (4), or (5) of this section, having 639
+weapons while under disability is a felony of the third degree. 640
+(2) Except as provided in division (B)(3), (4), or (5) of 641
+
+Sub. H. B. No. 5 Page 23
+As Passed by the Senate
+this section, if a conviction or charge is the basis of the 642
+disability under division (A) of this section, and that 643
+conviction or charge is for an offense that is a felony of the 644
+fourth degree or felony of the fifth degree, having weapons 645
+while under disability is the same degree of felony as the 646
+underlying conviction or charge. 647
+(3) Except as provided in division (B)(4) or (5) of this 648
+section, if an offender previously has been convicted of or 649
+pleaded guilty to a violation of this section, having weapons 650
+while under disability is a felony of the third degree and there 651
+is a presumption that a prison term shall be imposed for the 652
+offense. 653
+(4) Except as provided in division (B)(5) of this section, 654
+if an offender previously has been convicted of or pleaded 655
+guilty to two or more violations of this section, having weapons 656
+while under disability is a felony of the second degree and 657
+there is a presumption that a prison term shall be imposed for 658
+the offense. 659
+(5) If a conviction or charge is the basis of the 660
+disability under division (A)(2) of this section, and that 661
+conviction or charge is for an offense that is a felony of the 662
+first degree or a felony of the second degree, regardless of 663
+whether the offender has previously been convicted of or pleaded 664
+guilty to a violation of this section, having weapons while 665
+under disability is a felony of the second degree and there is a 666
+presumption that a prison term shall be imposed for the offense. 667
+(C) For the purposes of this section, "under operation of 668
+law or legal process" shall not itself include mere completion, 669
+termination, or expiration of a sentence imposed as a result of 670
+a criminal conviction. 671
+
+Sub. H. B. No. 5 Page 24
+As Passed by the Senate
+Sec. 2923.14. (A)(1) (A)(1)(a) Except as otherwise 672
+provided in division (A)(2) of this section, any of the 673
+following persons who are prohibited from carrying firearms, 674
+openly or concealed, may apply to the court of common pleas 675
+specified in division (A)(1)(b) of this section for relief from 676
+such prohibition: 677
+(i) Any person who is prohibited from acquiring, having, 678
+carrying, or using firearms may apply to the court of common 679
+pleas in the county in which the person resides for relief from 680
+such prohibition under section 2923.13 of the Revised Code; 681
+(ii) Any person who is prohibited from obtaining a 682
+concealed handgun license or a concealed handgun license on a 683
+temporary emergency basis under division (D)(1)(e), (f), or (h) 684
+of section 2923.125 of the Revised Code; 685
+(iii) Any person who is prohibited from carrying a 686
+concealed handgun as a qualifying adult under division (D)(1) 687
+(e), (f), or (h) of section 2923.125 of the Revised Code. 688
+(b) An application for relief from the prohibition shall 689
+be filed in the court of common pleas of the county in which the 690
+person resides or, if the person is not a resident of this state 691
+and the prohibition is based on an indictment, a conviction of 692
+or plea of guilty to an offense, or a delinquent child 693
+adjudication, in the county in which the indictment was entered 694
+or in which the conviction, guilty plea, or adjudication 695
+occurred. 696
+(2) Division (A)(1) of this section does not apply to a 697
+person who has been convicted of or pleaded guilty to a 698
+violation of section 2923.132 of the Revised Code or to a person 699
+who, two or more times, has been convicted of or pleaded guilty 700
+
+Sub. H. B. No. 5 Page 25
+As Passed by the Senate
+to a felony and a specification of the type described in section 701
+2941.141, 2941.144, 2941.145, 2941.146, 2941.1412, or 2941.1424 702
+of the Revised Code. 703
+(B) The application shall recite the following: 704
+(1) All indictments, convictions or guilty pleas, or 705
+adjudications upon which the applicant's disability is based, 706
+the sentence imposed and served, and any release granted under a 707
+community control sanction, post-release control sanction, or 708
+parole, any partial or conditional pardon granted, or other 709
+disposition of each case, or, if the disability is based upon a 710
+factor other than an indictment, a conviction or guilty plea, or 711
+an adjudication, the factor upon which the disability is based 712
+and all details related to that factor; 713
+(2) Facts showing the applicant to be a fit subject for 714
+relief under this section. 715
+(C) A copy of the application shall be served on the 716
+county prosecutor. The county prosecutor shall cause the matter 717
+to be investigated and shall raise before the court any 718
+objections to granting relief that the investigation reveals. 719
+(D) Upon hearing, the court may grant the applicant relief 720
+pursuant to this section, if all of the following apply: 721
+(1) One of the following applies: 722
+(a) If the disability is based upon an indictment, a 723
+conviction or guilty plea, or an adjudication, the applicant has 724
+been fully discharged from imprisonment, community control, 725
+post-release control, and parole, or, if the applicant is under 726
+indictment, has been released on bail or recognizance. 727
+(b) If the disability is based upon a factor other than an 728
+
+Sub. H. B. No. 5 Page 26
+As Passed by the Senate
+indictment, a conviction or guilty plea, or an adjudication, 729
+that factor no longer is applicable to the applicant. 730
+(2) The applicant has led a law-abiding life since 731
+discharge or release, and appears likely to continue to do so. 732
+(3) The applicant is not otherwise prohibited by law from 733
+acquiring, having, or using firearms. 734
+(E) Costs of the proceeding shall be charged as in other 735
+civil cases, and taxed to the applicant. 736
+(F) Relief from disability granted pursuant to this 737
+section restores the applicant to all civil firearm rights to 738
+the full extent enjoyed by any citizen, and is subject to the 739
+following conditions: 740
+(1) Applies only with respect to indictments, convictions 741
+or guilty pleas, or adjudications, or to the other factor, 742
+recited in the application as the basis for the applicant's 743
+disability; 744
+(2) Applies only with respect to firearms lawfully 745
+acquired, possessed, carried, or used by the applicant; 746
+(3) May be revoked by the court at any time for good cause 747
+shown and upon notice to the applicant; 748
+(4) Is automatically void upon commission by the applicant 749
+of any offense set forth in division (A)(2) or (3) of section 750
+2923.13 of the Revised Code, or upon the applicant's becoming 751
+one of the class of persons named in division (A)(1), (4), or 752
+(5) of that section. 753
+(G) As used in this section: 754
+(1) "Community control sanction" has the same meaning as 755
+
+Sub. H. B. No. 5 Page 27
+As Passed by the Senate
+in section 2929.01 of the Revised Code. 756
+(2) "Post-release control" and "post-release control 757
+sanction" have the same meanings as in section 2967.01 of the 758
+Revised Code. 759
+(3) "Qualifying adult" has the same meaning as in section 760
+2923.111 of the Revised Code. 761
+Section 2. That existing sections 2923.125, 2923.13, and 762
+2923.14 of the Revised Code are hereby repealed. 763
+Section 3. That section 2923.11 of the Revised Code, as 764
+amended by S.B. 278 of the 136th General Assembly, contingently 765
+be amended to read as follows: 766
+Sec. 2923.11. As used in sections 2923.11 to 2923.25 of 767
+the Revised Code: 768
+(A) "Deadly weapon" means any instrument, device, or thing 769
+capable of inflicting death, and designed or specially adapted 770
+for use as a weapon, or possessed, carried, or used as a weapon. 771
+(B)(1) "Firearm" means any deadly weapon capable of 772
+expelling or propelling one or more projectiles by the action of 773
+an explosive or combustible propellant. "Firearm" includes an 774
+unloaded firearm, and any firearm that is inoperable but that 775
+can readily be rendered operable. 776
+(2) When determining whether a firearm is capable of 777
+expelling or propelling one or more projectiles by the action of 778
+an explosive or combustible propellant, the trier of fact may 779
+rely upon circumstantial evidence, including, but not limited 780
+to, the representations and actions of the individual exercising 781
+control over the firearm. 782
+(C) "Handgun" means any of the following: 783
+
+Sub. H. B. No. 5 Page 28
+As Passed by the Senate
+(1) Any firearm that has a short stock and is designed to 784
+be held and fired by the use of a single hand; 785
+(2) Any combination of parts from which a firearm of a 786
+type described in division (C)(1) of this section can be 787
+assembled. 788
+(D) "Semi-automatic firearm" means any firearm designed or 789
+specially adapted to fire a single cartridge and automatically 790
+chamber a succeeding cartridge ready to fire, with a single 791
+function of the trigger. 792
+(E) "Automatic firearm" means any firearm designed or 793
+specially adapted to fire a succession of cartridges with a 794
+single function of the trigger. 795
+(F) "Zip-gun" means any of the following: 796
+(1) Any firearm of crude and extemporized manufacture; 797
+(2) Any device, including without limitation a starter's 798
+pistol, that is not designed as a firearm, but that is specially 799
+adapted for use as a firearm; 800
+(3) Any industrial tool, signaling device, or safety 801
+device, that is not designed as a firearm, but that as designed 802
+is capable of use as such, when possessed, carried, or used as a 803
+firearm. 804
+(G) "Explosive device" means any device designed or 805
+specially adapted to cause physical harm to persons or property 806
+by means of an explosion, and consisting of an explosive 807
+substance or agency and a means to detonate it. "Explosive 808
+device" includes without limitation any bomb, any explosive 809
+demolition device, any blasting cap or detonator containing an 810
+explosive charge, and any pressure vessel that has been 811
+
+Sub. H. B. No. 5 Page 29
+As Passed by the Senate
+knowingly tampered with or arranged so as to explode. 812
+(H) "Incendiary device" means any firebomb, and any device 813
+designed or specially adapted to cause physical harm to persons 814
+or property by means of fire, and consisting of an incendiary 815
+substance or agency and a means to ignite it. 816
+(I) "Ballistic knife" means a knife with a detachable 817
+blade that is propelled by a spring-operated mechanism. 818
+(J) "Dangerous ordnance" means any of the following, 819
+except as provided in division (L)(K) of this section: 820
+(1) Any automatic firearm, zip-gun, or ballistic knife; 821
+(2) Any explosive device or incendiary device; 822
+(3) Nitroglycerin, nitrocellulose, nitrostarch, PETN, 823
+cyclonite, TNT, picric acid, and other high explosives; amatol, 824
+tritonal, tetrytol, pentolite, pecretol, cyclotol, and other 825
+high explosive compositions; plastic explosives; dynamite, 826
+blasting gelatin, gelatin dynamite, sensitized ammonium nitrate, 827
+liquid-oxygen blasting explosives, blasting powder, and other 828
+blasting agents; and any other explosive substance having 829
+sufficient brisance or power to be particularly suitable for use 830
+as a military explosive, or for use in mining, quarrying, 831
+excavating, or demolitions; 832
+(4) Any firearm, rocket launcher, mortar, artillery piece, 833
+grenade, mine, bomb, torpedo, or similar weapon, designed and 834
+manufactured for military purposes, and the ammunition for that 835
+weapon; 836
+(5) Any combination of parts that is intended by the owner 837
+for use in converting any firearm or other device into a 838
+dangerous ordnance. 839
+
+Sub. H. B. No. 5 Page 30
+As Passed by the Senate
+(K) "Dangerous ordnance" does not include any of the 840
+following: 841
+(1) Any firearm, including a military weapon and the 842
+ammunition for that weapon, and regardless of its actual age, 843
+that employs a percussion cap or other obsolete ignition system, 844
+or that is designed and safe for use only with black powder; 845
+(2) Any pistol, rifle, or shotgun, designed or suitable 846
+for sporting purposes, including a military weapon as issued or 847
+as modified, and the ammunition for that weapon, unless the 848
+firearm is an automatic firearm; 849
+(3) Any cannon or other artillery piece that, regardless 850
+of its actual age, is of a type in accepted use prior to 1887, 851
+has no mechanical, hydraulic, pneumatic, or other system for 852
+absorbing recoil and returning the tube into battery without 853
+displacing the carriage, and is designed and safe for use only 854
+with black powder; 855
+(4) Black powder, priming quills, and percussion caps 856
+possessed and lawfully used to fire a cannon of a type defined 857
+in division (K)(3) of this section during displays, 858
+celebrations, organized matches or shoots, and target practice, 859
+and smokeless and black powder, primers, and percussion caps 860
+possessed and lawfully used as a propellant or ignition device 861
+in small-arms or small-arms ammunition; 862
+(5) Dangerous ordnance that is inoperable or inert and 863
+cannot readily be rendered operable or activated, and that is 864
+kept as a trophy, souvenir, curio, or museum piece; 865
+(6) Any device that is expressly excepted from the 866
+definition of a destructive device pursuant to the "Gun Control 867
+Act of 1968," 82 Stat. 1213, 18 U.S.C. 921(a)(4), as amended, 868
+
+Sub. H. B. No. 5 Page 31
+As Passed by the Senate
+and regulations issued under that act; 869
+(7) Any firearm with an overall length of at least twenty- 870
+six inches that is approved for sale by the federal bureau of 871
+alcohol, tobacco, firearms, and explosives under the "Gun 872
+Control Act of 1968," 82 Stat. 1213, 18 U.S.C. 921(a)(3), but 873
+that is found by the bureau not to be regulated under the 874
+"National Firearms Act," 68A Stat. 725 (1934), 26 U.S.C. 875
+5845(a). 876
+(L) "Explosive" means any chemical compound, mixture, or 877
+device, the primary or common purpose of which is to function by 878
+explosion. "Explosive" includes all materials that have been 879
+classified as division 1.1, division 1.2, division 1.3, or 880
+division 1.4 explosives by the United States department of 881
+transportation in its regulations and includes, but is not 882
+limited to, dynamite, black powder, pellet powders, initiating 883
+explosives, blasting caps, electric blasting caps, safety fuses, 884
+fuse igniters, squibs, cordeau detonant fuses, instantaneous 885
+fuses, and igniter cords and igniters. "Explosive" does not 886
+include "fireworks," as defined in section 3743.01 of the 887
+Revised Code, or any substance or material otherwise meeting the 888
+definition of explosive set forth in this section that is 889
+manufactured, sold, possessed, transported, stored, or used in 890
+any activity described in section 3743.80 of the Revised Code, 891
+provided the activity is conducted in accordance with all 892
+applicable laws, rules, and regulations, including, but not 893
+limited to, the provisions of section 3743.80 of the Revised 894
+Code and the rules of the fire marshal adopted pursuant to 895
+section 3737.82 of the Revised Code. 896
+(M)(1) "Concealed weapons license" or "license to carry a 897
+concealed weapon" means, subject to division (M)(2) of this 898
+
+Sub. H. B. No. 5 Page 32
+As Passed by the Senate
+section, any of the following: 899
+(a) A license or temporary emergency license issued on or 900
+after the effective date of this amendment under section 901
+2923.125 or 2923.1213 of the Revised Code or that authorizes the 902
+person to whom it is issued to carry a concealed deadly weapon 903
+other than an exclusive deadly weapon; 904
+(b) A license or temporary emergency license to carry a 905
+concealed weapon issued prior to the effective date of this 906
+amendment under section 2923.125 or 2923.1213 of the Revised 907
+Code as those sections existed prior to that date that, when 908
+issued, authorized the person to whom it was issued to carry a 909
+concealed handgun and that, on and after the effective date of 910
+this amendment, authorizes the person to whom it was issued to 911
+carry a concealed deadly weapon other than an exclusive deadly 912
+weapon; 913
+(c) A license issued by another state with which the 914
+attorney general has entered into a reciprocity agreement under 915
+section 109.69 of the Revised Code that authorizes the person to 916
+whom it is issued to carry a concealed handgun, concealed 917
+firearm, or concealed deadly weapon. 918
+(2) A reference in any provision of the Revised Code to a 919
+concealed weapons license issued under section 2923.125 of the 920
+Revised Code or a license to carry a concealed weapon issued 921
+under section 2923.125 of the Revised Code means only a license 922
+of the type that is specified in that section or a license of 923
+the type described in division (M)(1)(b) of this section issued 924
+under section 2923.125 of the Revised Code as it existed prior 925
+to the effective date of this amendment. 926
+A reference in any provision of the Revised Code to a 927
+
+Sub. H. B. No. 5 Page 33
+As Passed by the Senate
+concealed weapons license issued under section 2923.1213 of the 928
+Revised Code, a license to carry a concealed weapon issued under 929
+section 2923.1213 of the Revised Code, or a license to carry a 930
+concealed weapon on a temporary emergency basis means only a 931
+license of the type that is specified in that section or a 932
+license of the type described in division (M)(1)(b) of this 933
+section issued under section 2923.1213 of the Revised Code as it 934
+existed prior to the effective date of this amendment. 935
+A reference in any provision of the Revised Code to a 936
+license issued by another state that authorizes the carrying of 937
+concealed handguns, firearms, or deadly weapons means only a 938
+license issued by another state with which the attorney general 939
+has entered into a reciprocity agreement under section 109.69 of 940
+the Revised Code. 941
+(N) "Valid concealed weapons license" or "valid license to 942
+carry a concealed weapon" means any of the following: 943
+(1) A concealed weapons license of the type described in 944
+division (M)(1)(a) or (c) of this section that is currently 945
+valid, that is not under a suspension under division (A)(1) of 946
+section 2923.128 of the Revised Code, under section 2923.1213 of 947
+the Revised Code, or under a suspension provision of the state 948
+other than this state in which the license was issued, and that 949
+has not been revoked under division (B)(1) of section 2923.128 950
+of the Revised Code, under section 2923.1213 of the Revised 951
+Code, or under a revocation provision of the state other than 952
+this state in which the license was issued; 953
+(2) A concealed weapons license of the type described in 954
+division (M)(1)(b) of this section that is currently valid, that 955
+is not under a suspension of any type described in division (N) 956
+(1) of this section, and that has not been revoked in any manner 957
+
+Sub. H. B. No. 5 Page 34
+As Passed by the Senate
+described in division (N)(1) of this section. 958
+(O) "Misdemeanor punishable by imprisonment for a term 959
+exceeding one year" does not include any of the following: 960
+(1) Any federal or state offense pertaining to antitrust 961
+violations, unfair trade practices, restraints of trade, or 962
+other similar offenses relating to the regulation of business 963
+practices; 964
+(2) Any misdemeanor offense punishable by a term of 965
+imprisonment of two years or less. 966
+(P) "Alien registration number" means the number issued by 967
+the United States citizenship and immigration services agency 968
+that is located on the alien's permanent resident card and may 969
+also be commonly referred to as the "USCIS number" or the "alien 970
+number." 971
+(Q) "Active duty" has the same meaning as defined in 10 972
+U.S.C. 101. 973
+Section 4. That existing section 2923.11 of the Revised 974
+Code, as amended by S.B. 278 of the 136th General Assembly, 975
+contingently is repealed. 976
+Section 5. The amendments by this act to section 2923.11 977
+of the Revised Code, as amended by S.B. 278 of the 136th General 978
+Assembly, are contingent on S.B. 278 of the 136th General 979
+Assembly becoming law. If the contingency contemplated by this 980
+act occurs, the sections take effect on the effective date of 981
+S.B. 278 of the 136th General Assembly or on the earliest date 982
+permitted by law, whichever is later. 983

@@ -1,8 +1,53 @@
-Title: None
+Title: 
 Official Title: 
 Source: versions - As Introduced
-Media Type: text/html
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
 
-As Introduced 136th General Assembly Regular Session	S. B. No. 321 2025-2026 Senator Schaffer To enact sections 5119.081 and 5123.131 of the Revised Code regarding the carrying of firearms by certain special police officers. BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO: Section 1. That sections 5119.081 and 5123.131 of the Revised Code be enacted to read as follows: Sec. 5119.081. (A) As used in this section: (1) "Deadly weapon" and "firearm" have the same meanings as in section 2923.11 of the Revised Code. (2) "Special police officer" means a special police officer designated under section 5119.08 of the Revised Code. (B) The director of behavioral health shall not prohibit a special police officer, while on duty on the premises of an institution under the jurisdiction of the department of behavioral health, from carrying or possessing a deadly weapon, including a firearm, in any of the following circumstances: (1) When escorting a patient outside of the institution; (2) When operating one or more of the institution's metal detectors; (3) When patrolling the institution's grounds. Sec. 5123.131. (A) As used in this section: (1) "Deadly weapon" and "firearm" have the same meanings as in section 2923.11 of the Revised Code. (2) "Special police officer" means a special police officer designated under section 5123.13 of the Revised Code. (B) The director of developmental disabilities shall not prohibit a special police officer, while on duty on the premises of an institution under the jurisdiction of the department of developmental disabilities, from carrying or possessing a deadly weapon, including a firearm, in any of the following circumstances: (1) When escorting a resident outside of the institution; (2) When operating one or more of the institution's metal detectors; (3) When patrolling the institution's grounds.
+As Introduced
+136th General Assembly
+Regular Session S. B. No. 321
+2025-2026
+Senator Schaffer
+To enact sections 5119.081 and 5123.131 of the 1
+Revised Code regarding the carrying of firearms 2
+by certain special police officers. 3
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO:
+Section 1. That sections 5119.081 and 5123.131 of the 4
+Revised Code be enacted to read as follows: 5
+Sec. 5119.081. (A) As used in this section : 6
+(1) "Deadly weapon" and "firearm" have the same meanings 7
+as in section 2923.11 of the Revised Code. 8
+(2) "Special police officer" means a special police 9
+officer designated under section 5119.08 of the Revised Code. 10
+(B) The director of behavioral health shall not prohibit a 11
+special police officer, while on duty on the premises of an 12
+institution under the jurisdiction of the department of 13
+behavioral health, from carrying or possessing a deadly weapon, 14
+including a firearm, in any of the following circumstances: 15
+(1) When escorting a patient outside of the institution; 16
+(2) When operating one or more of the institution's metal 17
+detectors; 18
+
+S. B. No. 321 Page 2
+As Introduced
+(3) When patrolling the institution's grounds. 19
+Sec. 5123.131. (A) As used in this section : 20
+(1) "Deadly weapon" and "firearm" have the same meanings 21
+as in section 2923.11 of the Revised Code. 22
+(2) "Special police officer" means a special police 23
+officer designated under section 5123.13 of the Revised Code. 24
+(B) The director of developmental disabilities shall not 25
+prohibit a special police officer, while on duty on the premises 26
+of an institution under the jurisdiction of the department of 27
+developmental disabilities, from carrying or possessing a deadly 28
+weapon, including a firearm, in any of the following 29
+circumstances: 30
+(1) When escorting a resident outside of the institution; 31
+(2) When operating one or more of the institution's metal 32
+detectors; 33
+(3) When patrolling the institution's grounds. 34

@@ -1,10 +1,249 @@
-Title: hb654_04_PS
+Title: 
 Official Title: 
 Source: versions - As Passed by the Senate
-Media Type: text/html
-Extracted With: BeautifulSoup html.parser
-Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
 
-hb654_04_PS As Passed by the Senate 136th General Assembly Regular Session	Sub. H. B. No. 654 2025-2026 Representatives Deeter, Manning Cosponsors: Representatives Abrams, Thomas, C., Willis, Brennan, Click, Craig, Dovilla, Ghanbari, Hiner, John, Johnson, Mathews, A., Mathews, T., Miller, J., Miller, K., Miller, M., Newman, Plummer, Richardson, Robb Blasdel, Salvo, Santucci, Sigrist, Stephens, Upchurch, White, A., Williams, Workman, Young Senators Antonio, Cirino, Craig, DeMora, Gavarone, Hicks-Hudson, Ingram, Johnson, O'Brien, Patton, Reineke, Schaffer, Timken, Weinstein To amend sections 2901.13 and 2927.01 of the Revised Code to enact Amanda Dean's Law to increase the penalties for abuse of a corpse. BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO: Section 1. That sections 2901.13 and 2927.01 of the Revised Code be amended to read as follows: Sec. 2901.13. (A)(1) Except as provided in division (A)(2), (3), (4), (5), or (6) of this section or as otherwise provided in this section, a prosecution shall be barred unless it is commenced within the following periods after an offense is committed: (a) For a felony, six years; (b) For a misdemeanor other than a minor misdemeanor, two years; (c) For a minor misdemeanor, six months. (2) There is no period of limitation for the prosecution of a violation of section 2903.01 or 2903.02 of the Revised Code or for the prosecution of a conspiracy to commit, attempt to commit, or complicity in committing a violation of section 2903.01 or 2903.02 of the Revised Code. (3) Except as otherwise provided in divisions (B) to (J) of this section, a prosecution of any of the following offenses shall be barred unless it is commenced within twenty years after the offense is committed: (a) A violation of section 2903.03, 2903.04, 2905.01, 2905.32, 2907.04, 2907.05, 2907.21, 2909.02, 2909.22, 2909.23, 2909.24, 2909.26, 2909.27, 2909.28, 2909.29, 2911.01, 2911.02, 2911.11, 2911.12, or 2917.02, or 2927.01 of the Revised Code, a violation of section 2903.11 or 2903.12 of the Revised Code if the victim is a peace officer, a violation of section 2903.13 of the Revised Code that is a felony, or a violation of former section 2907.12 of the Revised Code; (b) A conspiracy to commit, attempt to commit, or complicity in committing a violation set forth in division (A)(3)(a) of this section. (4) Except as otherwise provided in divisions (D) to (L) of this section, a prosecution of a violation of section 2907.02 or 2907.03 of the Revised Code or a conspiracy to commit, attempt to commit, or complicity in committing a violation of either section shall be barred unless it is commenced within twenty-five years after the offense is committed. (5)(a) Except as otherwise provided in divisions (A)(5)(b) and (E) to (I) of this section, a prosecution of a violation of section 2907.13 of the Revised Code shall be barred unless it is commenced within five years after the offense is committed. (b) Prosecution that would otherwise be barred under division (A)(5)(a) of this section may be commenced within five years after the date of the discovery of the offense by either an aggrieved person or the aggrieved person's legal representative who is not a party to the offense. (c) As used in division (B)(5)(b)(A)(5)(b) of this section, "aggrieved person" includes any of the following individuals with regard to a violation of section 2907.13 of the Revised Code: (i) A patient who was the victim of the violation; (ii) The spouse or surviving spouse of a patient who was the victim of the violation; (iii) Any child born as a result of the violation. (6) A prosecution for a violation of division (A)(1) or (4) of section 2151.421 of the Revised Code, which is a misdemeanor of the fourth degree, or a misdemeanor of the first degree under circumstances specified in section 2151.99 of the Revised Code, is barred unless it is commenced within four years after the violation is committed. (B)(1) Except as otherwise provided in division (B)(2) of this section, if the period of limitation provided in division (A)(1) or (3) of this section has expired, prosecution shall be commenced for an offense of which an element is fraud or breach of a fiduciary duty, within one year after discovery of the offense either by an aggrieved person, or by the aggrieved person's legal representative who is not a party to the offense. (2) If the period of limitation provided in division (A)(1) or (3) of this section has expired, prosecution for a violation of section 2913.49 of the Revised Code shall be commenced within five years after discovery of the offense either by an aggrieved person or the aggrieved person's legal representative who is not a party to the offense. (C)(1) If the period of limitation provided in division (A)(1) or (3) of this section has expired, prosecution shall be commenced for the following offenses during the following specified periods of time: (a) For an offense involving misconduct in office by a public servant, at any time while the accused remains a public servant, or within two years thereafter; (b) For an offense by a person who is not a public servant but whose offense is directly related to the misconduct in office of a public servant, at any time while that public servant remains a public servant, or within two years thereafter. (2) As used in this division: (a) An "offense is directly related to the misconduct in office of a public servant" includes, but is not limited to, a violation of section 101.71, 101.91, 121.61 or 2921.13, division (F) or (H) of section 102.03, division (A) of section 2921.02, division (A) or (B) of section 2921.43, or division (F) or (G) of section 3517.13 of the Revised Code, that is directly related to an offense involving misconduct in office of a public servant. (b) "Public servant" has the same meaning as in section 2921.01 of the Revised Code. (D)(1) If a DNA record made in connection with the criminal investigation of the commission of a violation of section 2907.02 or 2907.03 of the Revised Code is determined to match another DNA record that is of an identifiable person and if the time of the determination is later than twenty-five years after the offense is committed, prosecution of that person for a violation of the section may be commenced within five years after the determination is complete. (2) If a DNA record made in connection with the criminal investigation of the commission of a violation of section 2907.02 or 2907.03 of the Revised Code is determined to match another DNA record that is of an identifiable person and if the time of the determination is within twenty-five years after the offense is committed, prosecution of that person for a violation of the section may be commenced within the longer of twenty-five years after the offense is committed or five years after the determination is complete. (3) As used in this division, "DNA record" has the same meaning as in section 109.573 of the Revised Code. (E) An offense is committed when every element of the offense occurs. In the case of an offense of which an element is a continuing course of conduct, the period of limitation does not begin to run until such course of conduct or the accused's accountability for it terminates, whichever occurs first. (F) A prosecution is commenced on the date an indictment is returned or an information filed, or on the date a lawful arrest without a warrant is made, or on the date a warrant, summons, citation, or other process is issued, whichever occurs first. A prosecution is not commenced by the return of an indictment or the filing of an information unless reasonable diligence is exercised to issue and execute process on the same. A prosecution is not commenced upon issuance of a warrant, summons, citation, or other process, unless reasonable diligence is exercised to execute the same. (G) The period of limitation shall not run during any time when the corpus delicti remains undiscovered. (H) The period of limitation shall not run during any time when the accused purposely avoids prosecution. Proof that the accused departed this state or concealed the accused's identity or whereabouts is prima-facie evidence of the accused's purpose to avoid prosecution. (I) The period of limitation shall not run during any time a prosecution against the accused based on the same conduct is pending in this state, even though the indictment, information, or process that commenced the prosecution is quashed or the proceedings on the indictment, information, or process are set aside or reversed on appeal. (J) The period of limitation for a violation of any provision of Title XXIX of the Revised Code that involves a physical or mental wound, injury, disability, or condition of a nature that reasonably indicates abuse or neglect of a child under eighteen years of age or of a child with a developmental disability or physical impairment under twenty-one years of age shall not begin to run until either of the following occurs: (1) The victim of the offense reaches the age of majority. (2) A public children services agency, or a municipal or county peace officer that is not the parent or guardian of the child, in the county in which the child resides or in which the abuse or neglect is occurring or has occurred has been notified that abuse or neglect is known, suspected, or believed to have occurred. (K) As used in this section, "peace officer" has the same meaning as in section 2935.01 of the Revised Code. (L)(1) The amendments to divisions (A) and (D) of this section that took effect on July 16, 2015, apply to a violation of section 2907.02 or 2907.03 of the Revised Code committed on and after July 16, 2015, and apply to a violation of either of those sections committed prior to July 16, 2015, if prosecution for that violation was not barred under this section as it existed on the day prior to July 16, 2015. (2) The amendment to division (A)(2) of this section that takes effect on April 4, 2023, applies to a conspiracy to commit, attempt to commit, or complicity in committing a violation of section 2903.01 or 2903.02 of the Revised Code if the conspiracy, attempt, or complicity is committed on or after April 4, 2023, and applies to a conspiracy to commit, attempt to commit, or complicity in committing a violation of either of those sections if the conspiracy, attempt, or complicity was committed prior to April 4, 2023, and prosecution for that conspiracy, attempt, or complicity was not barred under this section as it existed on the day prior to April 4, 2023. Sec. 2927.01. (A) No person, except as authorized by law, shall treat a human corpse in a way that the person knows would outrage reasonable family sensibilitiespurposely do the following: (1) Abuse a corpse; (2) Disinter, remove, or carry away a corpse. (B) No person, except as authorized by law, shall treat a human corpse in a way that would outrage reasonable community sensibilitiespurposely do the following: (1) Engage in sexual activity with or involving a corpse; (2) Except as otherwise provided by law, dismember, mutilate, cut, or strike a corpse. (C) Whoever violates division (A) of this section is guilty of abuse of a corpse, a misdemeanor of the second degreefelony of the fifth degree. Whoever violates division (B) of this section is guilty of gross abuse of a corpse, a felony of the fifth third degree. (D) As used in this section, "abuse a corpse" includes treatment of a corpse by any person in a manner not recognized by generally accepted standards of the community or treatment of a corpse by a professional person in a manner not generally accepted as suitable practice by other members of the profession, as defined by rules applicable to the profession. Section 2. That existing sections 2901.13 and 2927.01 of the Revised Code are hereby repealed. Section 3. This act shall be known as Amanda Dean's Law.
+As Passed by the Senate
+136th General Assembly
+Regular Session Sub. H. B. No. 654
+2025-2026
+Representatives Deeter, Manning
+Cosponsors: Representatives Abrams, Thomas, C., Willis, Brennan, Click, Craig,
+Dovilla, Ghanbari, Hiner, John, Johnson, Mathews, A., Mathews, T., Miller, J.,
+Miller, K., Miller, M., Newman, Plummer, Richardson, Robb Blasdel, Salvo,
+Santucci, Sigrist, Stephens, Upchurch, White, A., Williams, Workman, Young
+Senators Antonio, Cirino, Craig, DeMora, Gavarone, Hicks-Hudson, Ingram,
+Johnson, O'Brien, Patton, Reineke, Schaffer, Timken, Weinstein
+To amend sections 2901.13 and 2927.01 of the 1
+Revised Code to enact Amanda Dean's Law to 2
+increase the penalties for abuse of a corpse. 3
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO:
+Section 1. That sections 2901.13 and 2927.01 of the 4
+Revised Code be amended to read as follows: 5
+Sec. 2901.13. (A)(1) Except as provided in division (A) 6
+(2), (3), (4), (5), or (6) of this section or as otherwise 7
+provided in this section, a prosecution shall be barred unless 8
+it is commenced within the following periods after an offense is 9
+committed: 10
+(a) For a felony, six years; 11
+(b) For a misdemeanor other than a minor misdemeanor, two 12
+years; 13
+(c) For a minor misdemeanor, six months. 14
+
+Sub. H. B. No. 654 Page 2
+As Passed by the Senate
+(2) There is no period of limitation for the prosecution 15
+of a violation of section 2903.01 or 2903.02 of the Revised Code 16
+or for the prosecution of a conspiracy to commit, attempt to 17
+commit, or complicity in committing a violation of section 18
+2903.01 or 2903.02 of the Revised Code. 19
+(3) Except as otherwise provided in divisions (B) to (J) 20
+of this section, a prosecution of any of the following offenses 21
+shall be barred unless it is commenced within twenty years after 22
+the offense is committed: 23
+(a) A violation of section 2903.03, 2903.04, 2905.01, 24
+2905.32, 2907.04, 2907.05, 2907.21, 2909.02, 2909.22, 2909.23, 25
+2909.24, 2909.26, 2909.27, 2909.28, 2909.29, 2911.01, 2911.02, 26
+2911.11, 2911.12, or 2917.02, or 2927.01 of the Revised Code, a 27
+violation of section 2903.11 or 2903.12 of the Revised Code if 28
+the victim is a peace officer, a violation of section 2903.13 of 29
+the Revised Code that is a felony, or a violation of former 30
+section 2907.12 of the Revised Code; 31
+(b) A conspiracy to commit, attempt to commit, or 32
+complicity in committing a violation set forth in division (A) 33
+(3)(a) of this section. 34
+(4) Except as otherwise provided in divisions (D) to (L) 35
+of this section, a prosecution of a violation of section 2907.02 36
+or 2907.03 of the Revised Code or a conspiracy to commit, 37
+attempt to commit, or complicity in committing a violation of 38
+either section shall be barred unless it is commenced within 39
+twenty-five years after the offense is committed. 40
+(5)(a) Except as otherwise provided in divisions (A)(5)(b) 41
+and (E) to (I) of this section, a prosecution of a violation of 42
+section 2907.13 of the Revised Code shall be barred unless it is 43
+
+Sub. H. B. No. 654 Page 3
+As Passed by the Senate
+commenced within five years after the offense is committed. 44
+(b) Prosecution that would otherwise be barred under 45
+division (A)(5)(a) of this section may be commenced within five 46
+years after the date of the discovery of the offense by either 47
+an aggrieved person or the aggrieved person's legal 48
+representative who is not a party to the offense. 49
+(c) As used in division (B)(5)(b)(A)(5)(b) of this 50
+section, "aggrieved person" includes any of the following 51
+individuals with regard to a violation of section 2907.13 of the 52
+Revised Code: 53
+(i) A patient who was the victim of the violation; 54
+(ii) The spouse or surviving spouse of a patient who was 55
+the victim of the violation; 56
+(iii) Any child born as a result of the violation. 57
+(6) A prosecution for a violation of division (A)(1) or 58
+(4) of section 2151.421 of the Revised Code, which is a 59
+misdemeanor of the fourth degree, or a misdemeanor of the first 60
+degree under circumstances specified in section 2151.99 of the 61
+Revised Code, is barred unless it is commenced within four years 62
+after the violation is committed. 63
+(B)(1) Except as otherwise provided in division (B)(2) of 64
+this section, if the period of limitation provided in division 65
+(A)(1) or (3) of this section has expired, prosecution shall be 66
+commenced for an offense of which an element is fraud or breach 67
+of a fiduciary duty, within one year after discovery of the 68
+offense either by an aggrieved person, or by the aggrieved 69
+person's legal representative who is not a party to the offense. 70
+(2) If the period of limitation provided in division (A) 71
+
+Sub. H. B. No. 654 Page 4
+As Passed by the Senate
+(1) or (3) of this section has expired, prosecution for a 72
+violation of section 2913.49 of the Revised Code shall be 73
+commenced within five years after discovery of the offense 74
+either by an aggrieved person or the aggrieved person's legal 75
+representative who is not a party to the offense. 76
+(C)(1) If the period of limitation provided in division 77
+(A)(1) or (3) of this section has expired, prosecution shall be 78
+commenced for the following offenses during the following 79
+specified periods of time: 80
+(a) For an offense involving misconduct in office by a 81
+public servant, at any time while the accused remains a public 82
+servant, or within two years thereafter; 83
+(b) For an offense by a person who is not a public servant 84
+but whose offense is directly related to the misconduct in 85
+office of a public servant, at any time while that public 86
+servant remains a public servant, or within two years 87
+thereafter. 88
+(2) As used in this division: 89
+(a) An "offense is directly related to the misconduct in 90
+office of a public servant" includes, but is not limited to, a 91
+violation of section 101.71, 101.91, 121.61 or 2921.13, division 92
+(F) or (H) of section 102.03, division (A) of section 2921.02, 93
+division (A) or (B) of section 2921.43, or division (F) or (G) 94
+of section 3517.13 of the Revised Code, that is directly related 95
+to an offense involving misconduct in office of a public 96
+servant. 97
+(b) "Public servant" has the same meaning as in section 98
+2921.01 of the Revised Code. 99
+(D)(1) If a DNA record made in connection with the 100
+
+Sub. H. B. No. 654 Page 5
+As Passed by the Senate
+criminal investigation of the commission of a violation of 101
+section 2907.02 or 2907.03 of the Revised Code is determined to 102
+match another DNA record that is of an identifiable person and 103
+if the time of the determination is later than twenty-five years 104
+after the offense is committed, prosecution of that person for a 105
+violation of the section may be commenced within five years 106
+after the determination is complete. 107
+(2) If a DNA record made in connection with the criminal 108
+investigation of the commission of a violation of section 109
+2907.02 or 2907.03 of the Revised Code is determined to match 110
+another DNA record that is of an identifiable person and if the 111
+time of the determination is within twenty-five years after the 112
+offense is committed, prosecution of that person for a violation 113
+of the section may be commenced within the longer of twenty-five 114
+years after the offense is committed or five years after the 115
+determination is complete. 116
+(3) As used in this division, "DNA record" has the same 117
+meaning as in section 109.573 of the Revised Code. 118
+(E) An offense is committed when every element of the 119
+offense occurs. In the case of an offense of which an element is 120
+a continuing course of conduct, the period of limitation does 121
+not begin to run until such course of conduct or the accused's 122
+accountability for it terminates, whichever occurs first. 123
+(F) A prosecution is commenced on the date an indictment 124
+is returned or an information filed, or on the date a lawful 125
+arrest without a warrant is made, or on the date a warrant, 126
+summons, citation, or other process is issued, whichever occurs 127
+first. A prosecution is not commenced by the return of an 128
+indictment or the filing of an information unless reasonable 129
+diligence is exercised to issue and execute process on the same. 130
+
+Sub. H. B. No. 654 Page 6
+As Passed by the Senate
+A prosecution is not commenced upon issuance of a warrant, 131
+summons, citation, or other process, unless reasonable diligence 132
+is exercised to execute the same. 133
+(G) The period of limitation shall not run during any time 134
+when the corpus delicti remains undiscovered. 135
+(H) The period of limitation shall not run during any time 136
+when the accused purposely avoids prosecution. Proof that the 137
+accused departed this state or concealed the accused's identity 138
+or whereabouts is prima-facie evidence of the accused's purpose 139
+to avoid prosecution. 140
+(I) The period of limitation shall not run during any time 141
+a prosecution against the accused based on the same conduct is 142
+pending in this state, even though the indictment, information, 143
+or process that commenced the prosecution is quashed or the 144
+proceedings on the indictment, information, or process are set 145
+aside or reversed on appeal. 146
+(J) The period of limitation for a violation of any 147
+provision of Title XXIX of the Revised Code that involves a 148
+physical or mental wound, injury, disability, or condition of a 149
+nature that reasonably indicates abuse or neglect of a child 150
+under eighteen years of age or of a child with a developmental 151
+disability or physical impairment under twenty-one years of age 152
+shall not begin to run until either of the following occurs: 153
+(1) The victim of the offense reaches the age of majority. 154
+(2) A public children services agency, or a municipal or 155
+county peace officer that is not the parent or guardian of the 156
+child, in the county in which the child resides or in which the 157
+abuse or neglect is occurring or has occurred has been notified 158
+that abuse or neglect is known, suspected, or believed to have 159
+
+Sub. H. B. No. 654 Page 7
+As Passed by the Senate
+occurred. 160
+(K) As used in this section, "peace officer" has the same 161
+meaning as in section 2935.01 of the Revised Code. 162
+(L)(1) The amendments to divisions (A) and (D) of this 163
+section that took effect on July 16, 2015, apply to a violation 164
+of section 2907.02 or 2907.03 of the Revised Code committed on 165
+and after July 16, 2015, and apply to a violation of either of 166
+those sections committed prior to July 16, 2015, if prosecution 167
+for that violation was not barred under this section as it 168
+existed on the day prior to July 16, 2015. 169
+(2) The amendment to division (A)(2) of this section that 170
+takes effect on April 4, 2023, applies to a conspiracy to 171
+commit, attempt to commit, or complicity in committing a 172
+violation of section 2903.01 or 2903.02 of the Revised Code if 173
+the conspiracy, attempt, or complicity is committed on or after 174
+April 4, 2023, and applies to a conspiracy to commit, attempt to 175
+commit, or complicity in committing a violation of either of 176
+those sections if the conspiracy, attempt, or complicity was 177
+committed prior to April 4, 2023, and prosecution for that 178
+conspiracy, attempt, or complicity was not barred under this 179
+section as it existed on the day prior to April 4, 2023. 180
+Sec. 2927.01. (A) No person, except as authorized by law, 181
+shall treat a human corpse in a way that the person knows would 182
+outrage reasonable family sensibilitiespurposely do the 183
+following: 184
+(1) Abuse a corpse; 185
+(2) Disinter, remove, or carry away a corpse. 186
+(B) No person, except as authorized by law, shall treat a 187
+human corpse in a way that would outrage reasonable community 188
+
+Sub. H. B. No. 654 Page 8
+As Passed by the Senate
+sensibilitiespurposely do the following: 189
+(1) Engage in sexual activity with or involving a corpse; 190
+(2) Except as otherwise provided by law, dismember, 191
+mutilate, cut, or strike a corpse. 192
+(C) Whoever violates division (A) of this section is 193
+guilty of abuse of a corpse, a misdemeanor of the second 194
+degreefelony of the fifth degree. Whoever violates division (B) 195
+of this section is guilty of gross abuse of a corpse, a felony 196
+of the fifth third degree. 197
+(D) As used in this section, "abuse a corpse" includes 198
+treatment of a corpse by any person in a manner not recognized 199
+by generally accepted standards of the community or treatment of 200
+a corpse by a professional person in a manner not generally 201
+accepted as suitable practice by other members of the 202
+profession, as defined by rules applicable to the profession. 203
+Section 2. That existing sections 2901.13 and 2927.01 of 204
+the Revised Code are hereby repealed. 205
+Section 3. This act shall be known as Amanda Dean's Law. 206

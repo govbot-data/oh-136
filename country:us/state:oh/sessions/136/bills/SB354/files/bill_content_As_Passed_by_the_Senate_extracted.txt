@@ -1,8 +1,877 @@
-Title: sb354_02_PS
+Title: 
 Official Title: 
 Source: versions - As Passed by the Senate
-Media Type: text/html
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
 
-sb354_02_PS As Passed by the Senate 136th General Assembly Regular Session	Am. S. B. No. 354 2025-2026 Senator Roegner Cosponsors: Senators Johnson, Huffman, Romanchuk, Antonio, Cirino, Craig, Lang, Liston, O'Brien, Reineke, Reynolds To enact sections 4731.12 and 4731.121 of the Revised Code to enact the Interstate Podiatric Medical Licensure Compact. BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO: Section 1. That sections 4731.12 and 4731.121 of the Revised Code be enacted to read as follows: Sec. 4731.12. SECTION 1. PURPOSE In order to strengthen access to healthcare, and in recognition of the advances in the delivery in health care, the member states of the Interstate Podiatric Medical Licensure Compact have allied in common purpose to develop a comprehensive process that complements the existing licensing and regulatory authority of state podiatric medical boards, provides a streamlined process that allows podiatric physicians to become licensed in multiple states, thereby enhancing the portability of a podiatric medical license and ensuring the safety of patients. The Compact creates another pathway for licensure and does not otherwise change a state's existing Podiatric Medical Practice Act. The Compact also adopts the prevailing standard for licensure and affirms that the practice of podiatric medicine occurs where the patient is located at the time of the podiatric physician-patient encounter, and therefore, requires the podiatric physician to be under the jurisdiction of the state podiatric medical board where the patient is located. State podiatric medical boards that participate in the Compact retain the jurisdiction to impose an adverse action against a license to practice podiatric medicine in that state issued to a podiatric physician through the procedures in the Compact. SECTION 2. DEFINITIONS In this Compact: (a) "Bylaws" means those bylaws established by the Interstate Commission pursuant to Section 11. (b) "Commissioner" means the voting representative appointed by each member board pursuant to Section 11. (c) "Conviction" means a finding by a court that an individual is guilty of a criminal offense through adjudication, or entry of a plea of guilt or no contest to the charge by the offender. Evidence of an entry of conviction of a criminal offense by the court shall be considered final for purposes of disciplinary action by a member board. (d) "Expedited License" means a full unrestricted podiatric medical license granted by a member state to an eligible podiatric physician through the process set forth in the Compact. (e) "Criminal background check" means that the member board is authorized to obtain a Federal Bureau of Investigations biometric based Federal Criminal Records Check Information report from the authorized state agency for the exclusive purpose of determining eligibility for certification of qualification that would allow for an expedited license. (f) "Federal Criminal Records Check Information" means any information obtained by a member board from the Federal Bureau of Investigations relating to a federal criminal records check performed by a member board under Public Law 92-544. (g) "Interstate Commission" means the interstate commission created pursuant to Section 11. (h) "License" means authorization by a member state for a podiatric physician to engage in the practice of podiatric medicine, which would be unlawful without authorization. (i) "Podiatric Medical Practice Act" means laws and regulations governing the practice of podiatric medicine within a member state. (j) "Member Board" means a state agency in a member state that acts in the sovereign interest of the state by protecting the public through licensure, regulation, and education of podiatric physicians as directed by the state government. (k) "Member State" means a state which has enacted the Compact. (l) "Practice of Podiatric medicine" means that clinical prevention, diagnosis, or treatment of human disease, injury, or condition requiring a podiatric physician to obtain and maintain a license in compliance with the Podiatric Medical Practice Act of a member state. (m) "Podiatric physician" means any person who: 1) Is a graduate of a podiatric medical school accredited by the Council of Podiatric Medical Education; 2) Passed Parts I, II, and III (PMLexis) of the National Board of Podiatric Medical Examiners' (NBPME) / American Podiatric Medical Licensing Examination (APMLE), or their NBPME/APMLE recognized replacement examinations; 3) Successfully completed a podiatric residency program approved by the Council on Podiatric Medical Education; 4) Holds specialty certification from a specialty board recognized by the Council on Podiatric Medical Education; 5) Possesses a full and unrestricted license to engage in the practice of podiatric medicine issued by a member board; 6) Has never been convicted, received adjudication, deferred adjudication, community supervision, or deferred disposition for any offense by a court of appropriate jurisdiction; 7) Has never held a license authorizing the practice of podiatric medicine subjected to discipline by a licensing agency in any state, federal, or foreign jurisdiction, excluding any action related to the non-payment of fees related to a license; 8) Has never had a controlled substance license or permit suspended or revoked by a state or the United States Drug Enforcement Administration or voluntarily surrendered such license after notification of investigation; 9) Is not under active investigation by a licensing agency or law enforcement authority in any state, federal or foreign jurisdiction. (n) "Offense" means a felony, gross misdemeanor, or a misdemeanor related to the practice of podiatry. (o) "Rule" means a written statement by the Interstate Commission promulgated pursuant to Section 12 of the Compact that is of general applicability, implements, interprets, or prescribes a policy or provision of the Compact, or an organizational, procedural, or practice requirement of the Interstate Commission, and has the force and effect of statutory law in a member state, and includes the amendment, repeal, or suspension of an existing rule. (p) "State" means any state, commonwealth, district, or territory of the United States. (q) "State of Principal License" means a member state where a podiatric physician holds a license to practice podiatric medicine and which has been designated by such a podiatric physician for purposes of registration and participation in the Compact. SECTION 3. ELIGIBILITY (a) A podiatric physician must meet the eligibility requirements as defined in Section 2(m) to receive an expedited licensure under the terms and provisions of the Compact. (b) A podiatric physician who does not meet the requirements of Section 2(m) may obtain a license to practice podiatric medicine in a member state if the individual complies with all laws and requirements, other than the Compact, relating to the issuance of a license to practice podiatric medicine in that state. SECTION 4. DESIGNATION OF STATE OF PRINCIPAL LICENSE (a) A podiatric physician shall designate a member state as the state of principal license for purposes of registration for expedited licensure through the Compact if the podiatric physician possesses a full and unrestricted license to practice podiatric medicine in that state, and the state is: 1) The state of principal residence for the podiatric physician, or 2) The state where at least 25% of the practice of podiatric medicine occurs, or 3) The location of the podiatric physician's employer, or 4) If no state qualifies under subsection (1), subsection (2), or subsection (3), the state designated as state of residence for purpose of federal income tax. (b) A podiatric physician may redesignate a member state as state of principal license at any time, as long as the state meets the requirements of subsection (a). (c) The Interstate Commission is authorized to develop rules to facilitate redesignation of another member state as the state of principal license. SECTION 5. APPLICATION AND ISSUANCE OF EXPEDITED LICENSURE (a) A podiatric physician seeking licensure through the Compact shall file an application for an expedited license with the member board of the state selected by the podiatric physician as the state of principal license. (b) Upon receipt of an application for an expedited license, the member board within the state selected as the state of principal license shall evaluate whether the podiatric physician is eligible for expedited licensure and issue a letter of qualification, verifying or denying the podiatric physician's eligibility to, and in the manner established through rule by, the Interstate Commission. 1) Static qualifications, which include verification of podiatric medical education, podiatric graduate medical education, results of any podiatric medical licensing examination, and other qualifications as determined by the Interstate Commission through rule, shall not be subject to additional primary source verification where already primary source verified by the state of principal license. 2) The member board within the state selected as the state of principal license shall, in the course of verifying eligibility, perform a criminal background check of an applicant, including the use of results of fingerprint or other biometric data checks compliant with the requirements of the Federal Bureau of Investigation with the exception of federal employees who have suitability determination in accordance with 5 C.F.R. § 731.202. i. Communication between a member board and the Interstate Commission and communication between member boards regarding the verification of eligibility in Section 2 through the Compact shall not include any information received from the Federal Bureau of Investigations relating to a federal criminal records check performed by a member board under Public Law 92-544, including Federal Criminal Records Check Information. ii. Federal Bureau of Investigation information obtained by a member board shall not be shared with the Interstate Commission. 3) Appeal of the determination of eligibility shall be made to the member state where the application was filed and shall be subject to the law of that state. (c) Upon verification in subsection (b), podiatric physicians eligible for an expedited license shall complete the registration process established by the Interstate Commission to receive a license in a member state selected pursuant to subsection (a), including the payment of any applicable fees. (d) After receiving verification of eligibility under subsection (b) and any fees under subsection (c), a member board shall issue an expedited license to the podiatric physician. This license shall authorize the podiatric physician to practice podiatric medicine in the issuing state consistent with the Podiatric Medical Practice Act and all applicable laws and regulations of the issuing member board and member state. (e) An expedited license shall be valid for a period consistent with the licensure period in the member state and in the same manner as required for other podiatric physicians holding a full and unrestricted license within the member state. (f) An expedited license obtained through the Compact shall be terminated if a podiatric physician fails to maintain a license in the state of principal licensure for a non-disciplinary reason, without redesignation of a new state of principal licensure. (g) The Interstate Commission is authorized to develop rules regarding the application process, including payment of any applicable fees, and the reporting of the issuance of an expedited license by a member board to the Interstate Commission. SECTION 6. FEES FOR EXPEDITED LICENSURE (a) A member state issuing an expedited license authorizing the practice of podiatric medicine in that state may impose a fee for a license issued or renewed through the Compact. (b) The Interstate Commission is authorized to develop rules regarding fees for expedited licenses. SECTION 7. RENEWAL AND CONTINUED PARTICIPATION (a) A podiatric physician seeking to renew an expedited license granted in a member state shall complete a renewal process with the Interstate Commission if the podiatric physician: 1) Maintains a full and unrestricted license in a state of principal license; 2) Has not been convicted, received adjudication, deferred adjudication, community supervision, or deferred disposition for any offense by a court of appropriate jurisdiction; 3) Has not had a license authorizing the practice of podiatric medicine subject to discipline by a licensing agency in any state, federal, or foreign jurisdiction, or voluntarily surrendered such license in lieu of discipline, excluding any action related to non-payment of fees related to a license; and 4) Has not had a controlled substance license or permit suspended or revoked by a state or the United States Drug Enforcement Administration or voluntarily surrendered such license or permit after notification of investigation. (b) Podiatric physicians shall comply with all continuing professional development or continuing medical education requirements for renewal of a license issued by a member state. (c) The Interstate Commission shall collect any renewal fees charged for the renewal of a license and distribute the fees to the applicable member board. (d) Upon receipt of any renewal fees collected in subsection (c), a member board shall renew the podiatric physician's license. (e) Podiatric physician information collected by the Interstate Commission during the renewal process will be distributed to all member boards. (f) The Interstate Commission is authorized to develop rules to address renewal of licenses obtained through the Compact. SECTION 8. COORDINATED INFORMATION SYSTEM (a) The Interstate Commission shall establish a database of all podiatric physicians licensed, or who have applied for licensure, under Section 5. (b) Notwithstanding any other provision of law, member boards shall report to the Interstate Commission any public action or public complaints against a licensed podiatric physician who has applied or received an expedited license through the Compact. (c) Member boards shall report disciplinary or investigatory information determined as necessary and proper by rule of the Interstate Commission. (d) Member boards may report any non-public complaint, disciplinary, or investigatory information not required by subsection (c) to the Interstate Commission. (e) Member boards shall share complaint or disciplinary information about a podiatric physician upon request of another member board. (f) All information provided to the Interstate Commission or distributed by member boards shall be confidential, filed under seal, and used only for investigatory or disciplinary matters. (g) The Interstate Commission is authorized to develop rules for mandated or discretionary sharing of information by member boards. SECTION 9. JOINT INVESTIGATIONS (a) Licensure and disciplinary records of podiatric physicians are deemed investigative. (b) In addition to the authority granted to a member board by its respective Podiatric Medical Practice Act or other applicable state law, a member board may participate with other member boards in joint investigations of podiatric physicians licensed by the member boards. (c) A subpoena issued by a member state as part of a joint investigation shall be enforceable in other member states. (d) Member boards may share any investigative, litigation, or compliance materials in furtherance of any joint or individual investigation initiated under the Compact. (e) Any member state may investigate actual or alleged violation of the statutes authorizing the practice of podiatric medicine in any other member state in which a podiatric physician holds a license to practice podiatric medicine. SECTION 10. DISCIPLINARY ACTIONS (a) Any disciplinary action taken by any member board against a podiatric physician licensed through the Compact shall be deemed unprofessional conduct which may be subject to discipline by other member boards, in addition to any violation of the Podiatric Medical Practice Act or regulations in that state. (b) If a license granted to a podiatric physician by a member board in the state of principal license is revoked, surrendered or relinquished in lieu of discipline, or suspended, then all licenses issued to the podiatric physician by member boards shall automatically be placed, without further action necessary by any member board, on the same status. If the member board is the state of principal license subsequently reinstates the podiatric physician's license, a license issued to the podiatric physician by any other member board shall remain encumbered until that respective member board takes action to reinstate the license in a manner consistent with the Podiatric Medical Practice Act of that state. (c) If disciplinary action is taken against a podiatric physician by a member board not in a state of principal license, any other member board may deem the action conclusive as to matter of law and fact decided, and: 1) Impose the same or lesser sanction(s) against the podiatric physician so long as such sanctions are consistent with the Podiatric Medical Practice Act of that state; or 2) Pursue separate disciplinary action against the podiatric physician under its respective Podiatric Medical Practice Act, regardless of the action taken in other member states. (d) If a license granted to a podiatric physician by a member board is revoked, surrendered or relinquished in lieu of discipline, or suspended, then any license(s) issued to a podiatric physician by any other member board(s) shall be suspended, automatically and immediately without further action necessary by the other member board(s), for ninety (90) days upon entry of the order by the disciplining board, to permit the member board(s) to investigate the basis for the action under the Podiatric Medical Practice Act of that state. (e) A member board may terminate the automatic provision under subsection (b) or (d) of a license it issued, in a manner consistent with the Podiatric Medical Practice Act of that state. SECTION 11. INTERSTATE PODIATRIC MEDICAL LICENSURE COMPACT COMMISSION (a) The member states hereby create the "Interstate Podiatric Medical Licensure Compact Commission". (b) The purpose of the Interstate Commission is the administration of the Interstate Podiatric Medical Licensure Compact, which is a discretionary state function. (c) The Interstate Commission shall be a body corporate and joint agency of the member states and shall have all the responsibilities, powers, and duties set forth in the Compact, and such additional powers as may be conferred upon it by a subsequent concurrent action of the respective legislatures of the member states in accordance with the terms of the Compact. (d) The Interstate Commission shall consist of one voting representative appointed by each member state who shall serve as a Commissioner. A Commissioner shall be a(n): 1) Podiatric physician appointed to a member board; 2) Executive director, executive secretary, or similar executive of a member board; or 3) Member of the public appointed to a member board. (e) The Interstate Commission shall meet at least once each calendar year. A portion of this meeting shall be a business meeting to address such matters as may properly come before the Commission, including the election of officers. The chairperson may call additional meetings and shall call for a meeting upon the request of a majority of the member states. (f) The bylaws may provide for meetings of the Interstate Commission to be conducted, in whole or in part, via teleconference, video conference, or other electronic means by which all participants can hear each other simultaneously and participate effectively. Attendance by such electronic means shall constitute presence in person at the meeting. (g) Each Commissioner participating at a meeting of the Interstate Commission is entitled to one vote. A majority of Commissioners shall constitute a quorum for the transaction of business, unless a larger quorum is required by the bylaws of the Interstate Commission. A Commissioner shall not delegate a vote to another Commissioner. In the absence of its Commissioner, a member state may delegate voting authority for a specified meeting to another person from that state who shall meet the requirements of subsection (d). (h) The Interstate Commission shall provide public notice of all meetings and all meetings shall be open to the public. The Interstate Commission may close a meeting, in full or in portion, where it determines by a two-thirds vote of the Commissioners present that any open meeting would be likely to: 1) Relate solely to the internal personnel practice and procedures of the Interstate Commission; 2) Discuss matters specifically exempted from disclosure by federal statute; 3) Discuss trade secrets, commercial, or financial information that is privileged or confidential; 4) Involve accusing a person of a crime, or formally censuring a person; 5) Discuss information of a personal nature where disclosure would constitute a clearly unwarranted invasion of personal privacy; 6) Discuss investigative records compiled for law enforcement purposes; 7) Specifically relate to the participation in a civil action or other legal proceeding. (i) The Interstate Commission shall keep minutes which shall fully describe all matters discussed in a meeting and shall provide a full and accurate summary of actions taken, including record of any roll call votes. (j) The Interstate Commission shall make its information and official records, to the extent not otherwise designated in the Compact or by its rules, available to the public for inspection. (k) The Interstate Commission shall establish an executive committee, which shall include officers, members, and others as determined by the bylaws. The executive committee shall have the power to act on behalf of the Interstate Commission, with the exception of rulemaking, during periods when the Interstate Commission is not in session. When acting on behalf of the Interstate Commission, the executive committee shall oversee the administration of the Compact including enforcement and compliance with the provisions of the Compact, its bylaws and rules, and other such duties as necessary. (l) The Interstate Commission shall establish other committees for governance and administration of the Compact. SECTION 12. POWERS AND DUTIES OF THE INTERSTATE COMMISSION (a) Oversee and maintain the administration of the Compact; (b) Promulgate rules which shall be binding to the extent and in the manner provided for in the Compact; (c) Issue, upon the request of a member state or member board, advisory opinions concerning the meaning or interpretation of the Compact, its bylaws, rules, and actions; (d) Enforce compliance with Compact provisions, the rules promulgated by the Interstate Commission, and the bylaws, using all necessary and proper means, including but not limited to the use of judicial process; (e) Establish and appoint committees including, but not limited to, an executive committee as required by Section 11, which shall have the power to act on behalf of the Interstate Commission in carrying out its powers and duties; (f) Pay, or provide for the payment of the expenses related to the establishment, organization, and ongoing activities of the Interstate Commission; (g) Establish and maintain one or more offices; (h) Borrow, accept, hire, or contract for services of personnel; (i) Purchase and maintain insurance and bonds; (j) Employ an executive director who shall have the power to employ, select or appoint employees, agents, consultants, and to determine their qualifications, define their duties, and fix their compensation; (k) Establish personnel policies and programs relating to conflicts of interest, rates of compensation, and qualification of personnel; (l) Accept donations and grants of money, equipment, supplies, materials, and services to receive, utilize, and dispose of it in a manner consistent with the conflict of interest policies established by the Interstate Commission; (m) Lease, purchase, accept contributions or donations of, or otherwise to own, hold, improve or use, any property, real, personal, or mixed; (n) Sell, convey, mortgage, pledge, lease, exchange, abandon, or otherwise dispose of any property, real, personal, or mixed; (o) Establish a budget and make expenditures; (p) Adopt a seal and bylaws governing the management and operation of the Interstate Commission; (q) Report annually to the legislatures and governors of the member states concerning the activities of the Interstate Commission during the preceding year. Such reports shall also include reports of financial audits, and financial statements, and any recommendations that may have been adopted by the Interstate Commission; (r) Coordinate education, training, and public awareness regarding the Compact, its implementation, and its operation; (s) Maintain records in accordance with the bylaws; (t) Seek and obtain trademarks, copyrights, and patents; and (u) Perform such functions as may be necessary or appropriate to achieve the purpose of the Compact. SECTION 13. FINANCE POWERS (a) The Interstate Commission may levy on and collect an annual assessment from each member state to cover the cost of the operations and activities of the Interstate Commission and its staff. The total assessment must be sufficient to cover the annual budget approved each year for which revenue is not provided by other sources. The aggregate annual assessment amount shall be allocated upon a formula to be determined by the Interstate Commission, which shall promulgate a rule binding upon all member states. (b) The Interstate Commission shall not incur obligations of any kind prior to securing the funds adequate to meet the same. (c) The Interstate Commission shall not pledge the credit or any of the member states, except by, and with the authority of, the member state. (d) The Interstate Commission shall maintain financial records in accordance with the bylaws, including profit and loss statements and balance sheet reports which shall be included in the annual report of the Interstate Commission. SECTION 14. ORGANIZATION AND OPERATION OF THE INTERSTATE COMMISSION (a) The Interstate Commission shall, by a majority of Commissioners present and voting, adopt bylaws to govern its conduct as may be necessary or appropriate to carry out the purposes of the Compact within twelve (12) months of the first Interstate Commission meeting. (b) The Interstate Commission shall elect or appoint annually from among its Commissioners, a chairperson, a vice-chairperson, and a treasurer, each of whom shall have such authority and duties as may be specified in the bylaws. The chairperson, or in the chairperson's absence or disability, the vice chairperson, shall preside at all meetings of the Interstate Commission. (c) Officers selected in subsection (b) shall serve without remuneration for the Interstate Commission. (d) The officers and employees of the Interstate Commission shall be immune from suit and liability, either personally or in their official capacity, for a claim for damage to or loss of property or personal injury or other civil liability caused or arising out of, or relating to, an actual or alleged act, error, or omission that occurred, or that such person had a reasonable basis for believing occurred, within the scope of the Interstate Commission employment, duties, or responsibilities; provided that such person shall not be protected from suit or liability for damage, loss, injury, or liability caused by the intentional or willful and wanton misconduct of such person. (e) The liability of the executive director and employees of the Interstate Commission or representatives of the Interstate Commission, acting within the scope of such person's employment or duties for acts, errors, or omissions occurring within such person's state, may not exceed the limits of liability set forth under the constitution and laws of that state for state officials, employees, and agents. The Interstate Commission is considered to be an instrumentality of the states for the purpose of such action. Nothing in this subsection shall be construed to protect such person from suit or liability for damage, loss, injury, or liability caused by the intentional or willful and wanton misconduct of such person. (f) The Interstate Commission shall defend the executive director, its employees, and subject to the approval of the attorney general or other appropriate legal counsel of the member state represented by the Interstate Commission representative, shall defend such Interstate Commission representative in any civil action seeking to impose liability arising out of an actual or alleged act, error or omission that occurred within the scope of Interstate Commission employment, duties or responsibilities, or that the defendant had a reasonable basis for believing occurred within the scope of the Interstate Commission employment, duties, or responsibilities, provided that the actual or alleged act, error, or omission did not result from intentional or willful and wanton misconduct on the part of such person. (g) To the extent not covered by the state involved, member state, or the Interstate Commission, the representatives or employees of the Interstate Commission shall be held harmless in the amount of a settlement or judgement, including attorney's fees and costs, obtained against such persons arising out of an actual or alleged act, error, or omission that occurred within the scope of the Interstate Commission employment, duties, or responsibilities, or that such persons had a reasonable basis for believing occurred within the scope of Interstate Commission employment, duties, or responsibilities, provided that the actual or alleged act, error, or omission did not result from intentional or willful and wanton misconduct on the part of such person. SECTION 15. RULEMAKING FUNCTIONS OF THE INTERSTATE COMMISSION (a) The Interstate Commission shall promulgate rules in order to effectively and efficiently achieve the purpose of the Compact. Notwithstanding the foregoing, in the event the Interstate Commission exercises its rulemaking authority in a manner that is beyond the scope of the purposes of the Compact, or the powers granted hereunder, then such an action by the Interstate Commission shall be invalid and have no force or effect. (b) Rules deemed appropriate for the operations of the Interstate Commission shall be made pursuant to the rulemaking process that substantially conforms to the "Model State Administrative Procedure Act" of 2010, and subsequent amendments thereto. (c) Not later than thirty (30) days after a rule is promulgated, any person may file a petition for judicial review of the rule in the United States District Court for the District of Columbia or the federal district where the Interstate Commission has its principal offices, provided that the filing of such a petition shall not stay or otherwise prevent the rule from becoming effective unless the court finds that the petitioner has a substantial likelihood of success. The court shall give deference to the actions of the Interstate Commission consistent with applicable law and shall not find the rule to be unlawful if the rule represents a reasonable exercise of the authority granted to the Interstate Commission. SECTION 16. OVERSIGHT OF INTERSTATE COMPACT (a) The executive, legislative, and judicial branches of state government in each member state shall enforce the Compact and shall take all actions necessary and appropriate to effectuate the Compact's purposes and intent. The provisions of the Compact and the rules promulgated hereunder shall have standing as statutory law but shall not override existing state authority to regulate the practice of podiatric medicine. (b) All courts shall take judicial notice of the Compact and the rules in any judicial or administrative proceeding in a member state pertaining to the subject matter of the Compact which may affect the powers, responsibilities or actions of the Interstate Commission. (c) The Interstate Commission shall be entitled to receive all services of process in any such proceeding, and shall have standing to intervene in the proceeding for all purposes. Failure to provide service of process to the Interstate Commission shall render judgement or order void as to the Interstate Commission, the Compact, or promulgated rules. SECTION 17. ENFORCEMENT OF INTERSTATE COMPACT (a) The Interstate Commission, in the reasonable exercise of its discretion, shall enforce the provisions and rules of the Compact. (b) The Interstate Commission may, by majority vote of the Commissioners present and voting, initiate legal action in the United States Court for the District of Columbia, or, at the discretion of the Interstate Commission, in federal district where the Interstate Commission has its principal offices, to enforce compliance with the provisions of the Compact, and its promulgated rules and bylaws, against a member state in default. The relief sought may include both injunctive relief and damages. In the event judicial enforcement is necessary, the prevailing party shall be awarded all costs of such litigation including reasonable attorney's fees. (c) The remedies herein shall not be the exclusive remedies of the Interstate Commission. The Interstate Commission may avail itself of any other remedies available under state law or regulation of a profession. SECTION 18. DEFAULT PROCEDURES (a) The grounds for default include, but are not limited to, failure of a member board to perform such obligations or responsibilities imposed upon it by the Compact, or the rules and bylaws of the Interstate Commission promulgated under the Compact. (b) If the Interstate Commission determines that a member state has defaulted in the performance of its obligations or responsibilities under the Compact, or the bylaws or promulgated rules, the Interstate Commission shall: 1) Provide written notice to the defaulting state and other member states, of the nature of the default, the means of curing the default, and any action taken by the Interstate Commission. The Interstate Commission shall specify the conditions by which the defaulting state must cure its default; and 2) Provide remedial training and specific technical assistance regarding the default. (c) If the defaulting state fails to cure the default, the defaulting state shall be terminated from the Compact upon an affirmative vote of the majority of the Commissioners present and voting, and all rights, privileges, and benefits conferred by the Compact shall terminate on the effective date of termination. A cure of the default does not relieve the offending state of obligations or liabilities incurred during the period of default. (d) Termination of membership in the Compact shall be imposed only after all other means of securing compliance have been exhausted. Notice of intent to terminate shall be given by the Interstate Commission to the governor, the majority and minority leaders of the defaulting state's legislature, and each of the member states. (e) The Interstate Commission shall establish rules and procedures to address licenses and podiatric physicians that are materially impacted by the termination of a member state, or the withdrawal of a member state. (f) The member state which has been terminated is responsible for all dues, obligations, and liabilities incurred through the effective date of termination including obligations, the performance of which extends beyond the effective date of termination. (g) The Interstate Commission shall not bear any costs relating to any state that has been found to be in default or which has been terminated from the Compact, unless otherwise mutually agreed upon in writing between the Interstate Commission and the defaulting state. (h) The defaulting state may appeal the action of the Interstate Commission by petitioning the United States District Court for the District of Columbia or the federal district where the Interstate Commission has its principal offices. The prevailing party shall be awarded all costs of litigation including reasonable attorney's fees. SECTION 19. DISPUTE RESOLUTION (a) The Interstate Commission shall attempt, upon the request of a member state, to resolve disputes which are subject to the Compact and which arise among member states or member boards. (b) The Interstate Commission shall promulgate rules providing for both mediation and binding dispute resolution as appropriate. SECTION 20. MEMBER STATES, EFFECTIVE DATE AND AMENDMENT (a) Any state is eligible to become a member of the Compact. (b) The Compact shall become effective and binding upon legislative enactment of the Compact into law by no less than four (4) states. Thereafter, it shall become effective and binding on a state upon enactment of the Compact into law by that state. (c) The governors of non-member states, or their designees, shall be welcome to participate in the activities of the Interstate Commission on a non-voting basis prior to adoption of the Compact by all states. (d) The Interstate Commission may propose amendments to the Compact for enactment by the member states. No amendment shall become effective and binding upon the Interstate Commission and other member states unless and until it is enacted into law by unanimous consent of the member states. SECTION 21. WITHDRAWAL (a) Once effective, the Compact shall continue in force and remain binding upon each and every member state; provided that a member state may withdraw from the Compact by specifically repealing the statute which enacted the Compact into law. (b) Withdrawal from the Compact shall be by the enactment of a statute repealing the same, but shall not take effect until one (1) year after the effective date of such statute and until written notice of the withdrawal has been given by the withdrawing state to the governor of each other member state. (c) The withdrawing state shall immediately notify the chairperson of the Interstate Commission in writing upon the introduction of legislation repealing the Compact in the withdrawing state. (d) The Interstate Commission shall notify the other member states of the withdrawing state's intent to withdraw within sixty (60) days of its receipt of notice provided under subsection (c). (e) The withdrawing state is responsible for all dues, obligations and liabilities incurred throughout the effective date of withdrawal, including obligations, the performance of which extend beyond the effective date of withdrawal. (f) Reinstatement following withdrawal of a member state shall occur upon the withdrawing date reenacting the Compact or upon such later date as determined by the Interstate Commission. (g) The Interstate Commission is authorized to develop rules to address the impact of the withdrawal of a member state on licenses granted in other member states to podiatric physicians who designated the withdrawing member state as the state of principal license. SECTION 22. DISSOLUTION (a) The Compact shall be dissolved effective upon the date of the withdrawal or default of the member state which reduces the membership of the Compact to one (1) member state. (b) Upon the dissolution of the Compact, the Compact becomes null and void and shall be of no further force or effect, and the business and affairs of the Interstate Commission shall be concluded, and surplus funds shall be distributed in accordance with the bylaws. SECTION 23. SEVERABILITY AND CONSTRUCTION (a) The provisions of the Compact shall be severable, and if any phrase, clause, sentence, or provision is deemed unenforceable, the remaining provisions of the Compact shall be enforceable. (b) The provisions of the Compact shall be liberally construed to effectuate its purposes. (c) Nothing in the Compact shall be construed to prohibit the applicability of other interstate compacts to which the member states are members. SECTION 24. BINDING EFFECT OF COMPACT AND OTHER LAWS (a) Nothing herein prevents the enforcement of any other law of a member state that is not inconsistent with the Compact. (b) All laws in a member state in conflict with the Compact are superseded to the extent of the conflict. (c) All lawful actions of the Interstate Commission, including all rules and bylaws promulgated by the Commission, are binding upon all member states. (d) All agreements between the Interstate Commission and the member states are binding in accordance with their terms. (e) In the event of any provision of the Compact that exceeds the constitutional limits imposed on the legislature of any member state, such provision shall be ineffective to the extent of the conflict with the constitutional provision in question in that member state. Sec. 4731.121. Not later than thirty days after the "Interstate Podiatric Medical Licensure Compact" is entered into under section 4731.12 of the Revised Code, the state medical board, in accordance with section 11 of the compact, shall select one individual to serve as a commissioner to the interstate medical licensure compact commission created under the compact. The board shall fill any vacancy in this position not later than thirty days after the vacancy occurs.
+As Passed by the Senate
+136th General Assembly
+Regular Session Am. S. B. No. 354
+2025-2026
+Senator Roegner
+Cosponsors: Senators Johnson, Huffman, Romanchuk, Antonio, Cirino, Craig,
+Lang, Liston, O'Brien, Reineke, Reynolds
+To enact sections 4731.12 and 4731.121 of the 1
+Revised Code to enact the Interstate Podiatric 2
+Medical Licensure Compact. 3
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO:
+Section 1. That sections 4731.12 and 4731.121 of the 4
+Revised Code be enacted to read as follows: 5
+Sec. 4731.12. SECTION 1. PURPOS E 6
+In order to strengthen access to healthcare, and in 7
+recognition of the advances in the delivery in health care, the 8
+member states of the Interstate Podiatric Medical Licensure 9
+Compact have allied in common purpose to develop a comprehensive 10
+process that complements the existing licensing and regulatory 11
+authority of state podiatric medical boards, provides a 12
+streamlined process that allows podiatric physicians to become 13
+licensed in multiple states, thereby enhancing the portability 14
+of a podiatric medical license and ensuring the safety of 15
+patients. The Compact creates another pathway for licensure and 16
+does not otherwise change a state's existing Podiatric Medical 17
+Practice Act. The Compact also adopts the prevailing standard 18
+for licensure and affirms that the practice of podiatric 19
+
+Am. S. B. No. 354 Page 2
+As Passed by the Senate
+medicine occurs where the patient is located at the time of the 20
+podiatric physician-patient encounter, and therefore, requires 21
+the podiatric physician to be under the jurisdiction of the 22
+state podiatric medical board where the patient is located. 23
+State podiatric medical boards that participate in the Compact 24
+retain the jurisdiction to impose an adverse action against a 25
+license to practice podiatric medicine in that state issued to a 26
+podiatric physician through the procedures in the Compact. 27
+SECTION 2. DEFINITIONS 28
+In this Compact: 29
+(a) "Bylaws" means those bylaws established by the 30
+Interstate Commission pursuant to Section 11. 31
+(b) "Commissioner" means the voting representative 32
+appointed by each member board pursuant to Section 11. 33
+(c) "Conviction" means a finding by a court that an 34
+individual is guilty of a criminal offense through adjudication, 35
+or entry of a plea of guilt or no contest to the charge by the 36
+offender. Evidence of an entry of conviction of a criminal 37
+offense by the court shall be considered final for purposes of 38
+disciplinary action by a member board. 39
+(d) "Expedited License" means a full unrestricted 40
+podiatric medical license granted by a member state to an 41
+eligible podiatric physician through the process set forth in 42
+the Compact. 43
+(e) "Criminal background check" means that the member 44
+board is authorized to obtain a Federal Bureau of Investigations 45
+biometric based Federal Criminal Records Check Information 46
+report from the authorized state agency for the exclusive 47
+purpose of determining eligibility for certification of 48
+
+Am. S. B. No. 354 Page 3
+As Passed by the Senate
+qualification that would allow for an expedited license. 49
+(f) "Federal Criminal Records Check Information" means any 50
+information obtained by a member board from the Federal Bureau 51
+of Investigations relating to a federal criminal records check 52
+performed by a member board under Public Law 92-544. 53
+(g) "Interstate Commission" means the interstate 54
+commission created pursuant to Section 11. 55
+(h) "License" means authorization by a member state for a 56
+podiatric physician to engage in the practice of podiatric 57
+medicine, which would be unlawful without authorization. 58
+(i) "Podiatric Medical Practice Act" means laws and 59
+regulations governing the practice of podiatric medicine within 60
+a member state. 61
+(j) "Member Board" means a state agency in a member state 62
+that acts in the sovereign interest of the state by protecting 63
+the public through licensure, regulation, and education of 64
+podiatric physicians as directed by the state government. 65
+(k) "Member State" means a state which has enacted the 66
+Compact. 67
+(l) "Practice of Podiatric medicine" means that clinical 68
+prevention, diagnosis, or treatment of human disease, injury, or 69
+condition requiring a podiatric physician to obtain and maintain 70
+a license in compliance with the Podiatric Medical Practice Act 71
+of a member state. 72
+(m) "Podiatric physician" means any person who: 73
+1) Is a graduate of a podiatric medical school accredited 74
+by the Council of Podiatric Medical Education; 75
+
+Am. S. B. No. 354 Page 4
+As Passed by the Senate
+2) Passed Parts I, II, and III (PMLexis) of the National 76
+Board of Podiatric Medical Examiners' (NBPME) / American 77
+Podiatric Medical Licensing Examination (APMLE), or their 78
+NBPME/APMLE recognized replacement examinations; 79
+3) Successfully completed a podiatric residency program 80
+approved by the Council on Podiatric Medical Education; 81
+4) Holds specialty certification from a specialty board 82
+recognized by the Council on Podiatric Medical Education; 83
+5) Possesses a full and unrestricted license to engage in 84
+the practice of podiatric medicine issued by a member board; 85
+6) Has never been convicted, received adjudication, 86
+deferred adjudication, community supervision, or deferred 87
+disposition for any offense by a court of appropriate 88
+jurisdiction; 89
+7) Has never held a license authorizing the practice of 90
+podiatric medicine subjected to discipline by a licensing agency 91
+in any state, federal, or foreign jurisdiction, excluding any 92
+action related to the non-payment of fees related to a license; 93
+8) Has never had a controlled substance license or permit 94
+suspended or revoked by a state or the United States Drug 95
+Enforcement Administration or voluntarily surrendered such 96
+license after notification of investigation; 97
+9) Is not under active investigation by a licensing agency 98
+or law enforcement authority in any state, federal or foreign 99
+jurisdiction. 100
+(n) "Offense" means a felony, gross misdemeanor, or a 101
+misdemeanor related to the practice of podiatry. 102
+(o) "Rule" means a written statement by the Interstate 103
+
+Am. S. B. No. 354 Page 5
+As Passed by the Senate
+Commission promulgated pursuant to Section 12 of the Compact 104
+that is of general applicability, implements, interprets, or 105
+prescribes a policy or provision of the Compact, or an 106
+organizational, procedural, or practice requirement of the 107
+Interstate Commission, and has the force and effect of statutory 108
+law in a member state, and includes the amendment, repeal, or 109
+suspension of an existing rule. 110
+(p) "State" means any state, commonwealth, district, or 111
+territory of the United States. 112
+(q) "State of Principal License" means a member state 113
+where a podiatric physician holds a license to practice 114
+podiatric medicine and which has been designated by such a 115
+podiatric physician for purposes of registration and 116
+participation in the Compact. 117
+SECTION 3. ELIGIBILITY 118
+(a) A podiatric physician must meet the eligibility 119
+requirements as defined in Section 2(m) to receive an expedited 120
+licensure under the terms and provisions of the Compact. 121
+(b) A podiatric physician who does not meet the 122
+requirements of Section 2(m) may obtain a license to practice 123
+podiatric medicine in a member state if the individual complies 124
+with all laws and requirements, other than the Compact, relating 125
+to the issuance of a license to practice podiatric medicine in 126
+that state. 127
+SECTION 4. DESIGNATION OF STATE OF PRINCIPAL LICENSE 128
+(a) A podiatric physician shall designate a member state 129
+as the state of principal license for purposes of registration 130
+for expedited licensure through the Compact if the podiatric 131
+physician possesses a full and unrestricted license to practice 132
+
+Am. S. B. No. 354 Page 6
+As Passed by the Senate
+podiatric medicine in that state, and the state is: 133
+1) The state of principal residence for the podiatric 134
+physician, or 135
+2) The state where at least 25% of the practice of 136
+podiatric medicine occurs, or 137
+3) The location of the podiatric physician's employer, or 138
+4) If no state qualifies under subsection (1), subsection 139
+(2), or subsection (3), the state designated as state of 140
+residence for purpose of federal income tax. 141
+(b) A podiatric physician may redesignate a member state 142
+as state of principal license at any time, as long as the state 143
+meets the requirements of subsection (a). 144
+(c) The Interstate Commission is authorized to develop 145
+rules to facilitate redesignation of another member state as the 146
+state of principal license. 147
+SECTION 5. APPLICATION AND ISSUANCE OF EXPEDITED LICENSURE 148
+(a) A podiatric physician seeking licensure through the 149
+Compact shall file an application for an expedited license with 150
+the member board of the state selected by the podiatric 151
+physician as the state of principal license. 152
+(b) Upon receipt of an application for an expedited 153
+license, the member board within the state selected as the state 154
+of principal license shall evaluate whether the podiatric 155
+physician is eligible for expedited licensure and issue a letter 156
+of qualification, verifying or denying the podiatric physician's 157
+eligibility to, and in the manner established through rule by, 158
+the Interstate Commission. 159
+
+Am. S. B. No. 354 Page 7
+As Passed by the Senate
+1) Static qualifications, which include verification of 160
+podiatric medical education, podiatric graduate medical 161
+education, results of any podiatric medical licensing 162
+examination, and other qualifications as determined by the 163
+Interstate Commission through rule, shall not be subject to 164
+additional primary source verification where already primary 165
+source verified by the state of principal license. 166
+2) The member board within the state selected as the state 167
+of principal license shall, in the course of verifying 168
+eligibility, perform a criminal background check of an 169
+applicant, including the use of results of fingerprint or other 170
+biometric data checks compliant with the requirements of the 171
+Federal Bureau of Investigation with the exception of federal 172
+employees who have suitability determination in accordance with 173
+5 C.F.R. § 731.202. 174
+i. Communication between a member board and the Interstate 175
+Commission and communication between member boards regarding the 176
+verification of eligibility in Section 2 through the Compact 177
+shall not include any information received from the Federal 178
+Bureau of Investigations relating to a federal criminal records 179
+check performed by a member board under Public Law 92-544, 180
+including Federal Criminal Records Check Information. 181
+ii. Federal Bureau of Investigation information obtained 182
+by a member board shall not be shared with the Interstate 183
+Commission. 184
+3) Appeal of the determination of eligibility shall be 185
+made to the member state where the application was filed and 186
+shall be subject to the law of that state. 187
+(c) Upon verification in subsection (b), podiatric 188
+
+Am. S. B. No. 354 Page 8
+As Passed by the Senate
+physicians eligible for an expedited license shall complete the 189
+registration process established by the Interstate Commission to 190
+receive a license in a member state selected pursuant to 191
+subsection (a), including the payment of any applicable fees. 192
+(d) After receiving verification of eligibility under 193
+subsection (b) and any fees under subsection (c), a member board 194
+shall issue an expedited license to the podiatric physician. 195
+This license shall authorize the podiatric physician to practice 196
+podiatric medicine in the issuing state consistent with the 197
+Podiatric Medical Practice Act and all applicable laws and 198
+regulations of the issuing member board and member state. 199
+(e) An expedited license shall be valid for a period 200
+consistent with the licensure period in the member state and in 201
+the same manner as required for other podiatric physicians 202
+holding a full and unrestricted license within the member state. 203
+(f) An expedited license obtained through the Compact 204
+shall be terminated if a podiatric physician fails to maintain a 205
+license in the state of principal licensure for a non- 206
+disciplinary reason, without redesignation of a new state of 207
+principal licensure. 208
+(g) The Interstate Commission is authorized to develop 209
+rules regarding the application process, including payment of 210
+any applicable fees, and the reporting of the issuance of an 211
+expedited license by a member board to the Interstate 212
+Commission. 213
+SECTION 6. FEES FOR EXPEDITED LICENSURE 214
+(a) A member state issuing an expedited license 215
+authorizing the practice of podiatric medicine in that state may 216
+impose a fee for a license issued or renewed through the 217
+
+Am. S. B. No. 354 Page 9
+As Passed by the Senate
+Compact. 218
+(b) The Interstate Commission is authorized to develop 219
+rules regarding fees for expedited licenses. 220
+SECTION 7. RENEWAL AND CONTINUED PARTICIPATION 221
+(a) A podiatric physician seeking to renew an expedited 222
+license granted in a member state shall complete a renewal 223
+process with the Interstate Commission if the podiatric 224
+physician: 225
+1) Maintains a full and unrestricted license in a state of 226
+principal license; 227
+2) Has not been convicted, received adjudication, deferred 228
+adjudication, community supervision, or deferred disposition for 229
+any offense by a court of appropriate jurisdiction; 230
+3) Has not had a license authorizing the practice of 231
+podiatric medicine subject to discipline by a licensing agency 232
+in any state, federal, or foreign jurisdiction, or voluntarily 233
+surrendered such license in lieu of discipline, excluding any 234
+action related to non-payment of fees related to a license; and 235
+4) Has not had a controlled substance license or permit 236
+suspended or revoked by a state or the United States Drug 237
+Enforcement Administration or voluntarily surrendered such 238
+license or permit after notification of investigation. 239
+(b) Podiatric physicians shall comply with all continuing 240
+professional development or continuing medical education 241
+requirements for renewal of a license issued by a member state. 242
+(c) The Interstate Commission shall collect any renewal 243
+fees charged for the renewal of a license and distribute the 244
+fees to the applicable member board. 245
+
+Am. S. B. No. 354 Page 10
+As Passed by the Senate
+(d) Upon receipt of any renewal fees collected in 246
+subsection (c), a member board shall renew the podiatric 247
+physician's license. 248
+(e) Podiatric physician information collected by the 249
+Interstate Commission during the renewal process will be 250
+distributed to all member boards. 251
+(f) The Interstate Commission is authorized to develop 252
+rules to address renewal of licenses obtained through the 253
+Compact. 254
+SECTION 8. COORDINATED INFORMATION SYSTEM 255
+(a) The Interstate Commission shall establish a database 256
+of all podiatric physicians licensed, or who have applied for 257
+licensure, under Section 5. 258
+(b) Notwithstanding any other provision of law, member 259
+boards shall report to the Interstate Commission any public 260
+action or public complaints against a licensed podiatric 261
+physician who has applied or received an expedited license 262
+through the Compact. 263
+(c) Member boards shall report disciplinary or 264
+investigatory information determined as necessary and proper by 265
+rule of the Interstate Commission. 266
+(d) Member boards may report any non-public complaint, 267
+disciplinary, or investigatory information not required by 268
+subsection (c) to the Interstate Commission. 269
+(e) Member boards shall share complaint or disciplinary 270
+information about a podiatric physician upon request of another 271
+member board. 272
+(f) All information provided to the Interstate Commission 273
+
+Am. S. B. No. 354 Page 11
+As Passed by the Senate
+or distributed by member boards shall be confidential, filed 274
+under seal, and used only for investigatory or disciplinary 275
+matters. 276
+(g) The Interstate Commission is authorized to develop 277
+rules for mandated or discretionary sharing of information by 278
+member boards. 279
+SECTION 9. JOINT INVESTIGATIONS 280
+(a) Licensure and disciplinary records of podiatric 281
+physicians are deemed investigative. 282
+(b) In addition to the authority granted to a member board 283
+by its respective Podiatric Medical Practice Act or other 284
+applicable state law, a member board may participate with other 285
+member boards in joint investigations of podiatric physicians 286
+licensed by the member boards. 287
+(c) A subpoena issued by a member state as part of a joint 288
+investigation shall be enforceable in other member states. 289
+(d) Member boards may share any investigative, litigation, 290
+or compliance materials in furtherance of any joint or 291
+individual investigation initiated under the Compact. 292
+(e) Any member state may investigate actual or alleged 293
+violation of the statutes authorizing the practice of podiatric 294
+medicine in any other member state in which a podiatric 295
+physician holds a license to practice podiatric medicine. 296
+SECTION 10. DISCIPLINARY ACTIONS 297
+(a) Any disciplinary action taken by any member board 298
+against a podiatric physician licensed through the Compact shall 299
+be deemed unprofessional conduct which may be subject to 300
+discipline by other member boards, in addition to any violation 301
+
+Am. S. B. No. 354 Page 12
+As Passed by the Senate
+of the Podiatric Medical Practice Act or regulations in that 302
+state. 303
+(b) If a license granted to a podiatric physician by a 304
+member board in the state of principal license is revoked, 305
+surrendered or relinquished in lieu of discipline, or suspended, 306
+then all licenses issued to the podiatric physician by member 307
+boards shall automatically be placed, without further action 308
+necessary by any member board, on the same status. If the member 309
+board is the state of principal license subsequently reinstates 310
+the podiatric physician's license, a license issued to the 311
+podiatric physician by any other member board shall remain 312
+encumbered until that respective member board takes action to 313
+reinstate the license in a manner consistent with the Podiatric 314
+Medical Practice Act of that state. 315
+(c) If disciplinary action is taken against a podiatric 316
+physician by a member board not in a state of principal license, 317
+any other member board may deem the action conclusive as to 318
+matter of law and fact decided, and: 319
+1) Impose the same or lesser sanction(s) against the 320
+podiatric physician so long as such sanctions are consistent 321
+with the Podiatric Medical Practice Act of that state; or 322
+2) Pursue separate disciplinary action against the 323
+podiatric physician under its respective Podiatric Medical 324
+Practice Act, regardless of the action taken in other member 325
+states. 326
+(d) If a license granted to a podiatric physician by a 327
+member board is revoked, surrendered or relinquished in lieu of 328
+discipline, or suspended, then any license(s) issued to a 329
+podiatric physician by any other member board(s) shall be 330
+
+Am. S. B. No. 354 Page 13
+As Passed by the Senate
+suspended, automatically and immediately without further action 331
+necessary by the other member board(s), for ninety (90) days 332
+upon entry of the order by the disciplining board, to permit the 333
+member board(s) to investigate the basis for the action under 334
+the Podiatric Medical Practice Act of that state. 335
+(e) A member board may terminate the automatic provision 336
+under subsection (b) or (d) of a license it issued, in a manner 337
+consistent with the Podiatric Medical Practice Act of that 338
+state. 339
+SECTION 11. INTERSTATE PODIATRIC MEDICAL LICENSURE COMPACT 340
+COMMISSION 341
+(a) The member states hereby create the "Interstate 342
+Podiatric Medical Licensure Compact Commission". 343
+(b) The purpose of the Interstate Commission is the 344
+administration of the Interstate Podiatric Medical Licensure 345
+Compact, which is a discretionary state function. 346
+(c) The Interstate Commission shall be a body corporate 347
+and joint agency of the member states and shall have all the 348
+responsibilities, powers, and duties set forth in the Compact, 349
+and such additional powers as may be conferred upon it by a 350
+subsequent concurrent action of the respective legislatures of 351
+the member states in accordance with the terms of the Compact. 352
+(d) The Interstate Commission shall consist of one voting 353
+representative appointed by each member state who shall serve as 354
+a Commissioner. A Commissioner shall be a(n): 355
+1) Podiatric physician appointed to a member board; 356
+2) Executive director, executive secretary, or similar 357
+executive of a member board; or 358
+
+Am. S. B. No. 354 Page 14
+As Passed by the Senate
+3) Member of the public appointed to a member board. 359
+(e) The Interstate Commission shall meet at least once 360
+each calendar year. A portion of this meeting shall be a 361
+business meeting to address such matters as may properly come 362
+before the Commission, including the election of officers. The 363
+chairperson may call additional meetings and shall call for a 364
+meeting upon the request of a majority of the member states. 365
+(f) The bylaws may provide for meetings of the Interstate 366
+Commission to be conducted, in whole or in part, via 367
+teleconference, video conference, or other electronic means by 368
+which all participants can hear each other simultaneously and 369
+participate effectively. Attendance by such electronic means 370
+shall constitute presence in person at the meeting. 371
+(g) Each Commissioner participating at a meeting of the 372
+Interstate Commission is entitled to one vote. A majority of 373
+Commissioners shall constitute a quorum for the transaction of 374
+business, unless a larger quorum is required by the bylaws of 375
+the Interstate Commission. A Commissioner shall not delegate a 376
+vote to another Commissioner. In the absence of its 377
+Commissioner, a member state may delegate voting authority for a 378
+specified meeting to another person from that state who shall 379
+meet the requirements of subsection (d). 380
+(h) The Interstate Commission shall provide public notice 381
+of all meetings and all meetings shall be open to the public. 382
+The Interstate Commission may close a meeting, in full or in 383
+portion, where it determines by a two-thirds vote of the 384
+Commissioners present that any open meeting would be likely to: 385
+1) Relate solely to the internal personnel practice and 386
+procedures of the Interstate Commission; 387
+
+Am. S. B. No. 354 Page 15
+As Passed by the Senate
+2) Discuss matters specifically exempted from disclosure 388
+by federal statute; 389
+3) Discuss trade secrets, commercial, or financial 390
+information that is privileged or confidential; 391
+4) Involve accusing a person of a crime, or formally 392
+censuring a person; 393
+5) Discuss information of a personal nature where 394
+disclosure would constitute a clearly unwarranted invasion of 395
+personal privacy; 396
+6) Discuss investigative records compiled for law 397
+enforcement purposes; 398
+7) Specifically relate to the participation in a civil 399
+action or other legal proceeding. 400
+(i) The Interstate Commission shall keep minutes which 401
+shall fully describe all matters discussed in a meeting and 402
+shall provide a full and accurate summary of actions taken, 403
+including record of any roll call votes. 404
+(j) The Interstate Commission shall make its information 405
+and official records, to the extent not otherwise designated in 406
+the Compact or by its rules, available to the public for 407
+inspection. 408
+(k) The Interstate Commission shall establish an executive 409
+committee, which shall include officers, members, and others as 410
+determined by the bylaws. The executive committee shall have the 411
+power to act on behalf of the Interstate Commission, with the 412
+exception of rulemaking, during periods when the Interstate 413
+Commission is not in session. When acting on behalf of the 414
+Interstate Commission, the executive committee shall oversee the 415
+
+Am. S. B. No. 354 Page 16
+As Passed by the Senate
+administration of the Compact including enforcement and 416
+compliance with the provisions of the Compact, its bylaws and 417
+rules, and other such duties as necessary. 418
+(l) The Interstate Commission shall establish other 419
+committees for governance and administration of the Compact. 420
+SECTION 12. POWERS AND DUTIES OF THE INTERSTATE COMMISSION 421
+(a) Oversee and maintain the administration of the 422
+Compact; 423
+(b) Promulgate rules which shall be binding to the extent 424
+and in the manner provided for in the Compact; 425
+(c) Issue, upon the request of a member state or member 426
+board, advisory opinions concerning the meaning or 427
+interpretation of the Compact, its bylaws, rules, and actions; 428
+(d) Enforce compliance with Compact provisions, the rules 429
+promulgated by the Interstate Commission, and the bylaws, using 430
+all necessary and proper means, including but not limited to the 431
+use of judicial process; 432
+(e) Establish and appoint committees including, but not 433
+limited to, an executive committee as required by Section 11, 434
+which shall have the power to act on behalf of the Interstate 435
+Commission in carrying out its powers and duties; 436
+(f) Pay, or provide for the payment of the expenses 437
+related to the establishment, organization, and ongoing 438
+activities of the Interstate Commission; 439
+(g) Establish and maintain one or more offices; 440
+(h) Borrow, accept, hire, or contract for services of 441
+personnel; 442
+
+Am. S. B. No. 354 Page 17
+As Passed by the Senate
+(i) Purchase and maintain insurance and bonds; 443
+(j) Employ an executive director who shall have the power 444
+to employ, select or appoint employees, agents, consultants, and 445
+to determine their qualifications, define their duties, and fix 446
+their compensation; 447
+(k) Establish personnel policies and programs relating to 448
+conflicts of interest, rates of compensation, and qualification 449
+of personnel; 450
+(l) Accept donations and grants of money, equipment, 451
+supplies, materials, and services to receive, utilize, and 452
+dispose of it in a manner consistent with the conflict of 453
+interest policies established by the Interstate Commission; 454
+(m) Lease, purchase, accept contributions or donations of, 455
+or otherwise to own, hold, improve or use, any property, real, 456
+personal, or mixed; 457
+(n) Sell, convey, mortgage, pledge, lease, exchange, 458
+abandon, or otherwise dispose of any property, real, personal, 459
+or mixed; 460
+(o) Establish a budget and make expenditures; 461
+(p) Adopt a seal and bylaws governing the management and 462
+operation of the Interstate Commission; 463
+(q) Report annually to the legislatures and governors of 464
+the member states concerning the activities of the Interstate 465
+Commission during the preceding year. Such reports shall also 466
+include reports of financial audits, and financial statements, 467
+and any recommendations that may have been adopted by the 468
+Interstate Commission; 469
+(r) Coordinate education, training, and public awareness 470
+
+Am. S. B. No. 354 Page 18
+As Passed by the Senate
+regarding the Compact, its implementation, and its operation; 471
+(s) Maintain records in accordance with the bylaws; 472
+(t) Seek and obtain trademarks, copyrights, and patents; 473
+and 474
+(u) Perform such functions as may be necessary or 475
+appropriate to achieve the purpose of the Compact. 476
+SECTION 13. FINANCE POWERS 477
+(a) The Interstate Commission may levy on and collect an 478
+annual assessment from each member state to cover the cost of 479
+the operations and activities of the Interstate Commission and 480
+its staff. The total assessment must be sufficient to cover the 481
+annual budget approved each year for which revenue is not 482
+provided by other sources. The aggregate annual assessment 483
+amount shall be allocated upon a formula to be determined by the 484
+Interstate Commission, which shall promulgate a rule binding 485
+upon all member states. 486
+(b) The Interstate Commission shall not incur obligations 487
+of any kind prior to securing the funds adequate to meet the 488
+same. 489
+(c) The Interstate Commission shall not pledge the credit 490
+or any of the member states, except by, and with the authority 491
+of, the member state. 492
+(d) The Interstate Commission shall maintain financial 493
+records in accordance with the bylaws, including profit and loss 494
+statements and balance sheet reports which shall be included in 495
+the annual report of the Interstate Commission. 496
+SECTION 14. ORGANIZATION AND OPERATION OF THE INTERSTATE 497
+COMMISSION 498
+
+Am. S. B. No. 354 Page 19
+As Passed by the Senate
+(a) The Interstate Commission shall, by a majority of 499
+Commissioners present and voting, adopt bylaws to govern its 500
+conduct as may be necessary or appropriate to carry out the 501
+purposes of the Compact within twelve (12) months of the first 502
+Interstate Commission meeting. 503
+(b) The Interstate Commission shall elect or appoint 504
+annually from among its Commissioners, a chairperson, a vice- 505
+chairperson, and a treasurer, each of whom shall have such 506
+authority and duties as may be specified in the bylaws. The 507
+chairperson, or in the chairperson's absence or disability, the 508
+vice chairperson, shall preside at all meetings of the 509
+Interstate Commission. 510
+(c) Officers selected in subsection (b) shall serve 511
+without remuneration for the Interstate Commission. 512
+(d) The officers and employees of the Interstate 513
+Commission shall be immune from suit and liability, either 514
+personally or in their official capacity, for a claim for damage 515
+to or loss of property or personal injury or other civil 516
+liability caused or arising out of, or relating to, an actual or 517
+alleged act, error, or omission that occurred, or that such 518
+person had a reasonable basis for believing occurred, within the 519
+scope of the Interstate Commission employment, duties, or 520
+responsibilities; provided that such person shall not be 521
+protected from suit or liability for damage, loss, injury, or 522
+liability caused by the intentional or willful and wanton 523
+misconduct of such person. 524
+(e) The liability of the executive director and employees 525
+of the Interstate Commission or representatives of the 526
+Interstate Commission, acting within the scope of such person's 527
+employment or duties for acts, errors, or omissions occurring 528
+
+Am. S. B. No. 354 Page 20
+As Passed by the Senate
+within such person's state, may not exceed the limits of 529
+liability set forth under the constitution and laws of that 530
+state for state officials, employees, and agents. The Interstate 531
+Commission is considered to be an instrumentality of the states 532
+for the purpose of such action. Nothing in this subsection shall 533
+be construed to protect such person from suit or liability for 534
+damage, loss, injury, or liability caused by the intentional or 535
+willful and wanton misconduct of such person. 536
+(f) The Interstate Commission shall defend the executive 537
+director, its employees, and subject to the approval of the 538
+attorney general or other appropriate legal counsel of the 539
+member state represented by the Interstate Commission 540
+representative, shall defend such Interstate Commission 541
+representative in any civil action seeking to impose liability 542
+arising out of an actual or alleged act, error or omission that 543
+occurred within the scope of Interstate Commission employment, 544
+duties or responsibilities, or that the defendant had a 545
+reasonable basis for believing occurred within the scope of the 546
+Interstate Commission employment, duties, or responsibilities, 547
+provided that the actual or alleged act, error, or omission did 548
+not result from intentional or willful and wanton misconduct on 549
+the part of such person. 550
+(g) To the extent not covered by the state involved, 551
+member state, or the Interstate Commission, the representatives 552
+or employees of the Interstate Commission shall be held harmless 553
+in the amount of a settlement or judgement, including attorney's 554
+fees and costs, obtained against such persons arising out of an 555
+actual or alleged act, error, or omission that occurred within 556
+the scope of the Interstate Commission employment, duties, or 557
+responsibilities, or that such persons had a reasonable basis 558
+for believing occurred within the scope of Interstate Commission 559
+
+Am. S. B. No. 354 Page 21
+As Passed by the Senate
+employment, duties, or responsibilities, provided that the 560
+actual or alleged act, error, or omission did not result from 561
+intentional or willful and wanton misconduct on the part of such 562
+person. 563
+SECTION 15. RULEMAKING FUNCTIONS OF THE INTERSTATE 564
+COMMISSION 565
+(a) The Interstate Commission shall promulgate rules in 566
+order to effectively and efficiently achieve the purpose of the 567
+Compact. Notwithstanding the foregoing, in the event the 568
+Interstate Commission exercises its rulemaking authority in a 569
+manner that is beyond the scope of the purposes of the Compact, 570
+or the powers granted hereunder, then such an action by the 571
+Interstate Commission shall be invalid and have no force or 572
+effect. 573
+(b) Rules deemed appropriate for the operations of the 574
+Interstate Commission shall be made pursuant to the rulemaking 575
+process that substantially conforms to the "Model State 576
+Administrative Procedure Act" of 2010, and subsequent amendments 577
+thereto. 578
+(c) Not later than thirty (30) days after a rule is 579
+promulgated, any person may file a petition for judicial review 580
+of the rule in the United States District Court for the District 581
+of Columbia or the federal district where the Interstate 582
+Commission has its principal offices, provided that the filing 583
+of such a petition shall not stay or otherwise prevent the rule 584
+from becoming effective unless the court finds that the 585
+petitioner has a substantial likelihood of success. The court 586
+shall give deference to the actions of the Interstate Commission 587
+consistent with applicable law and shall not find the rule to be 588
+unlawful if the rule represents a reasonable exercise of the 589
+
+Am. S. B. No. 354 Page 22
+As Passed by the Senate
+authority granted to the Interstate Commission. 590
+SECTION 16. OVERSIGHT OF INTERSTATE COMPACT 591
+(a) The executive, legislative, and judicial branches of 592
+state government in each member state shall enforce the Compact 593
+and shall take all actions necessary and appropriate to 594
+effectuate the Compact's purposes and intent. The provisions of 595
+the Compact and the rules promulgated hereunder shall have 596
+standing as statutory law but shall not override existing state 597
+authority to regulate the practice of podiatric medicine. 598
+(b) All courts shall take judicial notice of the Compact 599
+and the rules in any judicial or administrative proceeding in a 600
+member state pertaining to the subject matter of the Compact 601
+which may affect the powers, responsibilities or actions of the 602
+Interstate Commission. 603
+(c) The Interstate Commission shall be entitled to receive 604
+all services of process in any such proceeding, and shall have 605
+standing to intervene in the proceeding for all purposes. 606
+Failure to provide service of process to the Interstate 607
+Commission shall render judgement or order void as to the 608
+Interstate Commission, the Compact, or promulgated rules. 609
+SECTION 17. ENFORCEMENT OF INTERSTATE COMPACT 610
+(a) The Interstate Commission, in the reasonable exercise 611
+of its discretion, shall enforce the provisions and rules of the 612
+Compact. 613
+(b) The Interstate Commission may, by majority vote of the 614
+Commissioners present and voting, initiate legal action in the 615
+United States Court for the District of Columbia, or, at the 616
+discretion of the Interstate Commission, in federal district 617
+where the Interstate Commission has its principal offices, to 618
+
+Am. S. B. No. 354 Page 23
+As Passed by the Senate
+enforce compliance with the provisions of the Compact, and its 619
+promulgated rules and bylaws, against a member state in default. 620
+The relief sought may include both injunctive relief and 621
+damages. In the event judicial enforcement is necessary, the 622
+prevailing party shall be awarded all costs of such litigation 623
+including reasonable attorney's fees. 624
+(c) The remedies herein shall not be the exclusive 625
+remedies of the Interstate Commission. The Interstate Commission 626
+may avail itself of any other remedies available under state law 627
+or regulation of a profession. 628
+SECTION 18. DEFAULT PROCEDURES 629
+(a) The grounds for default include, but are not limited 630
+to, failure of a member board to perform such obligations or 631
+responsibilities imposed upon it by the Compact, or the rules 632
+and bylaws of the Interstate Commission promulgated under the 633
+Compact. 634
+(b) If the Interstate Commission determines that a member 635
+state has defaulted in the performance of its obligations or 636
+responsibilities under the Compact, or the bylaws or promulgated 637
+rules, the Interstate Commission shall: 638
+1) Provide written notice to the defaulting state and 639
+other member states, of the nature of the default, the means of 640
+curing the default, and any action taken by the Interstate 641
+Commission. The Interstate Commission shall specify the 642
+conditions by which the defaulting state must cure its default; 643
+and 644
+2) Provide remedial training and specific technical 645
+assistance regarding the default. 646
+(c) If the defaulting state fails to cure the default, the 647
+
+Am. S. B. No. 354 Page 24
+As Passed by the Senate
+defaulting state shall be terminated from the Compact upon an 648
+affirmative vote of the majority of the Commissioners present 649
+and voting, and all rights, privileges, and benefits conferred 650
+by the Compact shall terminate on the effective date of 651
+termination. A cure of the default does not relieve the 652
+offending state of obligations or liabilities incurred during 653
+the period of default. 654
+(d) Termination of membership in the Compact shall be 655
+imposed only after all other means of securing compliance have 656
+been exhausted. Notice of intent to terminate shall be given by 657
+the Interstate Commission to the governor, the majority and 658
+minority leaders of the defaulting state's legislature, and each 659
+of the member states. 660
+(e) The Interstate Commission shall establish rules and 661
+procedures to address licenses and podiatric physicians that are 662
+materially impacted by the termination of a member state, or the 663
+withdrawal of a member state. 664
+(f) The member state which has been terminated is 665
+responsible for all dues, obligations, and liabilities incurred 666
+through the effective date of termination including obligations, 667
+the performance of which extends beyond the effective date of 668
+termination. 669
+(g) The Interstate Commission shall not bear any costs 670
+relating to any state that has been found to be in default or 671
+which has been terminated from the Compact, unless otherwise 672
+mutually agreed upon in writing between the Interstate 673
+Commission and the defaulting state. 674
+(h) The defaulting state may appeal the action of the 675
+Interstate Commission by petitioning the United States District 676
+
+Am. S. B. No. 354 Page 25
+As Passed by the Senate
+Court for the District of Columbia or the federal district where 677
+the Interstate Commission has its principal offices. The 678
+prevailing party shall be awarded all costs of litigation 679
+including reasonable attorney's fees. 680
+SECTION 19. DISPUTE RESOLUTION 681
+(a) The Interstate Commission shall attempt, upon the 682
+request of a member state, to resolve disputes which are subject 683
+to the Compact and which arise among member states or member 684
+boards. 685
+(b) The Interstate Commission shall promulgate rules 686
+providing for both mediation and binding dispute resolution as 687
+appropriate. 688
+SECTION 20. MEMBER STATES, EFFECTIVE DATE AND AMENDMENT 689
+(a) Any state is eligible to become a member of the 690
+Compact. 691
+(b) The Compact shall become effective and binding upon 692
+legislative enactment of the Compact into law by no less than 693
+four (4) states. Thereafter, it shall become effective and 694
+binding on a state upon enactment of the Compact into law by 695
+that state. 696
+(c) The governors of non-member states, or their 697
+designees, shall be welcome to participate in the activities of 698
+the Interstate Commission on a non-voting basis prior to 699
+adoption of the Compact by all states. 700
+(d) The Interstate Commission may propose amendments to 701
+the Compact for enactment by the member states. No amendment 702
+shall become effective and binding upon the Interstate 703
+Commission and other member states unless and until it is 704
+
+Am. S. B. No. 354 Page 26
+As Passed by the Senate
+enacted into law by unanimous consent of the member states. 705
+SECTION 21. WITHDRAWAL 706
+(a) Once effective, the Compact shall continue in force 707
+and remain binding upon each and every member state; provided 708
+that a member state may withdraw from the Compact by 709
+specifically repealing the statute which enacted the Compact 710
+into law. 711
+(b) Withdrawal from the Compact shall be by the enactment 712
+of a statute repealing the same, but shall not take effect until 713
+one (1) year after the effective date of such statute and until 714
+written notice of the withdrawal has been given by the 715
+withdrawing state to the governor of each other member state. 716
+(c) The withdrawing state shall immediately notify the 717
+chairperson of the Interstate Commission in writing upon the 718
+introduction of legislation repealing the Compact in the 719
+withdrawing state. 720
+(d) The Interstate Commission shall notify the other 721
+member states of the withdrawing state's intent to withdraw 722
+within sixty (60) days of its receipt of notice provided under 723
+subsection (c). 724
+(e) The withdrawing state is responsible for all dues, 725
+obligations and liabilities incurred throughout the effective 726
+date of withdrawal, including obligations, the performance of 727
+which extend beyond the effective date of withdrawal. 728
+(f) Reinstatement following withdrawal of a member state 729
+shall occur upon the withdrawing date reenacting the Compact or 730
+upon such later date as determined by the Interstate Commission. 731
+(g) The Interstate Commission is authorized to develop 732
+
+Am. S. B. No. 354 Page 27
+As Passed by the Senate
+rules to address the impact of the withdrawal of a member state 733
+on licenses granted in other member states to podiatric 734
+physicians who designated the withdrawing member state as the 735
+state of principal license. 736
+SECTION 22. DISSOLUTION 737
+(a) The Compact shall be dissolved effective upon the date 738
+of the withdrawal or default of the member state which reduces 739
+the membership of the Compact to one (1) member state. 740
+(b) Upon the dissolution of the Compact, the Compact 741
+becomes null and void and shall be of no further force or 742
+effect, and the business and affairs of the Interstate 743
+Commission shall be concluded, and surplus funds shall be 744
+distributed in accordance with the bylaws. 745
+SECTION 23. SEVERABILITY AND CONSTRUCTION 746
+(a) The provisions of the Compact shall be severable, and 747
+if any phrase, clause, sentence, or provision is deemed 748
+unenforceable, the remaining provisions of the Compact shall be 749
+enforceable. 750
+(b) The provisions of the Compact shall be liberally 751
+construed to effectuate its purposes. 752
+(c) Nothing in the Compact shall be construed to prohibit 753
+the applicability of other interstate compacts to which the 754
+member states are members. 755
+SECTION 24. BINDING EFFECT OF COMPACT AND OTHER LAWS 756
+(a) Nothing herein prevents the enforcement of any other 757
+law of a member state that is not inconsistent with the Compact. 758
+(b) All laws in a member state in conflict with the 759
+
+Am. S. B. No. 354 Page 28
+As Passed by the Senate
+Compact are superseded to the extent of the conflict. 760
+(c) All lawful actions of the Interstate Commission, 761
+including all rules and bylaws promulgated by the Commission, 762
+are binding upon all member states. 763
+(d) All agreements between the Interstate Commission and 764
+the member states are binding in accordance with their terms. 765
+(e) In the event of any provision of the Compact that 766
+exceeds the constitutional limits imposed on the legislature of 767
+any member state, such provision shall be ineffective to the 768
+extent of the conflict with the constitutional provision in 769
+question in that member state. 770
+Sec. 4731.121. Not later than thirty days after the 771
+"Interstate Podiatric Medical Licensure Compact" is entered into 772
+under section 4731.12 of the Revised Code, the state medical 773
+board, in accordance with section 11 of the compact, shall 774
+select one individual to serve as a commissioner to the 775
+interstate medical licensure compact commission created under 776
+the compact. The board shall fill any vacancy in this position 777
+not later than thirty days after the vacancy occurs. 778

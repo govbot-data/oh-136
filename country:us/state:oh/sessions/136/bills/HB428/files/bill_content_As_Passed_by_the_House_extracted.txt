@@ -1,8 +1,87 @@
-Title: None
+Title: 
 Official Title: 
 Source: versions - As Passed by the House
-Media Type: text/html
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
 
-As Passed by the House 136th General Assembly Regular Session	Am. H. B. No. 428 2025-2026 Representatives Thomas, D., Williams Cosponsors: Representatives Click, King, Glassburn, Brennan, Bird, Dovilla, Ghanbari, Gross, Hall, D., John, Klopfenstein, Lear, Mathews, A., Miller, K., Mullins, Piccolantonio, Ritter, Robb Blasdel, Schmidt, Sigrist, Young To amend sections 9.481, 735.01, and 737.01 of the Revised Code regarding residency requirements for the city director of public service and the city director of public safety. BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO: Section 1. That sections 9.481, 735.01, and 737.01 of the Revised Code be amended to read as follows: Sec. 9.481. (A) As used in this section: (1) "Political subdivision" has the same meaning as in section 2743.01 of the Revised Code. (2) "Volunteer" means a person who is not paid for service or who is employed on less than a permanent full-time basis. (B)(1) Except as otherwise provided in division (B)(2) of this section, no political subdivision shall require any of its employees, as a condition of employment, to reside in any specific area of the state. (2)(a) Division (B)(1) of this section does not apply to a volunteer. (b) To ensure adequate response times by certain employees of political subdivisions to emergencies or disasters while ensuring that those employees generally are free to reside throughout the state, the electors of any political subdivision may file an initiative petition to submit a local law to the electorate, or the legislative authority of the political subdivision may adopt an ordinance or resolution, that requires any individual employed by that political subdivision, as a condition of employment, to reside either in the county where the political subdivision is located or in any adjacent county in this state. For the purposes of this section, an initiative petition shall be filed and considered as provided in sections 731.28 and 731.31 of the Revised Code, except that the fiscal officer of the political subdivision shall take the actions prescribed for the auditor or clerk if the political subdivision has no auditor or clerk, and except that references to a municipal corporation shall be considered to be references to the applicable political subdivision. (c) The legislative authority of a city may adopt an ordinance to require the director of public service under section 735.01 of the Revised Code or the director of public safety under section 737.01 of the Revised Code to reside within the city not later than six months after the director's appointment. (C) Except as otherwise provided in division (B)(2) of this section, employees of political subdivisions of this state have the right to reside any place they desire. Sec. 735.01. In each city there shall be a department of public service which shall be administered by a director of public service. The director shall be appointed by the mayor and need not be a resident of the city at the time of his appointment but shall become a resident thereof within six months after his appointment unless such residence requirement is waived by ordinance. HeThe director shall make rules and regulations for the administration of the affairs under histhe director's supervision. Sec. 737.01. In each city there shall be a department of public safety, which shall be administered by a director of public safety. The director shall be appointed by the mayor and need not be a resident of the city at the time of his appointment but shall become a resident thereof within six months after his appointment unless such residence requirement is waived by ordinance. Section 2. That existing sections 9.481, 735.01, and 737.01 of the Revised Code are hereby repealed.
+As Passed by the House
+136th General Assembly
+Regular Session Am. H. B. No. 428
+2025-2026
+Representatives Thomas, D., Williams
+Cosponsors: Representatives Click, King, Glassburn, Brennan, Bird, Dovilla,
+Ghanbari, Gross, Hall, D., John, Klopfenstein, Lear, Mathews, A., Miller, K.,
+Mullins, Piccolantonio, Ritter, Robb Blasdel, Schmidt, Sigrist, Young
+To amend sections 9.481, 735.01, and 737.01 of the 1
+Revised Code regarding residency requirements 2
+for the city director of public service and the 3
+city director of public safety. 4
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO:
+Section 1. That sections 9.481, 735.01, and 737.01 of the 5
+Revised Code be amended to read as follows: 6
+Sec. 9.481. (A) As used in this section: 7
+(1) "Political subdivision" has the same meaning as in 8
+section 2743.01 of the Revised Code. 9
+(2) "Volunteer" means a person who is not paid for service 10
+or who is employed on less than a permanent full-time basis. 11
+(B)(1) Except as otherwise provided in division (B)(2) of 12
+this section, no political subdivision shall require any of its 13
+employees, as a condition of employment, to reside in any 14
+specific area of the state. 15
+(2)(a) Division (B)(1) of this section does not apply to a 16
+volunteer. 17
+
+Am. H. B. No. 428 Page 2
+As Passed by the House
+(b) To ensure adequate response times by certain employees 18
+of political subdivisions to emergencies or disasters while 19
+ensuring that those employees generally are free to reside 20
+throughout the state, the electors of any political subdivision 21
+may file an initiative petition to submit a local law to the 22
+electorate, or the legislative authority of the political 23
+subdivision may adopt an ordinance or resolution, that requires 24
+any individual employed by that political subdivision, as a 25
+condition of employment, to reside either in the county where 26
+the political subdivision is located or in any adjacent county 27
+in this state. For the purposes of this section, an initiative 28
+petition shall be filed and considered as provided in sections 29
+731.28 and 731.31 of the Revised Code, except that the fiscal 30
+officer of the political subdivision shall take the actions 31
+prescribed for the auditor or clerk if the political subdivision 32
+has no auditor or clerk, and except that references to a 33
+municipal corporation shall be considered to be references to 34
+the applicable political subdivision. 35
+(c) The legislative authority of a city may adopt an 36
+ordinance to require the director of public service under 37
+section 735.01 of the Revised Code or the director of public 38
+safety under section 737.01 of the Revised Code to reside within 39
+the city not later than six months after the director's 40
+appointment. 41
+(C) Except as otherwise provided in division (B)(2) of 42
+this section, employees of political subdivisions of this state 43
+have the right to reside any place they desire. 44
+Sec. 735.01. In each city there shall be a department of 45
+public service which shall be administered by a director of 46
+public service. The director shall be appointed by the mayor and 47
+
+Am. H. B. No. 428 Page 3
+As Passed by the House
+need not be a resident of the city at the time of his 48
+appointment but shall become a resident thereof within six 49
+months after his appointment unless such residence requirement 50
+is waived by ordinance. HeThe director shall make rules and 51
+regulations for the administration of the affairs under histhe 52
+director's supervision. 53
+Sec. 737.01. In each city there shall be a department of 54
+public safety, which shall be administered by a director of 55
+public safety. The director shall be appointed by the mayor and 56
+need not be a resident of the city at the time of his 57
+appointment but shall become a resident thereof within six 58
+months after his appointment unless such residence requirement 59
+is waived by ordinance. 60
+Section 2. That existing sections 9.481, 735.01, and 61
+737.01 of the Revised Code are hereby repealed. 62

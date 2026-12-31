@@ -1,10 +1,1089 @@
-Title: hb220_04_PS
+Title: 
 Official Title: 
 Source: versions - As Passed by the Senate
-Media Type: text/html
-Extracted With: BeautifulSoup html.parser
-Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
 
-hb220_04_PS As Passed by the Senate 136th General Assembly Regular Session	Am. Sub. H. B. No. 220 2025-2026 Representative Workman Cosponsors: Representatives Brennan, Brewer, Click, Cockley, Daniels, Glassburn, Lett, Miller, J., Miller, K., Mohamed, Oelslager, Piccolantonio, Rader, Russo, Salvo, Schmidt, Sweeney, Troy, White, A., Williams Senators Antonio, Cirino, Craig, DeMora, Johnson, Schaffer To amend sections 1751.72, 3923.041, and 5160.34 of the Revised Code regarding health insurance and Medicaid program prior authorization requirements. BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO: Section 1. That sections 1751.72, 3923.041, and 5160.34 of the Revised Code be amended to read as follows: Sec. 1751.72. (A) As used in this section: (1) "Chronic condition" means a medical condition that has persisted after reasonable efforts have been made to relieve or cure its cause and has continued, either continuously or episodically, for longer than six continuous months. (2) "Clinical peer" means a health care practitioner in the same, or in a similar, specialty that typically manages the medical condition, procedure, or treatment under review. (3) "Covered person" means a person receiving coverage for health services under a policy, contract, or agreement issued by a health insuring corporation. (4) "Emergency services" has the same meaning as in section 1753.28 of the Revised Code. (5) "Fraudulent or materially incorrect information" means any type of intentional deception or misrepresentation made by a person with the knowledge that the deception could result in some unauthorized benefit to the covered person in question. (6) "Health care practitioner" has the same meaning as in section 3701.74 of the Revised Code. (7) "NCPDP SCRIPT standard" means the national council for prescription drug programs SCRIPT standard version 201310 or the most recent standard adopted by the the United States department of health and human services. (8) "Prior authorization requirement" means any practice implemented by a health insuring corporation in which coverage of a health care service, device, or drug is dependent upon a covered person or a health care practitioner obtaining approval from the health insuring corporation prior to the service, device, or drug being performed, received, or prescribed, as applicable. "Prior authorization" includes prospective or utilization review procedures conducted prior to providing a health care service, device, or drug. (9) "Urgent care services" means a medical care or other service for a condition where application of the timeframe for making routine or non-life threatening care determinations is either of the following: (a) Could seriously jeopardize the life, health, or safety of the patient or others due to the patient's psychological state; (b) In the opinion of a practitioner with knowledge of the patient's medical or behavioral condition, would subject the patient to adverse health consequences without the care or treatment that is the subject of the request. (10) "Utilization review" and "utilization review organization" have the same meanings as in section 1751.77 of the Revised Code. (B) If a policy, contract, or agreement issued by a health insuring corporation contains a prior authorization requirement, then all of the following apply: (1) On or before January 1, 2018, the health insuring corporation shall permit health care practitioners to access the prior authorization form through the applicable electronic software system. (2)(a) For policies issued on or after January 1, 2018, the health insuring corporation or other payer acting on behalf of the health insuring corporation, shall accept prior authorization requests through a secure electronic transmission. (b) For policies issued on or after January 1, 2018, the health insuring corporation, a pharmacy benefit manager responsible for handling prior authorization requests, or other payer acting on behalf of the health insuring corporation shall accept and respond to prior prescription benefit authorization requests through a secure electronic transmission using NCPDP SCRIPT standard ePA transactions, and for prior medical benefit authorization requests through a secure electronic transmission using standards established by the council for affordable quality health care on operating rules for information exchange or its successor. (c) For purposes of division (B)(2) of this section, neither of the following shall be considered a secure electronic transmission: (i) A facsimile; (ii) A proprietary payer portal for prescription drug requests that does not use NCPDP SCRIPT standard. (3) For policies issued on or after January 1, 2018, a health care practitioner and health insuring corporation may enter into a contractual arrangement under which the health insuring corporation agrees to process prior authorization requests that are not submitted electronically because of the financial hardship that electronic submission of prior authorization requests would create for the health care practitioner or if internet connectivity is limited or unavailable where the health care practitioner is located. (4)(a) For policies issued on or after January 1, 2018, if the health care practitioner submits the request for prior authorization as described in divisions (B)(1) and (2) of this section, the health insuring corporation shall respond to all prior authorization requests within forty-eight hours for urgent care services, or ten calendar days for any prior authorization request that is not for an urgent care service, of the time the request is received by the health insuring corporation. Division (B)(4) of this section does not apply to emergency services. (b) The response required under division (B)(4)(a) of this section shall indicate whether the request is approved or denied. If the prior authorization is denied, the health insuring corporation shall provide the specific reason for the denial. (c) If the prior authorization request is incomplete, the health insuring corporation shall indicate the specific additional information that is required to process the request. (5)(a) For policies issued on or after January 1, 2018, if a health care practitioner submits a prior authorization request as described in divisions (B)(1) and (2) of this section, the health insuring corporation shall provide an electronic receipt to the health care practitioner acknowledging that the prior authorization request was received. (b) For policies issued on or after January 1, 2018, if a health insuring corporation requests additional information that is required to process a prior authorization request as described in division (B)(4)(c) of this section, the health care practitioner shall provide an electronic receipt to the health insuring corporation acknowledging that the request for additional information was received. (6)(a) For policies issued on or after January 1, 2017, for a prior approval related to a chronic condition, the health insuring corporation shall honor a prior authorization approval for an approved drug for the lesser of the following from the date of the approval: (i) Twelve months; (ii) The last day of the covered person's eligibility under the policy, contract, or agreement. (b) The duration of all other prior authorization approvals shall be dictated by the policy, contract, or agreement issued by the health insuring corporation. (c) A health insuring corporation may, in relation to a prior approval under division (B)(6)(a) of this section, require a health care practitioner to submit information to the health insuring corporation indicating that the patient's chronic condition has not changed. (i) The request for information by the health insuring corporation and the response by the health care practitioner shall be in an electronic format, which may be by electronic mail or other electronic communication. (ii) The frequency of the submission of requested information shall be consistent with medical or scientific evidence as defined in section 3922.01 of the Revised Code, but shall not be required more frequently than quarterly. (iii) If the health care practitioner does not respond within five calendar days from the date the request was received, the health insuring corporation may terminate the twelve-month approval. (d) A twelve-month approval provided under division (B)(6)(a) of this section is no longer valid and automatically terminates if there are changes to federal or state laws or federal regulatory guidance or compliance information prescribing that the drug in question is no longer approved or safe for the intended purpose. (e) A twelve-month approval provided under division (B)(6)(a) of this section does not apply to and is not required for any of the following: (i) Medications that are prescribed for a non-maintenance condition; (ii) Medications that have a typical treatment of less than one year; (iii) Medications that require an initial trial period to determine effectiveness and tolerability, beyond which a one-year, or greater, prior authorization period will be given; (iv) Medications where there is medical or scientific evidence as defined in section 3922.01 of the Revised Code that do not support a twelve-month prior approval; (v) Medications that are a schedule I or II controlled substance or any opioid analgesic or benzodiazepine, as defined in section 3719.01 of the Revised Code; (vi) Medications that are not prescribed by an in-network provider as part of a care management program. (7) For policies issued on or after January 1, 2017, a health insuring corporation may, but is not required to, provide the twelve-month approval prescribed in division (B)(6)(a) of this section for a prescription drug that meets either of the following: (a) The drug is prescribed or administered to treat a rare medical condition and pursuant to medical or scientific evidence as defined in section 3922.01 of the Revised Code. (b) Medications that are controlled substances not included in division (B)(6)(e)(v) of this section. For purposes of division (B)(7) of this section, "rare medical condition" means any disease or condition that affects fewer than two hundred thousand individuals in the United States. (8) Nothing in division (B)(6) or (7) of this section prohibits the substitution, in accordance with section 4729.38 of the Revised Code, of any drug that has received a twelve-month approval under division (B)(6)(a) of this section when there is a release of either of the following: (a) A United States food and drug administration approved comparable brand product or a generic counterpart of a brand product that is listed as therapeutically equivalent in the United States food and drug administration's publication titled approved drug products with therapeutic equivalence evaluations; (b) An interchangeable biological product, as defined in section 3715.01 of the Revised Code. (9)(a) For policies issued on or after January 1, 2017, upon written request, a health insuring corporation shall permit a retrospective review for a claim that is submitted for a service where prior authorization was required but not obtained if the service in question meets all of the following: (i) The service is directly related to another service for which prior approval has already been obtained and that has already been performed. (ii) The new service was not known to be needed at the time the original prior authorized service was performed. (iii) The need for the new service was revealed at the time the original authorized service was performed. (b) Once the written request and all necessary information is received, the health insuring corporation shall review the claim for coverage and medical necessity. The health insuring corporation shall not deny a claim for such a new service based solely on the fact that a prior authorization approval was not received for the new service in question. (10)(a) For policies issued on or after January 1, 2017, the health insuring corporation shall disclose to all participating health care practitioners any new prior authorization requirement at least thirty days prior to the effective date of the new requirement. (b) The notice may be sent via electronic mail or standard mail and shall be conspicuously entitled "Notice of Changes to Prior Authorization Requirements." The notice is not required to contain a complete listing of all changes made to the prior authorization requirements, but shall include specific information on where the health care practitioner may locate the information on the health insuring corporation's web site or, if applicable, the health insuring corporation's portal. (c) All participating health care practitioners shall promptly notify the health insuring corporation of any changes to the health care practitioner's electronic mail or standard mail address. (11)(a) For policies issued on or after January 1, 2017, the health insuring corporation shall make available to all participating health care practitioners on its web site or provider portal a listing of its prior authorization requirements, including specific information or documentation that a practitioner must submit in order for the prior authorization request to be considered complete. (b) The health insuring corporation shall make available on its web site information about the policies, contracts, or agreements offered by the health insuring corporation that clearly identifies specific services, drugs, or devices to which a prior authorization requirement exists. (12) For policies issued on or after January 1, 2018, the health insuring corporation shall establish a streamlined appeal process relating to adverse prior authorization determinations that shall include all of the following: (a) For urgent care services, the appeal shall be considered within forty-eight hours after the health insuring corporation receives the appeal. (b) For all other matters, the appeal shall be considered within ten calendar days after the health insuring corporation receives the appeal. (c) The appeal shall be between the health care practitioner requesting the service in question and a clinical peer and, for policies delivered, issued for delivery, or renewed on or after the effective date of this amendment, the health insuring corporation shall identify the specialty and relevant qualifications of the clinical peer who evaluates the appeal. (d) If the appeal does not resolve the disagreement, either the covered person or an authorized representative as defined in section 3922.01 of the Revised Code may request an external review under Chapter 3922. of the Revised Code to the extent Chapter 3922. of the Revised Code is applicable. (e) For policies delivered, issued for delivery, or renewed on or after the effective date of this amendment, the health insuring corporation shall not charge a fee for appealing an adverse prior authorization determination. (C) For policies issued on or after January 1, 2017, except in cases of fraudulent or materially incorrect information, a health insuring corporation shall not retroactively deny a prior authorization for a health care service, drug, or device including, for policies delivered, issued for delivery, or renewed on or after the effective date of this amendment, a prior authorization for mental health or substance use disorder treatment, when all of the following are met: (1) The health care practitioner submits a prior authorization request to the health insuring corporation for a health care service, drug, or device. (2) The health insuring corporation approves the prior authorization request after determining that all of the following that apply to the policy are true: (a) The patient is eligible under the health benefit plan. (b) The health care service, drug, or device is covered under the patient's health benefit plan. (c) The For policies delivered, issued for delivery, or renewed before the effective date of this amendment, the health care service, drug, or device meets the health insuring corporation's standards for medical necessity and prior authorization. (3) The health care practitioner renders the health care service, drug, or device pursuant to the approved prior authorization request and all of the terms and conditions of the health care practitioner's contract with the health insuring corporation. (4) On the date the health care practitioner renders the prior approved health care service, drug, or device, all of the following are true: (a) The patient is eligible under the health benefit plan. (b) The patient's condition or circumstances related to the patient's care has not changed. (c) The health care practitioner submits an accurate claim that matches the information submitted by the health care practitioner in the approved prior authorization request. (5) If the health care practitioner submits a claim that includes an unintentional error and the error results in a claim that does not match the information originally submitted by the health care practitioner in the approved prior authorization request, upon receiving a denial of services from the health insuring corporation, the health care practitioner may resubmit the claim pursuant to division (C) of this section with the information that matches the information included in the approved prior authorization. (D) Any provision of a contractual arrangement entered into between a health insuring corporation and a health care practitioner or beneficiary that is contrary to divisions (A) to (C) of this section is unenforceable. (E) For policies issued on or after January 1, 2017, committing a series of violations of this section that, taken together, constitute a practice or pattern shall be considered an unfair and deceptive practice under sections 3901.19 to 3901.26 of the Revised Code. (F) The superintendent of insurance may adopt rules in accordance with Chapter 119. of the Revised Code as necessary to implement the provisions of this section. (G) This section does not apply to any of the following types of coverage: a policy, contract, certificate, or agreement that covers only a specified accident, accident only, credit, dental, disability income, long-term care, hospital indemnity, supplemental coverage as described in section 3923.37 of the Revised Code, specified disease, or vision care; a dental benefit that is offered as a part of a policy, contract, certificate, or agreement offered by a health insuring corporation; coverage issued as a supplement to liability insurance; insurance arising out of workers' compensation or similar law; automobile medical payment insurance; insurance under which benefits are payable with or without regard to fault and which is statutorily required to be contained in any liability insurance policy or equivalent self-insurance; a medicare supplement policy of insurance as defined by the superintendent of insurance by rule; coverage under a plan through medicare or the federal employees benefit program; or any coverage issued under Chapter 55 of Title 10 of the United States Code and any coverage issued as a supplement to that coverage. Sec. 3923.041. (A) As used in this section: (1) "Chronic condition" means a medical condition that has persisted after reasonable efforts have been made to relieve or cure its cause and has continued, either continuously or episodically, for longer than six continuous months. (2) "Clinical peer" means a health care practitioner in the same or in a similar, specialty that typically manages the medical condition, procedure, or treatment under review. (3) "Covered person" means a person receiving coverage for health services under a policy of sickness and accident insurance or a public employee benefit plan. (4) "Emergency service" has the same meaning as in section 1753.28 of the Revised Code. (5) "Fraudulent or materially incorrect information" means any type of intentional deception or misrepresentation made by a person with the knowledge that the deception could result in some unauthorized benefit to the covered person in question. (6) "Health care practitioner" has the same meaning as in section 3701.74 of the Revised Code. (7) "NCPDP SCRIPT standard" means the national council for prescription drug programs SCRIPT standard version 201310 or the most recent standard adopted by the United States department of health and human services. (8) "Prior authorization requirement" means any practice implemented by either a sickness and accident insurer or a public employee benefit plan in which coverage of a health care service, device, or drug is dependent upon a covered person or a health care practitioner obtaining approval from the insurer or plan prior to the service, device, or drug being performed, received, or prescribed, as applicable. "Prior authorization" includes prospective or utilization review procedures conducted prior to providing a health care service, device, or drug. (9) "Urgent care services" means a medical care or other service for a condition where application of the timeframe for making routine or non-life threatening care determinations is either of the following: (a) Could seriously jeopardize the life, health, or safety of the patient or others due to the patient's psychological state; (b) In the opinion of a practitioner with knowledge of the patient's medical or behavioral condition, would subject the patient to adverse health consequences without the care or treatment that is the subject of the request. (10) "Utilization review" and "utilization review organization" have the same meanings as in section 1751.77 of the Revised Code. (B) If a policy issued by a sickness and accident insurer or a public employee benefit plan contains a prior authorization requirement, then all of the following apply: (1) For policies issued on or after January 1, 2018, the insurer or plan shall permit health care practitioners to access the prior authorization form through the applicable electronic software system. (2)(a) For policies issued on or after January 1, 2018, the insurer or plan, or other payer acting on behalf of the insurer or plan, to accept prior authorization requests through a secure electronic transmission. (b) For policies issued on or after January 1, 2018, the insurer or plan, a pharmacy benefit manager responsible for handling prior authorization requests, or other payer acting on behalf of the insurer or plan shall accept and respond to prior prescription benefit authorization requests through a secure electronic transmission using NCPDP SCRIPT standard ePA transactions, and for prior medical benefit authorization requests through a secure electronic transmission using standards established by the council for affordable quality health care on operating rules for information exchange or its successor. (c) For purposes of division (B)(2) of this section, neither of the following shall be considered a secure electronic transmission: (i) A facsimile; (ii) A proprietary payer portal for prescription drug requests that does not use NCPDP SCRIPT standard. (3) For policies issued on or after January 1, 2018, a health care practitioner and an insurer or plan may enter into a contractual arrangement under which the insurer or plan agrees to process prior authorization requests that are not submitted electronically because of the financial hardship that electronic submission of prior authorization requests would create for the health care practitioner or if internet connectivity is limited or unavailable where the health care practitioner is located. (4)(a) For policies issued on or after January 1, 2018, if the health care practitioner submits the request for prior authorization electronically as described in divisions (B)(1) and (2) of this section, the insurer or plan shall respond to all prior authorization requests within forty-eight hours for urgent care services, or ten calendar days for any prior authorization request that is not for an urgent care service, of the time the request is received by the insurer or plan. Division (B)(4) of this section does not apply to emergency services. (b) The response required under division (B)(4)(a) of this section shall indicate whether the request is approved or denied. If the prior authorization is denied, the insurer or plan shall provide the specific reason for the denial. (c) If the prior authorization request is incomplete, the insurer or plan shall indicate the specific additional information that is required to process the request. (5)(a) For policies issued on or after January 1, 2018, if a health care practitioner submits a prior authorization request as described in divisions (B)(1) and (2) of this section, the insurer or plan shall provide an electronic receipt to the health care practitioner acknowledging that the prior authorization request was received. (b) For policies issued on or after January 1, 2018, if an issuer or plan requests additional information that is required to process a prior authorization request as described in division (B)(4)(c) of this section, the health care practitioner shall provide an electronic receipt to the issuer or plan acknowledging that the request for additional information was received. (6)(a) For policies issued on or after January 1, 2017, for a prior approval related to a chronic condition, the insurer or plan shall honor a prior authorization approval for an approved drug for the lesser of the following from the date of the approval: (i) Twelve months; (ii) The last day of the covered person's eligibility under the policy or plan. (b) The duration of all other prior authorization approvals shall be dictated by the policy or plan. (c) An insurer or plan, in relation to prior approval under division (B)(6)(a) of this section, may require a health care practitioner to submit information to the insurer or plan indicating that the patient's chronic condition has not changed. (i) The request for information by the insurer or plan and the response by the health care practitioner shall be in an electronic format, which may be by electronic mail or other electronic communication. (ii) The frequency of the submission of requested information shall be consistent with medical or scientific evidence, as defined in section 3922.01 of the Revised Code, but shall not be required more frequently than quarterly. (iii) If the health care practitioner does not respond within five calendar days from the date the request was received, the insurer or plan may terminate the twelve-month approval. (d) A twelve-month approval provided under division (B)(6)(a) of this section is no longer valid and automatically terminates if there are changes to federal or state laws or federal regulatory guidance or compliance information prescribing that the drug in question is no longer approved or safe for the intended purpose. (e) A twelve-month approval provided under division (B)(6)(a) of this section does not apply to and is not required for any of the following: (i) Medications that are prescribed for a non-maintenance condition; (ii) Medications that have a typical treatment of less than one year; (iii) Medications that require an initial trial period to determine effectiveness and tolerability, beyond which a one-year, or greater, prior authorization period will be given; (iv) Medications where there is medical or scientific evidence as defined in section 3922.01 of the Revised Code that do not support a twelve-month prior approval; (v) Medications that are a schedule I or II controlled substance or any opioid analgesic or benzodiazepine, as defined in section 3719.01 of the Revised Code; (vi) Medications that are not prescribed by an in-network provider as part of the care management program. (7) For policies issued on or after January 1, 2017, an insurer or plan may, but is not required to, provide the twelve-month approval prescribed in division (B)(6)(a) of this section for a prescription drug that meets either of the following: (a) The drug is prescribed or administered to treat a rare medical condition and pursuant to medical or scientific evidence as defined in section 3922.01 of the Revised Code. (b) Medications that are controlled substances not included in division (B)(6)(e)(v) of this section. For purposes of division (B)(7) of this section, "rare medical condition" means any disease or condition that affects fewer than two hundred thousand individuals in the United States. (8) Nothing in division (B)(6) or (7) of this section prohibits the substitution, in accordance with section 4729.38 of the Revised Code, of any drug that has received a twelve-month approval under division (B)(6)(a) of this section when there is a release of either of the following: (a) A United States food and drug administration approved comparable brand product or a generic counterpart of a brand product that is listed as therapeutically equivalent in the United States food and drug administration's publication titled approved drug products with therapeutic equivalence evaluations; (b) An interchangeable biological product, as defined in section 3715.01 of the Revised Code. (9)(a) For policies issued on or after January 1, 2017, upon written request, an insurer or plan shall permit a retrospective review for a claim that is submitted for a service where prior authorization was required but not obtained if the service in question meets all of the following: (i) The service is directly related to another service for which prior approval has already been obtained and that has already been performed. (ii) The new service was not known to be needed at the time the original prior authorized service was performed. (iii) The need for the new service was revealed at the time the original authorized service was performed. (b) Once the written request and all necessary information is received, the insurer or plan shall review the claim for coverage and medical necessity. The insurer or plan shall not deny a claim for such a new service based solely on the fact that a prior authorization approval was not received for the new service in question. (10)(a) For policies issued on or after January 1, 2017, the insurer or plan shall disclose to all participating health care practitioners any new prior authorization requirement at least thirty days prior to the effective date of the new requirement. (b) The notice may be sent via electronic mail or standard mail and shall be conspicuously entitled "Notice of Changes to Prior Authorization Requirements." The notice is not required to contain a complete listing of all changes made to the prior authorization requirements, but shall include specific information on where the health care practitioner may locate the information on the insurer or plan's web site or, if applicable, the insurer's or plan's portal. (c) All participating health care practitioners shall promptly notify the insurer or plan of any changes to the health care practitioner's electronic mail or standard mail address. (11)(a) For policies issued on or after January 1, 2017, the insurer or plan shall make available to all participating health care practitioners on its web site or provider portal a listing of its prior authorization requirements, including specific information or documentation that a practitioner must submit in order for the prior authorization request to be considered complete. (b) The insurer or plan shall make available on its web site information about the policies, contracts, or agreements offered by the insurer or plan that clearly identifies specific services, drugs, or devices to which a prior authorization requirement exists. (12) For policies issued on or after January 1, 2018, the insurer or plan shall establish a streamlined appeal process relating to adverse prior authorization determinations that shall include all of the following: (a) For urgent care services, the appeal shall be considered within forty-eight hours after the insurer or plan receives the appeal. (b) For all other matters, the appeal shall be considered within ten calendar days after the insurer or plan receives the appeal. (c) The appeal shall be between the health care practitioner requesting the service in question and a clinical peer and, for policies delivered, issued for delivery, or renewed on or after the effective date of this amendment, the insurer or plan shall identify the specialty and relevant qualifications of the clinical peer who evaluates the appeal. (d) If the appeal does not resolve the disagreement, either the covered person or an authorized representative as defined in section 3922.01 of the Revised Code may request an external review under Chapter 3922. of the Revised Code to the extent Chapter 3922. of the Revised Code is applicable. (e) For policies delivered, issued for delivery, or renewed on or after the effective date of this amendment, the insurer or plan shall not charge a fee for appealing an adverse prior authorization determination. (C) For policies issued on or after January 1, 2017, except in cases of fraudulent or materially incorrect information, an insurer or plan shall not retroactively deny a prior authorization for a health care service, drug, or device including, for policies delivered, issued for delivery, or renewed on or after the effective date of this amendment, an authorization for mental health or substance use disorder treatment, when all of the following are met: (1) The health care practitioner submits a prior authorization request to the insurer or plan for a health care service, drug, or device; (2) The insurer or plan approves the prior authorization request after determining that all of the following that apply to the policy are true: (a) The patient is eligible under the health benefit plan. (b) The health care service, drug, or device is covered under the patient's health benefit plan. (c) The For policies delivered, issued for delivery, or renewed before the effective date of this amendment, the health care service, drug, or device meets the insurer's or plan's standards for medical necessity and prior authorization. (3) The health care practitioner renders the health care service, drug, or device pursuant to the approved prior authorization request and all of the terms and conditions of the health care practitioner's contract with the insurer or plan; (4) On the date the health care practitioner renders the prior approved health care service, drug, or device, all of the following are true: (a) The patient is eligible under the health benefit plan. (b) The patient's condition or circumstances related to the patient's care has not changed. (c) The health care practitioner submits an accurate claim that matches the information submitted by the health care practitioner in the approved prior authorization request. (5) If the health care practitioner submits a claim that includes an unintentional error and the error results in a claim that does not match the information originally submitted by the health care practitioner in the approved prior authorization request, upon receiving a denial of services from the insurer or plan, the health care practitioner may resubmit the claim pursuant to division (C) of this section with the information that matches the information included in the approved prior authorization. (D) Any provision of a contractual arrangement entered into between an insurer or plan and a health care practitioner or beneficiary that is contrary to divisions (A) to (C) of this section is unenforceable. (E) For policies issued on or after January 1, 2017, committing a series of violations of this section that, taken together, constitute a practice or pattern shall be considered an unfair and deceptive practice under sections 3901.19 to 3901.26 of the Revised Code. (F) The superintendent of insurance may adopt rules in accordance with Chapter 119. of the Revised Code as necessary to implement the provisions of this section. (G) This section does not apply to any of the following types of coverage: a policy, contract, certificate, or agreement that covers only a specified accident, accident only, credit, dental, disability income, long-term care, hospital indemnity, supplemental coverage as described in section 3923.37 of the Revised Code, specified disease, or vision care; a dental benefit that is offered as a part of a policy of sickness and accident insurance or a public employee benefit plan; coverage issued as a supplement to liability insurance; insurance arising out of workers' compensation or similar law; automobile medical payment insurance; insurance under which benefits are payable with or without regard to fault and which is statutorily required to be contained in any liability insurance policy or equivalent self-insurance; a medicare supplement policy of insurance as defined by the superintendent of insurance by rule; coverage under a plan through medicare or the federal employees benefit program; or any coverage issued under Chapter 55 of Title 10 of the United States Code and any coverage issued as a supplement to that coverage. Sec. 5160.34. (A) As used in this section: (1) "Chronic condition" means a medical condition that has persisted after reasonable efforts have been made to relieve or cure its cause and has continued, either continuously or episodically, for longer than six continuous months. (2) "Clinical peer" means a health care provider in the same, or in a similar, specialty that typically manages the medical condition, procedure, or treatment under review. (3) "Emergency services" has the same meaning as in section 1753.28 of the Revised Code. (4) "Prior authorization requirement" means any practice implemented by a medical assistance program in which coverage of a health care service, device, or drug is dependent upon a medical assistance recipient or a health care provider, receiving approval from the department of medicaid or its designee, including a medicaid managed care organization, prior to the service, device, or drug being performed, received, or prescribed, as applicable. "Prior authorization" includes prospective or utilization review procedures conducted prior to providing a health care service, device, or drug. (5) "Urgent care services" means a medical care or other service for a condition where application of the timeframe for making routine or non-life threatening care determinations is either of the following: (a) Could seriously jeopardize the life, health, or safety of the recipient or others due to the recipient's psychological state; (b) In the opinion of a practitioner with knowledge of the recipient's medical or behavioral condition, would subject the recipient to adverse health consequences without the care or treatment that is the subject of the request. (6) "Utilization review" and "utilization review organization" have the same meanings as in section 1751.77 of the Revised Code. (B) If a medical assistance program has a prior authorization requirement, the department of medicaid or its designee, including a medicaid managed care organization, shall do all of the following: (1) On or before January 1, 2018, permit a health care provider to access the prior authorization form through the applicable electronic software system. (2)(a) On or before January 1, 2018, permit the department or its designee to accept and respond to prior prescription benefit authorization requests through a secure electronic transmission. (b) On or before January 1, 2018, the department or its designee shall accept and respond to prior prescription benefit authorization requests through a secure electronic transmission using NCPDP SCRIPT standard ePA transactions, and for prior medical benefit authorization requests through a secure electronic transmission using standards established by the council for affordable quality health care on operating rules for information exchange or its successor. (c) For purposes of division (B)(2) of this section, neither of the following shall be considered a secure electronic transmission: (i) A facsimile; (ii) A proprietary payer portal for prescription drug requests that does not use NCPDP SCRIPT standard. (3) On or before January 1, 2018, a health care provider and the department of medicaid or its designee may enter into a contractual arrangement under which the department or its designee agrees to process prior authorization requests that are not submitted electronically because of the financial hardship that electronic submission of prior authorization requests would create for the provider or if internet connectivity is limited or unavailable where the provider is located. (4)(a) On or before January 1, 2018, if the health care provider submits the request for prior authorization electronically as described in divisions (B)(1) and (2) of this section, respond to all prior authorization requests within forty-eight hours for urgent care services, or ten calendar days for any prior authorization request that is not for an urgent care service, of the time the request is received by the department or its designee. Division (B)(4) of this section does not apply to emergency services. (b) The response required under division (B)(4)(a) of this section shall indicate whether the request is approved or denied. If the prior authorization is denied, the department or its designee shall provide the specific reason for the denial. (c) If the prior authorization request is incomplete, the department or its designee shall indicate the specific additional information that is required to process the request. (5)(a) On or before January 1, 2018, if a health care provider submits a prior authorization request as described in divisions (B)(1) and (2) of this section, the department or its designee shall provide an electronic receipt to the health care provider acknowledging that the prior authorization request was received. (b) On or before January 1, 2018, if the department or its designee requests additional information that is required to process a prior authorization request as described in division (B)(4)(c) of this section, the health care provider shall provide an electronic receipt to the department or its designee acknowledging that the request for additional information was received. (6)(a) On or before January 1, 2017, honor a prior authorization approval for an approved drug for the lesser of the following from the date of approval: (i) Twelve months; (ii) The last day of the medical assistance recipient's eligibility for the medical assistance program. (b) The duration of all other prior authorization approvals shall be dictated by the medical assistance program. (c) The department or its designee, in relation to prior approval under division (B)(6)(a) of this section, may require a health care provider to submit information to the department or its designee indicating that the patient's chronic condition has not changed. (i) The request for information by the department or its designee and the response by the health care provider shall be in an electronic format, which may be by electronic mail or other electronic communication. (ii) The frequency of the submission of requested information shall be consistent with medical or scientific evidence as defined in section 3922.01 of the Revised Code, but shall not be required more frequently than quarterly. (iii) If the health care provider does not respond within five calendar days from the date the request was received, the insurer or plan may terminate the twelve-month approval. (d) A twelve-month approval provided under division (B)(6)(a) of this section is no longer valid and automatically terminates if there are changes to federal or state laws or federal regulatory guidance or compliance information prescribing that the drug in question is no longer approved or safe for the intended purpose. (e) A twelve-month approval provided under division (B)(6)(a) of this section does not apply to and is not required for any of the following: (i) Medications that are prescribed for a non-maintenance condition; (ii) Medications that have a typical treatment of less than one year; (iii) Medications that require an initial trial period to determine effectiveness and tolerability, beyond which a one-year, or greater, prior authorization period will be given; (iv) Medications where there is medical or scientific evidence as defined in section 3922.01 of the Revised Code that do not support a twelve-month prior approval; (v) Medications that are a schedule I or II controlled substance or any opioid analgesic or benzodiazepine, as defined in section 3719.01 of the Revised Code; (vi) Medications that are not prescribed by an in-network provider as part of a care management program. (7) On or before January 1, 2017, the department or its designee may, but is not required to, provide the twelve-month approval prescribed in division (B)(6)(a) of this section for a prescription drug that meets either of the following: (a) The drug is prescribed or administered to treat a rare medical condition and pursuant to medical or scientific evidence as defined in section 3922.01 of the Revised Code. (b) Medications that are controlled substances not included in division (B)(6)(e)(v) of this section. For purposes of division (B)(7) of this section, "rare medical condition" means any disease or condition that affects fewer than two-hundred thousand individuals in the United States. (8) Nothing in division (B)(6) or (7) of this section prohibits the substitution, in accordance with section 4729.38 of the Revised Code, of any drug that has received a twelve-month approval under division (B)(6)(a) of this section when there is a release of either of the following: (a) A United States food and drug administration approved comparable brand product or a generic counterpart of a brand product that is listed as therapeutically equivalent in the United States food and drug administration's publication titled approved drug products with therapeutic equivalence evaluations; (b) An interchangeable biological product, as defined in section 3715.01 of the Revised Code. (9)(a) On or after January 1, 2017, upon written request, the department or its designee shall permit a retrospective review for a claim that is submitted for a service where prior authorization was required, but not obtained if the service in question meets all of the following: (i) The service is directly related to another service for which prior approval has already been obtained and that has already been performed. (ii) The new service was not known to be needed at the time the original prior authorized service was performed. (iii) The need for the new service was revealed at the time the original authorized service was performed. (b) Once the written request and all necessary information is received, the department or its designee shall review the claim for coverage and medical necessity. The department or its designee shall not deny a claim for such a new service based solely on the fact that a prior authorization approval was not received for the new service in question. (10)(a) On or before January 1, 2017, disclose to all participating health care providers any new prior authorization requirement at least thirty days prior to the effective date of the new requirement. (b) The notice may be sent via electronic mail or standard mail and shall be conspicuously entitled "Notice of Changes to Prior Authorization Requirements." The notice is not required to contain a complete listing of all changes made to the prior authorization requirements, but shall include specific information on where the health care provider may locate the information on the department's or its designee's web site or, if applicable, the department's or its designee's portal. (c) All participating health care providers shall promptly notify the department or its designee of any changes to the health care provider's electronic mail or standard mail address. (11)(a) On or before January 1, 2017, make available to all participating health care providers on its web site or provider portal a listing of its prior authorization requirements, including specific information or documentation that a provider must submit in order for the prior authorization request to be considered complete. (b) Make available on its web site information about the medical assistance programs offered in this state that clearly identifies specific services, drugs, or devices to which a prior authorization requirement exists. (12) On or before January 1, 2018, establish a streamlined appeal process relating to adverse prior authorization determinations that shall include all of the following: (a) For urgent care services, the appeal shall be considered within forty-eight hours after the department or its designee receives the appeal. (b) For all other matters, the appeal shall be considered within ten calendar days after the department or its designee receives the appeal. (c) The appeal shall be between the health care provider requesting the service in question and a clinical peer appointed by or contracted by the department or the department's designee. In the appeal determination provided to the health care practitioner, the department or its designee shall identify the specialty and relevant qualifications of the clinical peer who evaluated the appeal. (d) If the appeal does not resolve the disagreement, the appeal procedures shall permit the recipient to further appeal in accordance with section 5160.31 of the Revised Code. (e) The department or its designee shall not charge a fee for appealing an adverse prior authorization determination. (C) Beginning January 1, 2017, except in cases of fraudulent or materially incorrect information, the department or its designee shall not retroactively deny a prior authorization for a health care service, drug, or device, including an authorization for mental health or substance use disorder treatment, when all of the following are met: (1) The health care provider submits a prior authorization request to the department or its designee for a health care service, drug, or device. (2) The department or its designee approves the prior authorization request after determining that all both of the following are true: (a) The recipient is eligible for the health care service, drug, or device under the medical assistance program. (b) The health care service, drug, or device is covered by the medical assistance program. (c) The health care service, drug, or device meets the department's standards for medical necessity and prior authorization. (3) The health care provider renders the health care service, drug, or device pursuant to the approved prior authorization request and all of the terms and conditions of the health care provider's contract with the department or the department's designee. (4) On the date the health care provider renders the prior approved health care service, drug, or device, all of the following are true: (a) The recipient is eligible for the medical assistance program. (b) The recipient's condition or circumstances related to the recipient's care has not changed. (c) The health care provider submits an accurate claim that matches the information submitted by the health care provider in the approved prior authorization request. (5) If the health care provider submits a claim that includes an unintentional error and the error results in a claim that does not match the information originally submitted by the health care provider in the approved prior authorization request, upon receiving a denial of services from the department or its designee, the health care provider may resubmit the claim pursuant to division (C) of this section with the information that matches the information included in the approved prior authorization. (D) Any provision of a contractual arrangement entered into between the department or its designee and a health care provider or recipient that is contrary to divisions (A) to (C) of this section is unenforceable. (E) The director of medicaid may adopt rules in accordance with Chapter 119. of the Revised Code as necessary to implement the provisions of this section. Section 2. That existing sections 1751.72, 3923.041, and 5160.34 of the Revised Code are hereby repealed. Section 3. Sections 1 and 2 of this act take effect January 1, 2028.
+As Passed by the Senate
+136th General Assembly
+Regular Session Am. Sub. H. B. No. 220
+2025-2026
+Representative Workman
+Cosponsors: Representatives Brennan, Brewer, Click, Cockley, Daniels,
+Glassburn, Lett, Miller, J., Miller, K., Mohamed, Oelslager, Piccolantonio, Rader,
+Russo, Salvo, Schmidt, Sweeney, Troy, White, A., Williams
+Senators Antonio, Cirino, Craig, DeMora, Johnson, Schaffer
+To amend sections 1751.72, 3923.041, and 5160.34 of 1
+the Revised Code regarding health insurance and 2
+Medicaid program prior authorization 3
+requirements. 4
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO:
+Section 1. That sections 1751.72, 3923.041, and 5160.34 of 5
+the Revised Code be amended to read as follows: 6
+Sec. 1751.72. (A) As used in this section: 7
+(1) "Chronic condition" means a medical condition that has 8
+persisted after reasonable efforts have been made to relieve or 9
+cure its cause and has continued, either continuously or 10
+episodically, for longer than six continuous months. 11
+(2) "Clinical peer" means a health care practitioner in 12
+the same, or in a similar, specialty that typically manages the 13
+medical condition, procedure, or treatment under review. 14
+(3) "Covered person" means a person receiving coverage for 15
+health services under a policy, contract, or agreement issued by 16
+
+Am. Sub. H. B. No. 220 Page 2
+As Passed by the Senate
+a health insuring corporation. 17
+(4) "Emergency services" has the same meaning as in 18
+section 1753.28 of the Revised Code. 19
+(5) "Fraudulent or materially incorrect information" means 20
+any type of intentional deception or misrepresentation made by a 21
+person with the knowledge that the deception could result in 22
+some unauthorized benefit to the covered person in question. 23
+(6) "Health care practitioner" has the same meaning as in 24
+section 3701.74 of the Revised Code. 25
+(7) "NCPDP SCRIPT standard" means the national council for 26
+prescription drug programs SCRIPT standard version 201310 or the 27
+most recent standard adopted by the the United States department 28
+of health and human services. 29
+(8) "Prior authorization requirement" means any practice 30
+implemented by a health insuring corporation in which coverage 31
+of a health care service, device, or drug is dependent upon a 32
+covered person or a health care practitioner obtaining approval 33
+from the health insuring corporation prior to the service, 34
+device, or drug being performed, received, or prescribed, as 35
+applicable. "Prior authorization" includes prospective or 36
+utilization review procedures conducted prior to providing a 37
+health care service, device, or drug. 38
+(9) "Urgent care services" means a medical care or other 39
+service for a condition where application of the timeframe for 40
+making routine or non-life threatening care determinations is 41
+either of the following: 42
+(a) Could seriously jeopardize the life, health, or safety 43
+of the patient or others due to the patient's psychological 44
+state; 45
+
+Am. Sub. H. B. No. 220 Page 3
+As Passed by the Senate
+(b) In the opinion of a practitioner with knowledge of the 46
+patient's medical or behavioral condition, would subject the 47
+patient to adverse health consequences without the care or 48
+treatment that is the subject of the request. 49
+(10) "Utilization review" and "utilization review 50
+organization" have the same meanings as in section 1751.77 of 51
+the Revised Code. 52
+(B) If a policy, contract, or agreement issued by a health 53
+insuring corporation contains a prior authorization requirement, 54
+then all of the following apply: 55
+(1) On or before January 1, 2018, the health insuring 56
+corporation shall permit health care practitioners to access the 57
+prior authorization form through the applicable electronic 58
+software system. 59
+(2)(a) For policies issued on or after January 1, 2018, 60
+the health insuring corporation or other payer acting on behalf 61
+of the health insuring corporation, shall accept prior 62
+authorization requests through a secure electronic transmission. 63
+(b) For policies issued on or after January 1, 2018, the 64
+health insuring corporation, a pharmacy benefit manager 65
+responsible for handling prior authorization requests, or other 66
+payer acting on behalf of the health insuring corporation shall 67
+accept and respond to prior prescription benefit authorization 68
+requests through a secure electronic transmission using NCPDP 69
+SCRIPT standard ePA transactions, and for prior medical benefit 70
+authorization requests through a secure electronic transmission 71
+using standards established by the council for affordable 72
+quality health care on operating rules for information exchange 73
+or its successor. 74
+
+Am. Sub. H. B. No. 220 Page 4
+As Passed by the Senate
+(c) For purposes of division (B)(2) of this section, 75
+neither of the following shall be considered a secure electronic 76
+transmission: 77
+(i) A facsimile; 78
+(ii) A proprietary payer portal for prescription drug 79
+requests that does not use NCPDP SCRIPT standard. 80
+(3) For policies issued on or after January 1, 2018, a 81
+health care practitioner and health insuring corporation may 82
+enter into a contractual arrangement under which the health 83
+insuring corporation agrees to process prior authorization 84
+requests that are not submitted electronically because of the 85
+financial hardship that electronic submission of prior 86
+authorization requests would create for the health care 87
+practitioner or if internet connectivity is limited or 88
+unavailable where the health care practitioner is located. 89
+(4)(a) For policies issued on or after January 1, 2018, if 90
+the health care practitioner submits the request for prior 91
+authorization as described in divisions (B)(1) and (2) of this 92
+section, the health insuring corporation shall respond to all 93
+prior authorization requests within forty-eight hours for urgent 94
+care services, or ten calendar days for any prior authorization 95
+request that is not for an urgent care service, of the time the 96
+request is received by the health insuring corporation. Division 97
+(B)(4) of this section does not apply to emergency services. 98
+(b) The response required under division (B)(4)(a) of this 99
+section shall indicate whether the request is approved or 100
+denied. If the prior authorization is denied, the health 101
+insuring corporation shall provide the specific reason for the 102
+denial. 103
+
+Am. Sub. H. B. No. 220 Page 5
+As Passed by the Senate
+(c) If the prior authorization request is incomplete, the 104
+health insuring corporation shall indicate the specific 105
+additional information that is required to process the request. 106
+(5)(a) For policies issued on or after January 1, 2018, if 107
+a health care practitioner submits a prior authorization request 108
+as described in divisions (B)(1) and (2) of this section, the 109
+health insuring corporation shall provide an electronic receipt 110
+to the health care practitioner acknowledging that the prior 111
+authorization request was received. 112
+(b) For policies issued on or after January 1, 2018, if a 113
+health insuring corporation requests additional information that 114
+is required to process a prior authorization request as 115
+described in division (B)(4)(c) of this section, the health care 116
+practitioner shall provide an electronic receipt to the health 117
+insuring corporation acknowledging that the request for 118
+additional information was received. 119
+(6)(a) For policies issued on or after January 1, 2017, 120
+for a prior approval related to a chronic condition, the health 121
+insuring corporation shall honor a prior authorization approval 122
+for an approved drug for the lesser of the following from the 123
+date of the approval: 124
+(i) Twelve months; 125
+(ii) The last day of the covered person's eligibility 126
+under the policy, contract, or agreement. 127
+(b) The duration of all other prior authorization 128
+approvals shall be dictated by the policy, contract, or 129
+agreement issued by the health insuring corporation. 130
+(c) A health insuring corporation may, in relation to a 131
+prior approval under division (B)(6)(a) of this section, require 132
+
+Am. Sub. H. B. No. 220 Page 6
+As Passed by the Senate
+a health care practitioner to submit information to the health 133
+insuring corporation indicating that the patient's chronic 134
+condition has not changed. 135
+(i) The request for information by the health insuring 136
+corporation and the response by the health care practitioner 137
+shall be in an electronic format, which may be by electronic 138
+mail or other electronic communication. 139
+(ii) The frequency of the submission of requested 140
+information shall be consistent with medical or scientific 141
+evidence as defined in section 3922.01 of the Revised Code, but 142
+shall not be required more frequently than quarterly. 143
+(iii) If the health care practitioner does not respond 144
+within five calendar days from the date the request was 145
+received, the health insuring corporation may terminate the 146
+twelve-month approval. 147
+(d) A twelve-month approval provided under division (B)(6) 148
+(a) of this section is no longer valid and automatically 149
+terminates if there are changes to federal or state laws or 150
+federal regulatory guidance or compliance information 151
+prescribing that the drug in question is no longer approved or 152
+safe for the intended purpose. 153
+(e) A twelve-month approval provided under division (B)(6) 154
+(a) of this section does not apply to and is not required for 155
+any of the following: 156
+(i) Medications that are prescribed for a non-maintenance 157
+condition; 158
+(ii) Medications that have a typical treatment of less 159
+than one year; 160
+
+Am. Sub. H. B. No. 220 Page 7
+As Passed by the Senate
+(iii) Medications that require an initial trial period to 161
+determine effectiveness and tolerability, beyond which a one- 162
+year, or greater, prior authorization period will be given; 163
+(iv) Medications where there is medical or scientific 164
+evidence as defined in section 3922.01 of the Revised Code that 165
+do not support a twelve-month prior approval; 166
+(v) Medications that are a schedule I or II controlled 167
+substance or any opioid analgesic or benzodiazepine, as defined 168
+in section 3719.01 of the Revised Code; 169
+(vi) Medications that are not prescribed by an in-network 170
+provider as part of a care management program. 171
+(7) For policies issued on or after January 1, 2017, a 172
+health insuring corporation may, but is not required to, provide 173
+the twelve-month approval prescribed in division (B)(6)(a) of 174
+this section for a prescription drug that meets either of the 175
+following: 176
+(a) The drug is prescribed or administered to treat a rare 177
+medical condition and pursuant to medical or scientific evidence 178
+as defined in section 3922.01 of the Revised Code. 179
+(b) Medications that are controlled substances not 180
+included in division (B)(6)(e)(v) of this section. 181
+For purposes of division (B)(7) of this section, "rare 182
+medical condition" means any disease or condition that affects 183
+fewer than two hundred thousand individuals in the United 184
+States. 185
+(8) Nothing in division (B)(6) or (7) of this section 186
+prohibits the substitution, in accordance with section 4729.38 187
+of the Revised Code, of any drug that has received a twelve- 188
+
+Am. Sub. H. B. No. 220 Page 8
+As Passed by the Senate
+month approval under division (B)(6)(a) of this section when 189
+there is a release of either of the following: 190
+(a) A United States food and drug administration approved 191
+comparable brand product or a generic counterpart of a brand 192
+product that is listed as therapeutically equivalent in the 193
+United States food and drug administration's publication titled 194
+approved drug products with therapeutic equivalence evaluations; 195
+(b) An interchangeable biological product, as defined in 196
+section 3715.01 of the Revised Code. 197
+(9)(a) For policies issued on or after January 1, 2017, 198
+upon written request, a health insuring corporation shall permit 199
+a retrospective review for a claim that is submitted for a 200
+service where prior authorization was required but not obtained 201
+if the service in question meets all of the following: 202
+(i) The service is directly related to another service for 203
+which prior approval has already been obtained and that has 204
+already been performed. 205
+(ii) The new service was not known to be needed at the 206
+time the original prior authorized service was performed. 207
+(iii) The need for the new service was revealed at the 208
+time the original authorized service was performed. 209
+(b) Once the written request and all necessary information 210
+is received, the health insuring corporation shall review the 211
+claim for coverage and medical necessity. The health insuring 212
+corporation shall not deny a claim for such a new service based 213
+solely on the fact that a prior authorization approval was not 214
+received for the new service in question. 215
+(10)(a) For policies issued on or after January 1, 2017, 216
+
+Am. Sub. H. B. No. 220 Page 9
+As Passed by the Senate
+the health insuring corporation shall disclose to all 217
+participating health care practitioners any new prior 218
+authorization requirement at least thirty days prior to the 219
+effective date of the new requirement. 220
+(b) The notice may be sent via electronic mail or standard 221
+mail and shall be conspicuously entitled "Notice of Changes to 222
+Prior Authorization Requirements." The notice is not required to 223
+contain a complete listing of all changes made to the prior 224
+authorization requirements, but shall include specific 225
+information on where the health care practitioner may locate the 226
+information on the health insuring corporation's web site or, if 227
+applicable, the health insuring corporation's portal. 228
+(c) All participating health care practitioners shall 229
+promptly notify the health insuring corporation of any changes 230
+to the health care practitioner's electronic mail or standard 231
+mail address. 232
+(11)(a) For policies issued on or after January 1, 2017, 233
+the health insuring corporation shall make available to all 234
+participating health care practitioners on its web site or 235
+provider portal a listing of its prior authorization 236
+requirements, including specific information or documentation 237
+that a practitioner must submit in order for the prior 238
+authorization request to be considered complete. 239
+(b) The health insuring corporation shall make available 240
+on its web site information about the policies, contracts, or 241
+agreements offered by the health insuring corporation that 242
+clearly identifies specific services, drugs, or devices to which 243
+a prior authorization requirement exists. 244
+(12) For policies issued on or after January 1, 2018, the 245
+
+Am. Sub. H. B. No. 220 Page 10
+As Passed by the Senate
+health insuring corporation shall establish a streamlined appeal 246
+process relating to adverse prior authorization determinations 247
+that shall include all of the following: 248
+(a) For urgent care services, the appeal shall be 249
+considered within forty-eight hours after the health insuring 250
+corporation receives the appeal. 251
+(b) For all other matters, the appeal shall be considered 252
+within ten calendar days after the health insuring corporation 253
+receives the appeal. 254
+(c) The appeal shall be between the health care 255
+practitioner requesting the service in question and a clinical 256
+peer and, for policies delivered, issued for delivery, or 257
+renewed on or after the effective date of this amendment, the 258
+health insuring corporation shall identify the specialty and 259
+relevant qualifications of the clinical peer who evaluates the 260
+appeal. 261
+(d) If the appeal does not resolve the disagreement, 262
+either the covered person or an authorized representative as 263
+defined in section 3922.01 of the Revised Code may request an 264
+external review under Chapter 3922. of the Revised Code to the 265
+extent Chapter 3922. of the Revised Code is applicable. 266
+(e) For policies delivered, issued for delivery, or 267
+renewed on or after the effective date of this amendment, the 268
+health insuring corporation shall not charge a fee for appealing 269
+an adverse prior authorization determination. 270
+(C) For policies issued on or after January 1, 2017, 271
+except in cases of fraudulent or materially incorrect 272
+information, a health insuring corporation shall not 273
+retroactively deny a prior authorization for a health care 274
+
+Am. Sub. H. B. No. 220 Page 11
+As Passed by the Senate
+service, drug, or device including, for policies delivered, 275
+issued for delivery, or renewed on or after the effective date 276
+of this amendment, a prior authorization for mental health or 277
+substance use disorder treatment, when all of the following are 278
+met: 279
+(1) The health care practitioner submits a prior 280
+authorization request to the health insuring corporation for a 281
+health care service, drug, or device. 282
+(2) The health insuring corporation approves the prior 283
+authorization request after determining that all of the 284
+following that apply to the policy are true: 285
+(a) The patient is eligible under the health benefit plan. 286
+(b) The health care service, drug, or device is covered 287
+under the patient's health benefit plan. 288
+(c) The For policies delivered, issued for delivery, or 289
+renewed before the effective date of this amendment, the health 290
+care service, drug, or device meets the health insuring 291
+corporation's standards for medical necessity and prior 292
+authorization. 293
+(3) The health care practitioner renders the health care 294
+service, drug, or device pursuant to the approved prior 295
+authorization request and all of the terms and conditions of the 296
+health care practitioner's contract with the health insuring 297
+corporation. 298
+(4) On the date the health care practitioner renders the 299
+prior approved health care service, drug, or device, all of the 300
+following are true: 301
+(a) The patient is eligible under the health benefit plan. 302
+
+Am. Sub. H. B. No. 220 Page 12
+As Passed by the Senate
+(b) The patient's condition or circumstances related to 303
+the patient's care has not changed. 304
+(c) The health care practitioner submits an accurate claim 305
+that matches the information submitted by the health care 306
+practitioner in the approved prior authorization request. 307
+(5) If the health care practitioner submits a claim that 308
+includes an unintentional error and the error results in a claim 309
+that does not match the information originally submitted by the 310
+health care practitioner in the approved prior authorization 311
+request, upon receiving a denial of services from the health 312
+insuring corporation, the health care practitioner may resubmit 313
+the claim pursuant to division (C) of this section with the 314
+information that matches the information included in the 315
+approved prior authorization. 316
+(D) Any provision of a contractual arrangement entered 317
+into between a health insuring corporation and a health care 318
+practitioner or beneficiary that is contrary to divisions (A) to 319
+(C) of this section is unenforceable. 320
+(E) For policies issued on or after January 1, 2017, 321
+committing a series of violations of this section that, taken 322
+together, constitute a practice or pattern shall be considered 323
+an unfair and deceptive practice under sections 3901.19 to 324
+3901.26 of the Revised Code. 325
+(F) The superintendent of insurance may adopt rules in 326
+accordance with Chapter 119. of the Revised Code as necessary to 327
+implement the provisions of this section. 328
+(G) This section does not apply to any of the following 329
+types of coverage: a policy, contract, certificate, or agreement 330
+that covers only a specified accident, accident only, credit, 331
+
+Am. Sub. H. B. No. 220 Page 13
+As Passed by the Senate
+dental, disability income, long-term care, hospital indemnity, 332
+supplemental coverage as described in section 3923.37 of the 333
+Revised Code, specified disease, or vision care; a dental 334
+benefit that is offered as a part of a policy, contract, 335
+certificate, or agreement offered by a health insuring 336
+corporation; coverage issued as a supplement to liability 337
+insurance; insurance arising out of workers' compensation or 338
+similar law; automobile medical payment insurance; insurance 339
+under which benefits are payable with or without regard to fault 340
+and which is statutorily required to be contained in any 341
+liability insurance policy or equivalent self-insurance; a 342
+medicare supplement policy of insurance as defined by the 343
+superintendent of insurance by rule; coverage under a plan 344
+through medicare or the federal employees benefit program; or 345
+any coverage issued under Chapter 55 of Title 10 of the United 346
+States Code and any coverage issued as a supplement to that 347
+coverage. 348
+Sec. 3923.041. (A) As used in this section: 349
+(1) "Chronic condition" means a medical condition that has 350
+persisted after reasonable efforts have been made to relieve or 351
+cure its cause and has continued, either continuously or 352
+episodically, for longer than six continuous months. 353
+(2) "Clinical peer" means a health care practitioner in 354
+the same or in a similar, specialty that typically manages the 355
+medical condition, procedure, or treatment under review. 356
+(3) "Covered person" means a person receiving coverage for 357
+health services under a policy of sickness and accident 358
+insurance or a public employee benefit plan. 359
+(4) "Emergency service" has the same meaning as in section 360
+
+Am. Sub. H. B. No. 220 Page 14
+As Passed by the Senate
+1753.28 of the Revised Code. 361
+(5) "Fraudulent or materially incorrect information" means 362
+any type of intentional deception or misrepresentation made by a 363
+person with the knowledge that the deception could result in 364
+some unauthorized benefit to the covered person in question. 365
+(6) "Health care practitioner" has the same meaning as in 366
+section 3701.74 of the Revised Code. 367
+(7) "NCPDP SCRIPT standard" means the national council for 368
+prescription drug programs SCRIPT standard version 201310 or the 369
+most recent standard adopted by the United States department of 370
+health and human services. 371
+(8) "Prior authorization requirement" means any practice 372
+implemented by either a sickness and accident insurer or a 373
+public employee benefit plan in which coverage of a health care 374
+service, device, or drug is dependent upon a covered person or a 375
+health care practitioner obtaining approval from the insurer or 376
+plan prior to the service, device, or drug being performed, 377
+received, or prescribed, as applicable. "Prior authorization" 378
+includes prospective or utilization review procedures conducted 379
+prior to providing a health care service, device, or drug. 380
+(9) "Urgent care services" means a medical care or other 381
+service for a condition where application of the timeframe for 382
+making routine or non-life threatening care determinations is 383
+either of the following: 384
+(a) Could seriously jeopardize the life, health, or safety 385
+of the patient or others due to the patient's psychological 386
+state; 387
+(b) In the opinion of a practitioner with knowledge of the 388
+patient's medical or behavioral condition, would subject the 389
+
+Am. Sub. H. B. No. 220 Page 15
+As Passed by the Senate
+patient to adverse health consequences without the care or 390
+treatment that is the subject of the request. 391
+(10) "Utilization review" and "utilization review 392
+organization" have the same meanings as in section 1751.77 of 393
+the Revised Code. 394
+(B) If a policy issued by a sickness and accident insurer 395
+or a public employee benefit plan contains a prior authorization 396
+requirement, then all of the following apply: 397
+(1) For policies issued on or after January 1, 2018, the 398
+insurer or plan shall permit health care practitioners to access 399
+the prior authorization form through the applicable electronic 400
+software system. 401
+(2)(a) For policies issued on or after January 1, 2018, 402
+the insurer or plan, or other payer acting on behalf of the 403
+insurer or plan, to accept prior authorization requests through 404
+a secure electronic transmission. 405
+(b) For policies issued on or after January 1, 2018, the 406
+insurer or plan, a pharmacy benefit manager responsible for 407
+handling prior authorization requests, or other payer acting on 408
+behalf of the insurer or plan shall accept and respond to prior 409
+prescription benefit authorization requests through a secure 410
+electronic transmission using NCPDP SCRIPT standard ePA 411
+transactions, and for prior medical benefit authorization 412
+requests through a secure electronic transmission using 413
+standards established by the council for affordable quality 414
+health care on operating rules for information exchange or its 415
+successor. 416
+(c) For purposes of division (B)(2) of this section, 417
+neither of the following shall be considered a secure electronic 418
+
+Am. Sub. H. B. No. 220 Page 16
+As Passed by the Senate
+transmission: 419
+(i) A facsimile; 420
+(ii) A proprietary payer portal for prescription drug 421
+requests that does not use NCPDP SCRIPT standard. 422
+(3) For policies issued on or after January 1, 2018, a 423
+health care practitioner and an insurer or plan may enter into a 424
+contractual arrangement under which the insurer or plan agrees 425
+to process prior authorization requests that are not submitted 426
+electronically because of the financial hardship that electronic 427
+submission of prior authorization requests would create for the 428
+health care practitioner or if internet connectivity is limited 429
+or unavailable where the health care practitioner is located. 430
+(4)(a) For policies issued on or after January 1, 2018, if 431
+the health care practitioner submits the request for prior 432
+authorization electronically as described in divisions (B)(1) 433
+and (2) of this section, the insurer or plan shall respond to 434
+all prior authorization requests within forty-eight hours for 435
+urgent care services, or ten calendar days for any prior 436
+authorization request that is not for an urgent care service, of 437
+the time the request is received by the insurer or plan. 438
+Division (B)(4) of this section does not apply to emergency 439
+services. 440
+(b) The response required under division (B)(4)(a) of this 441
+section shall indicate whether the request is approved or 442
+denied. If the prior authorization is denied, the insurer or 443
+plan shall provide the specific reason for the denial. 444
+(c) If the prior authorization request is incomplete, the 445
+insurer or plan shall indicate the specific additional 446
+information that is required to process the request. 447
+
+Am. Sub. H. B. No. 220 Page 17
+As Passed by the Senate
+(5)(a) For policies issued on or after January 1, 2018, if 448
+a health care practitioner submits a prior authorization request 449
+as described in divisions (B)(1) and (2) of this section, the 450
+insurer or plan shall provide an electronic receipt to the 451
+health care practitioner acknowledging that the prior 452
+authorization request was received. 453
+(b) For policies issued on or after January 1, 2018, if an 454
+issuer or plan requests additional information that is required 455
+to process a prior authorization request as described in 456
+division (B)(4)(c) of this section, the health care practitioner 457
+shall provide an electronic receipt to the issuer or plan 458
+acknowledging that the request for additional information was 459
+received. 460
+(6)(a) For policies issued on or after January 1, 2017, 461
+for a prior approval related to a chronic condition, the insurer 462
+or plan shall honor a prior authorization approval for an 463
+approved drug for the lesser of the following from the date of 464
+the approval: 465
+(i) Twelve months; 466
+(ii) The last day of the covered person's eligibility 467
+under the policy or plan. 468
+(b) The duration of all other prior authorization 469
+approvals shall be dictated by the policy or plan. 470
+(c) An insurer or plan, in relation to prior approval 471
+under division (B)(6)(a) of this section, may require a health 472
+care practitioner to submit information to the insurer or plan 473
+indicating that the patient's chronic condition has not changed. 474
+(i) The request for information by the insurer or plan and 475
+the response by the health care practitioner shall be in an 476
+
+Am. Sub. H. B. No. 220 Page 18
+As Passed by the Senate
+electronic format, which may be by electronic mail or other 477
+electronic communication. 478
+(ii) The frequency of the submission of requested 479
+information shall be consistent with medical or scientific 480
+evidence, as defined in section 3922.01 of the Revised Code, but 481
+shall not be required more frequently than quarterly. 482
+(iii) If the health care practitioner does not respond 483
+within five calendar days from the date the request was 484
+received, the insurer or plan may terminate the twelve-month 485
+approval. 486
+(d) A twelve-month approval provided under division (B)(6) 487
+(a) of this section is no longer valid and automatically 488
+terminates if there are changes to federal or state laws or 489
+federal regulatory guidance or compliance information 490
+prescribing that the drug in question is no longer approved or 491
+safe for the intended purpose. 492
+(e) A twelve-month approval provided under division (B)(6) 493
+(a) of this section does not apply to and is not required for 494
+any of the following: 495
+(i) Medications that are prescribed for a non-maintenance 496
+condition; 497
+(ii) Medications that have a typical treatment of less 498
+than one year; 499
+(iii) Medications that require an initial trial period to 500
+determine effectiveness and tolerability, beyond which a one- 501
+year, or greater, prior authorization period will be given; 502
+(iv) Medications where there is medical or scientific 503
+evidence as defined in section 3922.01 of the Revised Code that 504
+
+Am. Sub. H. B. No. 220 Page 19
+As Passed by the Senate
+do not support a twelve-month prior approval; 505
+(v) Medications that are a schedule I or II controlled 506
+substance or any opioid analgesic or benzodiazepine, as defined 507
+in section 3719.01 of the Revised Code; 508
+(vi) Medications that are not prescribed by an in-network 509
+provider as part of the care management program. 510
+(7) For policies issued on or after January 1, 2017, an 511
+insurer or plan may, but is not required to, provide the twelve- 512
+month approval prescribed in division (B)(6)(a) of this section 513
+for a prescription drug that meets either of the following: 514
+(a) The drug is prescribed or administered to treat a rare 515
+medical condition and pursuant to medical or scientific evidence 516
+as defined in section 3922.01 of the Revised Code. 517
+(b) Medications that are controlled substances not 518
+included in division (B)(6)(e)(v) of this section. 519
+For purposes of division (B)(7) of this section, "rare 520
+medical condition" means any disease or condition that affects 521
+fewer than two hundred thousand individuals in the United 522
+States. 523
+(8) Nothing in division (B)(6) or (7) of this section 524
+prohibits the substitution, in accordance with section 4729.38 525
+of the Revised Code, of any drug that has received a twelve- 526
+month approval under division (B)(6)(a) of this section when 527
+there is a release of either of the following: 528
+(a) A United States food and drug administration approved 529
+comparable brand product or a generic counterpart of a brand 530
+product that is listed as therapeutically equivalent in the 531
+United States food and drug administration's publication titled 532
+
+Am. Sub. H. B. No. 220 Page 20
+As Passed by the Senate
+approved drug products with therapeutic equivalence evaluations; 533
+(b) An interchangeable biological product, as defined in 534
+section 3715.01 of the Revised Code. 535
+(9)(a) For policies issued on or after January 1, 2017, 536
+upon written request, an insurer or plan shall permit a 537
+retrospective review for a claim that is submitted for a service 538
+where prior authorization was required but not obtained if the 539
+service in question meets all of the following: 540
+(i) The service is directly related to another service for 541
+which prior approval has already been obtained and that has 542
+already been performed. 543
+(ii) The new service was not known to be needed at the 544
+time the original prior authorized service was performed. 545
+(iii) The need for the new service was revealed at the 546
+time the original authorized service was performed. 547
+(b) Once the written request and all necessary information 548
+is received, the insurer or plan shall review the claim for 549
+coverage and medical necessity. The insurer or plan shall not 550
+deny a claim for such a new service based solely on the fact 551
+that a prior authorization approval was not received for the new 552
+service in question. 553
+(10)(a) For policies issued on or after January 1, 2017, 554
+the insurer or plan shall disclose to all participating health 555
+care practitioners any new prior authorization requirement at 556
+least thirty days prior to the effective date of the new 557
+requirement. 558
+(b) The notice may be sent via electronic mail or standard 559
+mail and shall be conspicuously entitled "Notice of Changes to 560
+
+Am. Sub. H. B. No. 220 Page 21
+As Passed by the Senate
+Prior Authorization Requirements." The notice is not required to 561
+contain a complete listing of all changes made to the prior 562
+authorization requirements, but shall include specific 563
+information on where the health care practitioner may locate the 564
+information on the insurer or plan's web site or, if applicable, 565
+the insurer's or plan's portal. 566
+(c) All participating health care practitioners shall 567
+promptly notify the insurer or plan of any changes to the health 568
+care practitioner's electronic mail or standard mail address. 569
+(11)(a) For policies issued on or after January 1, 2017, 570
+the insurer or plan shall make available to all participating 571
+health care practitioners on its web site or provider portal a 572
+listing of its prior authorization requirements, including 573
+specific information or documentation that a practitioner must 574
+submit in order for the prior authorization request to be 575
+considered complete. 576
+(b) The insurer or plan shall make available on its web 577
+site information about the policies, contracts, or agreements 578
+offered by the insurer or plan that clearly identifies specific 579
+services, drugs, or devices to which a prior authorization 580
+requirement exists. 581
+(12) For policies issued on or after January 1, 2018, the 582
+insurer or plan shall establish a streamlined appeal process 583
+relating to adverse prior authorization determinations that 584
+shall include all of the following: 585
+(a) For urgent care services, the appeal shall be 586
+considered within forty-eight hours after the insurer or plan 587
+receives the appeal. 588
+(b) For all other matters, the appeal shall be considered 589
+
+Am. Sub. H. B. No. 220 Page 22
+As Passed by the Senate
+within ten calendar days after the insurer or plan receives the 590
+appeal. 591
+(c) The appeal shall be between the health care 592
+practitioner requesting the service in question and a clinical 593
+peer and, for policies delivered, issued for delivery, or 594
+renewed on or after the effective date of this amendment, the 595
+insurer or plan shall identify the specialty and relevant 596
+qualifications of the clinical peer who evaluates the appeal. 597
+(d) If the appeal does not resolve the disagreement, 598
+either the covered person or an authorized representative as 599
+defined in section 3922.01 of the Revised Code may request an 600
+external review under Chapter 3922. of the Revised Code to the 601
+extent Chapter 3922. of the Revised Code is applicable. 602
+(e) For policies delivered, issued for delivery, or 603
+renewed on or after the effective date of this amendment, the 604
+insurer or plan shall not charge a fee for appealing an adverse 605
+prior authorization determination. 606
+(C) For policies issued on or after January 1, 2017, 607
+except in cases of fraudulent or materially incorrect 608
+information, an insurer or plan shall not retroactively deny a 609
+prior authorization for a health care service, drug, or device 610
+including, for policies delivered, issued for delivery, or 611
+renewed on or after the effective date of this amendment, an 612
+authorization for mental health or substance use disorder 613
+treatment, when all of the following are met: 614
+(1) The health care practitioner submits a prior 615
+authorization request to the insurer or plan for a health care 616
+service, drug, or device; 617
+(2) The insurer or plan approves the prior authorization 618
+
+Am. Sub. H. B. No. 220 Page 23
+As Passed by the Senate
+request after determining that all of the following that apply 619
+to the policy are true: 620
+(a) The patient is eligible under the health benefit plan. 621
+(b) The health care service, drug, or device is covered 622
+under the patient's health benefit plan. 623
+(c) The For policies delivered, issued for delivery, or 624
+renewed before the effective date of this amendment, the health 625
+care service, drug, or device meets the insurer's or plan's 626
+standards for medical necessity and prior authorization. 627
+(3) The health care practitioner renders the health care 628
+service, drug, or device pursuant to the approved prior 629
+authorization request and all of the terms and conditions of the 630
+health care practitioner's contract with the insurer or plan; 631
+(4) On the date the health care practitioner renders the 632
+prior approved health care service, drug, or device, all of the 633
+following are true: 634
+(a) The patient is eligible under the health benefit plan. 635
+(b) The patient's condition or circumstances related to 636
+the patient's care has not changed. 637
+(c) The health care practitioner submits an accurate claim 638
+that matches the information submitted by the health care 639
+practitioner in the approved prior authorization request. 640
+(5) If the health care practitioner submits a claim that 641
+includes an unintentional error and the error results in a claim 642
+that does not match the information originally submitted by the 643
+health care practitioner in the approved prior authorization 644
+request, upon receiving a denial of services from the insurer or 645
+plan, the health care practitioner may resubmit the claim 646
+
+Am. Sub. H. B. No. 220 Page 24
+As Passed by the Senate
+pursuant to division (C) of this section with the information 647
+that matches the information included in the approved prior 648
+authorization. 649
+(D) Any provision of a contractual arrangement entered 650
+into between an insurer or plan and a health care practitioner 651
+or beneficiary that is contrary to divisions (A) to (C) of this 652
+section is unenforceable. 653
+(E) For policies issued on or after January 1, 2017, 654
+committing a series of violations of this section that, taken 655
+together, constitute a practice or pattern shall be considered 656
+an unfair and deceptive practice under sections 3901.19 to 657
+3901.26 of the Revised Code. 658
+(F) The superintendent of insurance may adopt rules in 659
+accordance with Chapter 119. of the Revised Code as necessary to 660
+implement the provisions of this section. 661
+(G) This section does not apply to any of the following 662
+types of coverage: a policy, contract, certificate, or agreement 663
+that covers only a specified accident, accident only, credit, 664
+dental, disability income, long-term care, hospital indemnity, 665
+supplemental coverage as described in section 3923.37 of the 666
+Revised Code, specified disease, or vision care; a dental 667
+benefit that is offered as a part of a policy of sickness and 668
+accident insurance or a public employee benefit plan; coverage 669
+issued as a supplement to liability insurance; insurance arising 670
+out of workers' compensation or similar law; automobile medical 671
+payment insurance; insurance under which benefits are payable 672
+with or without regard to fault and which is statutorily 673
+required to be contained in any liability insurance policy or 674
+equivalent self-insurance; a medicare supplement policy of 675
+insurance as defined by the superintendent of insurance by rule; 676
+
+Am. Sub. H. B. No. 220 Page 25
+As Passed by the Senate
+coverage under a plan through medicare or the federal employees 677
+benefit program; or any coverage issued under Chapter 55 of 678
+Title 10 of the United States Code and any coverage issued as a 679
+supplement to that coverage. 680
+Sec. 5160.34. (A) As used in this section: 681
+(1) "Chronic condition" means a medical condition that has 682
+persisted after reasonable efforts have been made to relieve or 683
+cure its cause and has continued, either continuously or 684
+episodically, for longer than six continuous months. 685
+(2) "Clinical peer" means a health care provider in the 686
+same, or in a similar, specialty that typically manages the 687
+medical condition, procedure, or treatment under review. 688
+(3) "Emergency services" has the same meaning as in 689
+section 1753.28 of the Revised Code. 690
+(4) "Prior authorization requirement" means any practice 691
+implemented by a medical assistance program in which coverage of 692
+a health care service, device, or drug is dependent upon a 693
+medical assistance recipient or a health care provider, 694
+receiving approval from the department of medicaid or its 695
+designee, including a medicaid managed care organization, prior 696
+to the service, device, or drug being performed, received, or 697
+prescribed, as applicable. "Prior authorization" includes 698
+prospective or utilization review procedures conducted prior to 699
+providing a health care service, device, or drug. 700
+(5) "Urgent care services" means a medical care or other 701
+service for a condition where application of the timeframe for 702
+making routine or non-life threatening care determinations is 703
+either of the following: 704
+(a) Could seriously jeopardize the life, health, or safety 705
+
+Am. Sub. H. B. No. 220 Page 26
+As Passed by the Senate
+of the recipient or others due to the recipient's psychological 706
+state; 707
+(b) In the opinion of a practitioner with knowledge of the 708
+recipient's medical or behavioral condition, would subject the 709
+recipient to adverse health consequences without the care or 710
+treatment that is the subject of the request. 711
+(6) "Utilization review" and "utilization review 712
+organization" have the same meanings as in section 1751.77 of 713
+the Revised Code. 714
+(B) If a medical assistance program has a prior 715
+authorization requirement, the department of medicaid or its 716
+designee, including a medicaid managed care organization, shall 717
+do all of the following: 718
+(1) On or before January 1, 2018, permit a health care 719
+provider to access the prior authorization form through the 720
+applicable electronic software system. 721
+(2)(a) On or before January 1, 2018, permit the department 722
+or its designee to accept and respond to prior prescription 723
+benefit authorization requests through a secure electronic 724
+transmission. 725
+(b) On or before January 1, 2018, the department or its 726
+designee shall accept and respond to prior prescription benefit 727
+authorization requests through a secure electronic transmission 728
+using NCPDP SCRIPT standard ePA transactions, and for prior 729
+medical benefit authorization requests through a secure 730
+electronic transmission using standards established by the 731
+council for affordable quality health care on operating rules 732
+for information exchange or its successor. 733
+(c) For purposes of division (B)(2) of this section, 734
+
+Am. Sub. H. B. No. 220 Page 27
+As Passed by the Senate
+neither of the following shall be considered a secure electronic 735
+transmission: 736
+(i) A facsimile; 737
+(ii) A proprietary payer portal for prescription drug 738
+requests that does not use NCPDP SCRIPT standard. 739
+(3) On or before January 1, 2018, a health care provider 740
+and the department of medicaid or its designee may enter into a 741
+contractual arrangement under which the department or its 742
+designee agrees to process prior authorization requests that are 743
+not submitted electronically because of the financial hardship 744
+that electronic submission of prior authorization requests would 745
+create for the provider or if internet connectivity is limited 746
+or unavailable where the provider is located. 747
+(4)(a) On or before January 1, 2018, if the health care 748
+provider submits the request for prior authorization 749
+electronically as described in divisions (B)(1) and (2) of this 750
+section, respond to all prior authorization requests within 751
+forty-eight hours for urgent care services, or ten calendar days 752
+for any prior authorization request that is not for an urgent 753
+care service, of the time the request is received by the 754
+department or its designee. Division (B)(4) of this section does 755
+not apply to emergency services. 756
+(b) The response required under division (B)(4)(a) of this 757
+section shall indicate whether the request is approved or 758
+denied. If the prior authorization is denied, the department or 759
+its designee shall provide the specific reason for the denial. 760
+(c) If the prior authorization request is incomplete, the 761
+department or its designee shall indicate the specific 762
+additional information that is required to process the request. 763
+
+Am. Sub. H. B. No. 220 Page 28
+As Passed by the Senate
+(5)(a) On or before January 1, 2018, if a health care 764
+provider submits a prior authorization request as described in 765
+divisions (B)(1) and (2) of this section, the department or its 766
+designee shall provide an electronic receipt to the health care 767
+provider acknowledging that the prior authorization request was 768
+received. 769
+(b) On or before January 1, 2018, if the department or its 770
+designee requests additional information that is required to 771
+process a prior authorization request as described in division 772
+(B)(4)(c) of this section, the health care provider shall 773
+provide an electronic receipt to the department or its designee 774
+acknowledging that the request for additional information was 775
+received. 776
+(6)(a) On or before January 1, 2017, honor a prior 777
+authorization approval for an approved drug for the lesser of 778
+the following from the date of approval: 779
+(i) Twelve months; 780
+(ii) The last day of the medical assistance recipient's 781
+eligibility for the medical assistance program. 782
+(b) The duration of all other prior authorization 783
+approvals shall be dictated by the medical assistance program. 784
+(c) The department or its designee, in relation to prior 785
+approval under division (B)(6)(a) of this section, may require a 786
+health care provider to submit information to the department or 787
+its designee indicating that the patient's chronic condition has 788
+not changed. 789
+(i) The request for information by the department or its 790
+designee and the response by the health care provider shall be 791
+in an electronic format, which may be by electronic mail or 792
+
+Am. Sub. H. B. No. 220 Page 29
+As Passed by the Senate
+other electronic communication. 793
+(ii) The frequency of the submission of requested 794
+information shall be consistent with medical or scientific 795
+evidence as defined in section 3922.01 of the Revised Code, but 796
+shall not be required more frequently than quarterly. 797
+(iii) If the health care provider does not respond within 798
+five calendar days from the date the request was received, the 799
+insurer or plan may terminate the twelve-month approval. 800
+(d) A twelve-month approval provided under division (B)(6) 801
+(a) of this section is no longer valid and automatically 802
+terminates if there are changes to federal or state laws or 803
+federal regulatory guidance or compliance information 804
+prescribing that the drug in question is no longer approved or 805
+safe for the intended purpose. 806
+(e) A twelve-month approval provided under division (B)(6) 807
+(a) of this section does not apply to and is not required for 808
+any of the following: 809
+(i) Medications that are prescribed for a non-maintenance 810
+condition; 811
+(ii) Medications that have a typical treatment of less 812
+than one year; 813
+(iii) Medications that require an initial trial period to 814
+determine effectiveness and tolerability, beyond which a one- 815
+year, or greater, prior authorization period will be given; 816
+(iv) Medications where there is medical or scientific 817
+evidence as defined in section 3922.01 of the Revised Code that 818
+do not support a twelve-month prior approval; 819
+(v) Medications that are a schedule I or II controlled 820
+
+Am. Sub. H. B. No. 220 Page 30
+As Passed by the Senate
+substance or any opioid analgesic or benzodiazepine, as defined 821
+in section 3719.01 of the Revised Code; 822
+(vi) Medications that are not prescribed by an in-network 823
+provider as part of a care management program. 824
+(7) On or before January 1, 2017, the department or its 825
+designee may, but is not required to, provide the twelve-month 826
+approval prescribed in division (B)(6)(a) of this section for a 827
+prescription drug that meets either of the following: 828
+(a) The drug is prescribed or administered to treat a rare 829
+medical condition and pursuant to medical or scientific evidence 830
+as defined in section 3922.01 of the Revised Code. 831
+(b) Medications that are controlled substances not 832
+included in division (B)(6)(e)(v) of this section. 833
+For purposes of division (B)(7) of this section, "rare 834
+medical condition" means any disease or condition that affects 835
+fewer than two-hundred thousand individuals in the United 836
+States. 837
+(8) Nothing in division (B)(6) or (7) of this section 838
+prohibits the substitution, in accordance with section 4729.38 839
+of the Revised Code, of any drug that has received a twelve- 840
+month approval under division (B)(6)(a) of this section when 841
+there is a release of either of the following: 842
+(a) A United States food and drug administration approved 843
+comparable brand product or a generic counterpart of a brand 844
+product that is listed as therapeutically equivalent in the 845
+United States food and drug administration's publication titled 846
+approved drug products with therapeutic equivalence evaluations; 847
+(b) An interchangeable biological product, as defined in 848
+
+Am. Sub. H. B. No. 220 Page 31
+As Passed by the Senate
+section 3715.01 of the Revised Code. 849
+(9)(a) On or after January 1, 2017, upon written request, 850
+the department or its designee shall permit a retrospective 851
+review for a claim that is submitted for a service where prior 852
+authorization was required, but not obtained if the service in 853
+question meets all of the following: 854
+(i) The service is directly related to another service for 855
+which prior approval has already been obtained and that has 856
+already been performed. 857
+(ii) The new service was not known to be needed at the 858
+time the original prior authorized service was performed. 859
+(iii) The need for the new service was revealed at the 860
+time the original authorized service was performed. 861
+(b) Once the written request and all necessary information 862
+is received, the department or its designee shall review the 863
+claim for coverage and medical necessity. The department or its 864
+designee shall not deny a claim for such a new service based 865
+solely on the fact that a prior authorization approval was not 866
+received for the new service in question. 867
+(10)(a) On or before January 1, 2017, disclose to all 868
+participating health care providers any new prior authorization 869
+requirement at least thirty days prior to the effective date of 870
+the new requirement. 871
+(b) The notice may be sent via electronic mail or standard 872
+mail and shall be conspicuously entitled "Notice of Changes to 873
+Prior Authorization Requirements." The notice is not required to 874
+contain a complete listing of all changes made to the prior 875
+authorization requirements, but shall include specific 876
+information on where the health care provider may locate the 877
+
+Am. Sub. H. B. No. 220 Page 32
+As Passed by the Senate
+information on the department's or its designee's web site or, 878
+if applicable, the department's or its designee's portal. 879
+(c) All participating health care providers shall promptly 880
+notify the department or its designee of any changes to the 881
+health care provider's electronic mail or standard mail address. 882
+(11)(a) On or before January 1, 2017, make available to 883
+all participating health care providers on its web site or 884
+provider portal a listing of its prior authorization 885
+requirements, including specific information or documentation 886
+that a provider must submit in order for the prior authorization 887
+request to be considered complete. 888
+(b) Make available on its web site information about the 889
+medical assistance programs offered in this state that clearly 890
+identifies specific services, drugs, or devices to which a prior 891
+authorization requirement exists. 892
+(12) On or before January 1, 2018, establish a streamlined 893
+appeal process relating to adverse prior authorization 894
+determinations that shall include all of the following: 895
+(a) For urgent care services, the appeal shall be 896
+considered within forty-eight hours after the department or its 897
+designee receives the appeal. 898
+(b) For all other matters, the appeal shall be considered 899
+within ten calendar days after the department or its designee 900
+receives the appeal. 901
+(c) The appeal shall be between the health care provider 902
+requesting the service in question and a clinical peer appointed 903
+by or contracted by the department or the department's designee. 904
+In the appeal determination provided to the health care 905
+practitioner, the department or its designee shall identify the 906
+
+Am. Sub. H. B. No. 220 Page 33
+As Passed by the Senate
+specialty and relevant qualifications of the clinical peer who 907
+evaluated the appeal. 908
+(d) If the appeal does not resolve the disagreement, the 909
+appeal procedures shall permit the recipient to further appeal 910
+in accordance with section 5160.31 of the Revised Code. 911
+(e) The department or its designee shall not charge a fee 912
+for appealing an adverse prior authorization determination. 913
+(C) Beginning January 1, 2017, except in cases of 914
+fraudulent or materially incorrect information, the department 915
+or its designee shall not retroactively deny a prior 916
+authorization for a health care service, drug, or device, 917
+including an authorization for mental health or substance use 918
+disorder treatment, when all of the following are met: 919
+(1) The health care provider submits a prior authorization 920
+request to the department or its designee for a health care 921
+service, drug, or device. 922
+(2) The department or its designee approves the prior 923
+authorization request after determining that all both of the 924
+following are true: 925
+(a) The recipient is eligible for the health care service, 926
+drug, or device under the medical assistance program. 927
+(b) The health care service, drug, or device is covered by 928
+the medical assistance program. 929
+(c) The health care service, drug, or device meets the 930
+department's standards for medical necessity and prior 931
+authorization. 932
+(3) The health care provider renders the health care 933
+service, drug, or device pursuant to the approved prior 934
+
+Am. Sub. H. B. No. 220 Page 34
+As Passed by the Senate
+authorization request and all of the terms and conditions of the 935
+health care provider's contract with the department or the 936
+department's designee. 937
+(4) On the date the health care provider renders the prior 938
+approved health care service, drug, or device, all of the 939
+following are true: 940
+(a) The recipient is eligible for the medical assistance 941
+program. 942
+(b) The recipient's condition or circumstances related to 943
+the recipient's care has not changed. 944
+(c) The health care provider submits an accurate claim 945
+that matches the information submitted by the health care 946
+provider in the approved prior authorization request. 947
+(5) If the health care provider submits a claim that 948
+includes an unintentional error and the error results in a claim 949
+that does not match the information originally submitted by the 950
+health care provider in the approved prior authorization 951
+request, upon receiving a denial of services from the department 952
+or its designee, the health care provider may resubmit the claim 953
+pursuant to division (C) of this section with the information 954
+that matches the information included in the approved prior 955
+authorization. 956
+(D) Any provision of a contractual arrangement entered 957
+into between the department or its designee and a health care 958
+provider or recipient that is contrary to divisions (A) to (C) 959
+of this section is unenforceable. 960
+(E) The director of medicaid may adopt rules in accordance 961
+with Chapter 119. of the Revised Code as necessary to implement 962
+the provisions of this section. 963
+
+Am. Sub. H. B. No. 220 Page 35
+As Passed by the Senate
+Section 2. That existing sections 1751.72, 3923.041, and 964
+5160.34 of the Revised Code are hereby repealed. 965
+Section 3. Sections 1 and 2 of this act take effect 966
+January 1, 2028. 967

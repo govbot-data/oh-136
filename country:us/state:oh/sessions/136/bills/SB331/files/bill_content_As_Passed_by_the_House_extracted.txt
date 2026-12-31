@@ -1,10 +1,66 @@
-Title: sb331_04_PH
+Title: 
 Official Title: 
 Source: versions - As Passed by the House
-Media Type: text/html
-Extracted With: BeautifulSoup html.parser
-Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
 
-sb331_04_PH As Passed by the House 136th General Assembly Regular Session	Am. S. B. No. 331 2025-2026 Senators Wilson, Blackshear Cosponsors: Senators Brenner, Cirino, Ingram, Craig, DeMora, Gavarone, Hicks-Hudson, Huffman, Johnson, Lang, O'Brien, Reineke, Smith, Timken, Wilkin Representatives Abdullahi, Abrams, Brennan, Brent, Cockley, Ghanbari, Hall, D., Jarrells, Lorenz, Mathews, A., Oelslager, Robb Blasdel, Rogers, Russo, Sigrist, Sims, Synenberg, Thomas, C., Upchurch, White, E. To enact section 102.10 of the Revised Code to allow certain public hospitality employees to accept gratuities. BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO: Section 1. That section 102.10 of the Revised Code be enacted to read as follows: Sec. 102.10. (A) As used in this section, "public hospitality employee" means a public employee who performs the employee's primary duties at any of the following facilities: (1) A publicly owned combined park-camp, recreation camp, recreational vehicle park, or temporary park-camp, as those terms are defined in section 3729.01 of the Revised Code; (2) A publicly owned facility containing a public swimming pool, public spa, or special use pool, as those terms are defined in section 3749.01 of the Revised Code; (3) A publicly owned golf course; (4) A hotel, as defined in section 3731.01 of the Revised Code, that is publicly owned; (5) A publicly owned theater, concert hall, entertainment venue, convention center, or similar space for hosting performances or events; (6) A refuge harbor or marine recreational facility as described in section 1547.72 of the Revised Code; (7) A retail establishment located within a publicly owned facility; (8) A retail food establishment or food service operation, as those terms are defined in section 3717.01 of the Revised Code, located within a publicly owned facility; (9) Any other publicly owned facility that is similar to the facilities described under divisions (A)(1) to (8) of this section. (B) Notwithstanding any provision to the contrary in section 102.03 or 2921.43 of the Revised Code, in addition to a public hospitality employee's regular compensation, and in recognition of services the employee performs in the course of the employee's public employment, both of the following apply: (1) A person may give a gratuity to the employee. (2) The employee may accept the gratuity. (C) No public agency that employs a public hospitality employee who accepts a gratuity under this section shall claim the gratuity as a credit toward the minimum wage rate required under Ohio Constitution, Article II, Section 34a and Chapter 4111. of the Revised Code.
+As Passed by the House
+136th General Assembly
+Regular Session Am. S. B. No. 331
+2025-2026
+Senators Wilson, Blackshear
+Cosponsors: Senators Brenner, Cirino, Ingram, Craig, DeMora, Gavarone, Hicks-
+Hudson, Huffman, Johnson, Lang, O'Brien, Reineke, Smith, Timken, Wilkin
+Representatives Abdullahi, Abrams, Brennan, Brent, Cockley, Ghanbari, Hall, D.,
+Jarrells, Lorenz, Mathews, A., Oelslager, Robb Blasdel, Rogers, Russo, Sigrist,
+Sims, Synenberg, Thomas, C., Upchurch, White, E.
+To enact section 102.10 of the Revised Code to 1
+allow certain public hospitality employees to 2
+accept gratuities. 3
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO:
+Section 1. That section 102.10 of the Revised Code be 4
+enacted to read as follows: 5
+Sec. 102.10. (A) As used in this section, "public 6
+hospitality employee" means a public employee who performs the 7
+employee's primary duties at any of the following facilities: 8
+(1) A publicly owned combined park-camp, recreation camp, 9
+recreational vehicle park, or temporary park-camp, as those 10
+terms are defined in section 3729.01 of the Revised Code; 11
+(2) A publicly owned facility containing a public swimming 12
+pool, public spa, or special use pool, as those terms are 13
+defined in section 3749.01 of the Revised Code; 14
+(3) A publicly owned golf course; 15
+
+Am. S. B. No. 331 Page 2
+As Passed by the House
+(4) A hotel, as defined in section 3731.01 of the Revised 16
+Code, that is publicly owned; 17
+(5) A publicly owned theater, concert hall, entertainment 18
+venue, convention center, or similar space for hosting 19
+performances or events; 20
+(6) A refuge harbor or marine recreational facility as 21
+described in section 1547.72 of the Revised Code; 22
+(7) A retail establishment located within a publicly owned 23
+facility; 24
+(8) A retail food establishment or food service operation, 25
+as those terms are defined in section 3717.01 of the Revised 26
+Code, located within a publicly owned facility; 27
+(9) Any other publicly owned facility that is similar to 28
+the facilities described under divisions (A)(1) to (8) of this 29
+section. 30
+(B) Notwithstanding any provision to the contrary in 31
+section 102.03 or 2921.43 of the Revised Code, in addition to a 32
+public hospitality employee's regular compensation, and in 33
+recognition of services the employee performs in the course of 34
+the employee's public employmen t , both of the following apply: 35
+(1) A person may give a gratuity to the employee. 36
+(2) The employee may accept the gratuit y . 37
+(C) No public agency that employs a public hospitality 38
+employee who accepts a gratuity under this section shall claim 39
+the gratuity as a credit toward the minimum wage rate required 40
+under Ohio Constitution, Article II, Section 34a and Chapter 41
+4111. of the Revised Code. 42

@@ -1,8 +1,58 @@
-Title: None
+Title: 
 Official Title: 
 Source: versions - As Introduced
-Media Type: text/html
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
 
-As Introduced 136th General Assembly Regular Session	H. B. No. 603 2025-2026 Representative Moore Cosponsors: Representatives Ritter, Johnson, Holmes To enact section 6101.162 of the Revised Code to prohibit a conservancy district's board of directors from including certain provisions, such as an indemnification clause, in a contract for the procurement of goods or services. BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO: Section 1. That section 6101.162 of the Revised Code be enacted to read as follows: Sec. 6101.162. (A) Except as otherwise required or permitted by state or federal law, a contract entered into by a conservancy district for the procurement of goods or services shall not include any of the following: (1) A provision that requires the conservancy district to indemnify or hold harmless another person; (2) A provision that names a venue for any action or dispute against the conservancy district other than a court of proper jurisdiction in the state; (3) A provision that requires the conservancy district to agree to limit the liability for any direct loss to the district for bodily injury, death, or damage to property of the district caused by the negligence, intentional or willful misconduct, fraudulent act, recklessness, or other tortious conduct of a person or a person's employees or agents, or a provision that otherwise imposes an indemnification obligation on the district; (4) A provision that requires the conservancy district to be bound by a term or condition that is unknown to the district at the time of signing a contract, that is not specifically negotiated with the district, that may be unilaterally changed by the other party, or that is electronically accepted by a district employee; (5) A provision that is inconsistent with the conservancy district's obligations under section 149.43 of the Revised Code; (6) A provision that limits the conservancy district's ability to recover the cost for a replacement contractor. (B) If a contract contains a term or condition described in division (A) of this section, the term or condition is void ab initio. The contract containing that term or condition otherwise is enforceable as if it did not contain such term or condition.
+As Introduced
+136th General Assembly
+Regular Session H. B. No. 603
+2025-2026
+Representative Moore
+Cosponsors: Representatives Ritter, Johnson, Holmes
+To enact section 6101.162 of the Revised Code to 1
+prohibit a conservancy district's board of 2
+directors from including certain provisions, 3
+such as an indemnification clause, in a contract 4
+for the procurement of goods or services. 5
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO:
+Section 1. That section 6101.162 of the Revised Code be 6
+enacted to read as follows: 7
+Sec. 6101.162. (A) Except as otherwise required or 8
+permitted by state or federal law, a contract entered into by a 9
+conservancy district for the procurement of goods or services 10
+shall not include any of the following: 11
+(1) A provision that requires the conservancy district to 12
+indemnify or hold harmless another person; 13
+(2) A provision that names a venue for any action or 14
+dispute against the conservancy district other than a court of 15
+proper jurisdiction in the state; 16
+(3) A provision that requires the conservancy district to 17
+agree to limit the liability for any direct loss to the district 18
+for bodily injury, death, or damage to property of the district 19
+
+H. B. No. 603 Page 2
+As Introduced
+caused by the negligence, intentional or willful misconduct, 20
+fraudulent act, recklessness, or other tortious conduct of a 21
+person or a person's employees or agents, or a provision that 22
+otherwise imposes an indemnification obligation on the district; 23
+(4) A provision that requires the conservancy district to 24
+be bound by a term or condition that is unknown to the district 25
+at the time of signing a contract, that is not specifically 26
+negotiated with the district, that may be unilaterally changed 27
+by the other party, or that is electronically accepted by a 28
+district employee; 29
+(5) A provision that is inconsistent with the conservancy 30
+district's obligations under section 149.43 of the Revised Code; 31
+(6) A provision that limits the conservancy district's 32
+ability to recover the cost for a replacement contractor. 33
+(B) If a contract contains a term or condition described 34
+in division (A) of this section, the term or condition is void 35
+ab initio. The contract containing that term or condition 36
+otherwise is enforceable as if it did not contain such term or 37
+condition. 38

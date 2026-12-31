@@ -1,10 +1,607 @@
-Title: hb603_05_CH
+Title: 
 Official Title: 
 Source: versions - As Concurred by the House
-Media Type: text/html
-Extracted With: BeautifulSoup html.parser
-Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
 
-hb603_05_CH As Concurred by the House 136th General Assembly Regular Session	Sub. H. B. No. 603 2025-2026 Representative Moore Cosponsors: Representatives Ritter, Johnson, Holmes, Robb Blasdel, Fischer, Bird, Salvo, Sigrist, Stephens, Williams, Willis Senators Schaffer, Chavez, Cirino, Landis, Patton To amend sections 153.503, 153.69, 153.693, 157.04, 157.05, 157.07, 157.08, and 157.09; to amend, for the purpose of adopting new section numbers as indicated in parentheses, sections 157.04 (157.06), 157.05 (157.07), 157.07 (157.08), 157.08 (157.09), and 157.09 (157.10); to enact new sections 157.01, 157.02, 157.03, 157.04, 157.05, and 157.11 and sections 157.021, 2307.82, and 6101.162; and to repeal sections 157.01, 157.02, 157.03, 157.06, 157.10, and 157.11 of the Revised Code to prohibit a conservancy district's board of directors from including certain provisions, such as an indemnification clause, in a contract for the procurement of goods or services to update the Ohio Coordinate System to adhere to the National Spatial Reference System, to require a public authority or other party to a professional design services contract to note variations from an industry standard form, and to enact the Agriculture, Energy Security, and Independence Act. BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO: Section 1. That sections 153.503, 153.69, 153.693, 157.04, 157.05, 157.07, 157.08, and 157.09 be amended; sections 157.04 (157.06), 157.05 (157.07), 157.07 (157.08), 157.08 (157.09), and 157.09 (157.10) be amended for the purpose of adopting new section numbers as indicated in parentheses; and new sections 157.01, 157.02, 157.03, 157.04, 157.05, and 157.11 and sections 157.021, 2307.82, and 6101.162 of the Revised Code be enacted to read as follows: Sec. 153.503. (A) The Ohio facilities construction commission, pursuant to Chapter 119. of the Revised Code, shall adopt rules to do all of the following: (1) Prescribe the procedures and criteria for determining the best value selection of a construction manager at risk or design-build firm; (2) Set forth standards to be followed by construction managers at risk and design-build firms when establishing prequalification criteria pursuant to section 153.502 of the Revised Code; (3) Prescribe the form for the contract documents to be used by a construction manager at risk, design-build firm, or general contractor when entering into a subcontract; (4) Prescribe the form for the contract documents to be used by a public authority when entering into a contract with a construction manager at risk or , professional design firm, design-build firm, architect, engineer, or general contracting firm. (B) The rules adopted under divisions (A)(3) and (4) of this section shall include a requirement that a public authority, construction manager at risk, professional design firm, design-build firm, architect, engineer, or general contracting firm utilizing a prescribed industry standard published contract or subcontract form shall provide the form in a manner that indicates any alteration to the standard form by striking through and underlining any changes to the original language of the standard form, by cross-referencing conditions that are supplemental to the standard form, or by including conditions that are supplemental to the standard form that cross-reference the section or sections of the standard form being altered. Failure to indicate an alteration to the original language of the standard form in the manner required above results in the alteration being void and without effect such that the original language prevails. Sec. 153.69. For every professional design services contract, each public authority planning to contract for professional design services shall evaluate the statements of qualifications submitted by professional design firms specifically regarding the project, and may hold discussions with individual firms to explore further the firms' statements of qualifications, the scope and nature of the services the firms would provide, and the various technical approaches the firms may take toward the project. Following this evaluation, the public authority shall: (A) Select and rank no fewer than three firms which it considers to be the most qualified to provide the required professional design services, except when the public authority determines in writing that fewer than three qualified firms are available in which case the public authority shall select and rank those firms; (B) Negotiate a contract with the firm ranked most qualified to perform the required services at a compensation determined in writing to be fair and reasonable to the public authority. When utilizing an industry standard published professional design services contract form, the public authority shall provide the contract form in a manner that indicates any alteration to the standard form by striking through and underlining any changes to the original language of the standard form, by cross-referencing conditions that are supplemental to the standard form, or by including conditions that are supplemental to the standard form that cross-reference the section or sections of the standard form being altered. Failure to indicate an alteration to the original language of the standard form in the manner required above results in the alteration being void and without effect such that the original language prevails. Contract negotiations shall be directed toward: (1) Ensuring that the professional design firm and the agency have a mutual understanding of the essential requirements involved in providing the required services; (2) Determining that the firm will make available the necessary personnel, equipment, and facilities to perform the services within the required time; (3) Agreeing upon compensation which is fair and reasonable, taking into account the estimated value, scope, complexity, and nature of the services. (C) If a contract is negotiated with the firm ranked to perform the required services most qualified, the public authority shall, if applicable under section 127.16 of the Revised Code, request approval of the board to make expenditures under the contract. (D) Upon failure to negotiate a contract with the firm ranked most qualified, the public authority shall inform the firm in writing of the termination of negotiations and may enter into negotiations with the firm ranked next most qualified. If negotiations again fail, the same procedure may be followed with each next most qualified firm selected and ranked pursuant to division (A) of this section, in order of ranking, until a contract is negotiated. (E) Should the public authority fail to negotiate a contract with any of the firms selected pursuant to division (A) of this section, the public authority may select and rank additional firms, based on their qualifications, and negotiations may continue as with the firms selected and ranked initially until a contract is negotiated. (F) Nothing in this section affects a public authority's right to accept or reject any or all proposals in whole or in part. Sec. 153.693. (A)(1) For every design-build contract, the public authority planning to contract for design-build services, in consultation with the criteria architect or engineer, shall evaluate the statements of qualifications submitted by design-build firms specifically regarding the project, including the design-build firm's proposed architect or engineer of record. (2) For projects valued at less than four million dollars, the public authority may require the design-build firm to submit a statement along with a pricing proposal described in division (B)(2)(h) of this section. The public authority shall provide each design-build firm who desires to submit both a statement and a proposal a pre-proposal meeting to explore the proposals further, in which the public authority shall provide the design-build firm with a description of the project, including the scope and nature of the proposed services and potential technical approaches. After and only after the public authority ranks and selects firms under division (B)(1) of this section, the public authority shall review the pricing proposals submitted by selected firms under this division, and proceed under division (B)(3) of this section, continuing the selection process from there. (B) Following this evaluation, the public authority shall: (1) Select and rank not fewer than three firms which it considers to be the most qualified to provide the required design-build services, except that the public authority shall select and rank fewer than three firms when the public authority determines in writing that fewer than three qualified firms are available; (2) Provide each selected design-build firm with all of the following: (a) A description of the project and project delivery; (b) The design criteria produced by the criteria architect or engineer under section 153.692 of the Revised Code; (c) A preliminary project schedule; (d) A description of any preconstruction services; (e) A description of the proposed design services; (f) A description of a guaranteed maximum price, including the estimated level of design on which such guaranteed maximum price is based; (g) The form of the design-build services contract. If using an industry standard published design-build services contract form, and if using an industry standard published architectural or engineering services contract form for services provided by the criteria architect or engineer or an architect or engineer of record, the public authority shall provide the form in a manner that indicates any alteration to the standard form by striking through and underlining any changes to the original language of the standard form, by cross-referencing conditions that are supplemental to the standard form, or by including conditions that are supplemental to the standard form that cross-reference the section or sections of the standard form being altered. If the public authority fails to indicate an alteration to the original language of the standard form, the alteration is void and without effect and the original language prevails. (h) Except for projects under division (A)(2) of this section, a request for a pricing proposal that shall be divided into a design services fee and a preconstruction and design-build services fee. The pricing proposal of each design-build firm shall include at least all of the following: (i) A list of key personnel and consultants for the project; (ii) Design concepts adhering to the design criteria produced by the criteria architect or engineer under section 153.692 of the Revised Code; (iii) The design-build firm's statement of general conditions and estimated contingency requirements; (iv) A preliminary project schedule. (3) Evaluate the pricing proposal submitted by each selected firm and, at its discretion, hold discussions with each firm to further investigate its pricing proposal, including the scope and nature of the firm's proposed services and potential technical approaches; (4) Rank the selected firms based on the public authority's evaluation of the value of each firm's pricing proposal, with such evaluation considering each firm's proposed costs and qualifications; (5) Enter into contract negotiations for design-build services with the design-build firm whose pricing proposal the public authority determines to be the best value under this section. (C) In complying with division (B)(5) of this section, contract negotiations shall be directed toward: (1) Ensuring that the design-build firm and the public authority mutually understand the essential requirements involved in providing the required design-build services, the provisions for the use of contingency funds, and the terms of the contract, including terms related to the possible distribution of savings in the final costs of the project; (2) Ensuring that the design-build firm shall be able to provide the necessary personnel, equipment, and facilities to perform the design-build services within the time required by the design-build construction contract; (3) Agreeing upon a procedure and schedule for determining a guaranteed maximum price using an open book pricing method that shall represent the total maximum amount to be paid by the public authority to the design-build firm for the project and that shall include the costs of all work, the cost of its general conditions, the contingency, and the fee payable to the design-build firm. (D) If the public authority fails to negotiate a contract with the design-build firm whose pricing proposal the public authority determines to be the best value as determined under this section, the public authority shall inform the design-build firm in writing of the termination of negotiations. The public authority may then do the following: (1) Negotiate a contract with a design-build firm ranked next highest under this section following the negotiation procedure described in this section; (2) If negotiations fail with the design-build firm under division (D)(1) of this section, negotiate a contract with the design-build firm ranked next highest under this section following the negotiation procedure described in this section and continue negotiating with the design-build firms selected under this section in the order of their ranking until a contract is negotiated. (E) If the public authority fails to negotiate a contract with a design-build firm whose pricing proposal the public authority determines to be the best value as determined under this section, it may select additional design-build firms to provide pricing proposals to the public authority pursuant to this section or may select an alternative delivery method for the project. (F) The public authority may provide a stipend for pricing proposals received from design-build firms. (G) Nothing in this section affects a public authority's right to accept or reject any or all proposals in whole or in part. Sec. 157.01. As used in this chapter: (A) "Conversions" means the relationship between metric units and foot units: (1) "International foot" means a distance equal to exactly 0.3048 meters. (2) "U.S. survey foot" means a distance equal to 1200/3937 meters. (B) "Height" means the coordinate value of the vertical elements of the NSRS expressed as feet or meters and identified as ellipsoid height, orthometric height, or dynamic height: (1) "Dynamic height" means the vertical distance of a point proportional to the value of geopotential energy along a surface. (2) "Ellipsoid height" means the distance from a point on the earth's surface to a reference ellipsoid, measured along a line perpendicular to the ellipsoid's surface, derived directly from global navigation satellite system receivers, which use the ellipsoid as a simple mathematical model to approximate the earth's shape. (3) "Orthometric height" means the vertical distance of a point above the geoid, which is the irregular surface of mean sea level extended under the continents, measured along a plumb line, perpendicular to the geoid, which is approximately equivalent to the height above mean sea level. (C) "Metadata" means a set of data that describes and gives information about other data. "Metadata" includes the geodetic reference system utilized, applicable epoch, statement of positional accuracy of coordinates, methodology, and date of observation. (D) "National geodetic survey" means the agency located within the national ocean service of the national oceanic and atmospheric administration under the United States department of commerce or its successor agency. (E) "NSRS" means the national spatial reference system or its successor. Sec. 157.02. The system of plane coordinates known as the state plane coordinate system 2022, or its successors, that has been established by the national geodetic survey for defining and stating the horizontal positions or locations of points on, above, or below the surface of the earth within this state shall be known as the Ohio coordinate system. (A) The Ohio coordinate system shall consist of the following two layers of zones as defined by the national geodetic survey as part of the NSRS: (1) A single, statewide zone with full coverage of this state; (2) A set of smaller low-distortion projection zones based on county boundaries, that together provide the same coverage as the single statewide zone. (B) The defining parameters of the Ohio coordinate system, including zone definitions, are defined and published by the national geodetic survey or its successors as part of the NSRS. Sec. 157.021. Geodetic coordinates include latitude, longitude, and ellipsoid height. The official geodetic datums to which geodetic coordinates are referenced within this state shall be defined by the NSRS, including latitude, longitude, ellipsoid height, orthometric height, and dynamic height. Sec. 157.03. (A) Pursuant to applicable geodetic standards and in alignment with the directives of the national geodetic survey, the North American Pacific geopotential datum 2022, or the most current official vertical datum established by the national geodetic survey, shall be utilized for the determination of orthometric heights of terrestrial points within this state. (B) Legacy vertical datums, including the North American vertical datum of 1988 and the national geodetic vertical datum of 1929, may be retained solely for the purpose of maintaining historical or legacy datasets. In such cases, the responsible data custodian shall provide accurate and documented conversions from the legacy datum to the currently adopted vertical datum. Sec. 157.04. (A) The plane coordinates of a point on the earth's surface, to be used in expressing the position or location of the point in the appropriate zone of the Ohio coordinate system, shall consist of the following two distances, expressed in feet and decimals of a foot or meters and decimals of a meter, along with the metadata of the observations used to determine the coordinates: (1) The east or x-coordinate shall give the distance east of the Y axis. The Y axis of any zone shall be parallel with the central meridian of that zone. (2) The north or y-coordinate shall give the distance north of the X axis. The X axis of any zone shall be at right angles to the central meridian of that zone. (B) The international foot shall be used for all foot distance and coordinate conversions utilizing horizontal coordinate systems tied to the state plane coordinate system 2022 or later datums or adjustments. (C) The U.S. survey foot shall be used for all foot distance and coordinate conversions utilizing horizontal coordinate systems tied to datums previous to the state plane coordinate system 2022 datum. (D) The international foot shall be used for all foot distance and coordinate conversions utilizing orthometric heights tied to the North American Pacific geopotential datums 2022 or later datums or adjustments. (E) The U.S. survey foot shall be used for all foot distance and coordinate conversions utilizing orthometric heights tied to legacy vertical datums or adjustments. Sec. 157.05. (A) All of the following shall be named in any land description, plat, map, report of survey, or other document in which coordinates based on the Ohio coordinate system are used: (1) The name of the zone as provided by the national geodetic survey; (2) The source geodetic datum, the adjustment date, and the decimal-year epoch date of the survey or coordinate derivation or calculation; (3) The metadata. (B) All of the following shall be named in any land description, plat, map, report of survey, or other document in which orthometric heights are used: (1) The vertical datum and adjustment used; (2) The source of the orthometric height and date of the survey; (3) The metadata. Sec. 157.04 157.06. Plane co-ordinatescoordinates, used to reference and describe land boundary corners and made a part of the recorded description of such corners, shall be considered adequate evidence of the location of such corners in the absence of original physical monuments or other acceptable controlling evidence of original corner locations. In all instances where reference has been made to such co-ordinates plane coordinates in land surveys, the scale, sea level, and grid factors must also be stated for the survey lines used in computing ground distances and areas. Nothing in this chapter shall be construed to require a purchaser or mortgagee of real property to rely wholly on a land description, any part of which depends exclusively upon either the Ohio co-ordinate coordinate system. Sec. 157.05 157.07. When any tract of land extends from one zone into the other the co-ordinate coordinate zones established by section 157.01 157.02 of the Revised Code, the positions of all points on its boundaries may be referenced to either one of the two zones. Sec. 157.07 157.08. Co-ordinates based on either Ohio co-ordinate system and used to describe and locate positions of land boundary corners shall be surveyed and determined within a maximum positional error of plus or minus 0.05 metres, except that it may be less than 0.05 metres if local land survey standards of practice for positional errors so dictate, with respect to the nearest horizontal control station established in conformity with the standards of accuracy and specifications for first and second-order geodetic surveying as prepared and published by the federal geodetic control committee of the United States department of commerce. The standards and specifications issued by the federal geodetic control committee in force on the date of such a survey conducted to describe and locate positions of land boundary corners shall apply. The publication by the United States department of commerce of existing control stations or the acceptance by the department of newly established control stations with intent to publish them shall constitute evidence of adherence to federal geodetic control committee specifications. These limitations may be modified by a duly authorized state government agency to comply with local conditions. Sec. 157.08 157.09. Extension of co-ordinate coordinate control by qualified surveyors for local co-ordinate coordinate control densification shall be executed in conformity with standards of accuracy and specifications for first or second-order geodetic surveys as prepared and published by the federal geodetic control committee of the United States department of commerce pursuant to section 157.07 157.08 of the Revised Code. Control monumentation for analysis of land boundaries, construction control, engineering design and planning, and photogrammetric survey control for such purposes shall be executed in conformity with the standards of accuracy and specifications for first, second, or third-order geodetic surveys as prepared and published by the federal geodetic control committee in force on the date of such survey. Sec. 157.09 157.10. Distances, bearings, and areas computed indirectly from co-ordinates coordinates shall be considered acceptable measurement evidence for land and other surveys if such co-ordinates coordinates have been determined in accordance with sections 157.04157.06, 157.07157.08, and 157.08 157.09 of the Revised Code. Sec. 157.11. In accordance with sections 157.01 to 157.10 of the Revised Code, legacy coordinate systems including the Ohio coordinate system of 1983 and the Ohio coordinate system of 1927 shall not be used after December 31, 2033, and the Ohio coordinate system shall be used after that date. Nothing in sections 157.01 to 157.10 of the Revised Code shall be construed to require that land descriptions using the Ohio coordinate system of 1983 and recorded before January 1, 2034, be conformed to the Ohio coordinate system. Sec. 2307.82. (A) As used in this section: (1) "Agricultural commodity" means, in either a natural or a processed state, any food, fiber, feed, or livestock. (2) "Covered product" means fossil fuels, petroleum products, natural gas, propane, biofuels, agricultural commodities, and products derived from such products, that are lawfully produced, processed, transported, stored, distributed, sold, or otherwise made available for lawful use. (3) "Greenhouse gas" means any of the following gases that are derived from human activity or a natural source: (a) Carbon dioxide; (b) Methane; (c) Nitrous oxide; (d) Hydrofluorocarbons; (e) Perfluorocarbons; (f) Sulfur hexafluoride; (g) Nitrogen trifluoride. (4) "Livestock" has the same meaning as in section 901.70 of the Revised Code. (5) "Tort action" has the same meaning as in section 2307.60 of the Revised Code. (B) No person is liable in a tort action for injury, death, or loss to person or property from an alleged actual or potential effect on climate caused wholly or partly by greenhouse gas emissions, regardless of the type of action or relief sought. (C) Division (B) of this section does not apply if a court finds that the defendant violated any of the following: (1) A state or federal greenhouse gas emission limit; (2) An express term of a valid permit regarding greenhouse gas emissions issued by a state or federal agency with authority to issue such permit; (3) A state or federal environmental law or regulation establishing a standard or operational practice governing the emission, discharge, or storage of a covered product; (4) A federal or state worker protection law. (D) This section applies only to causes of action that accrue on or after the effective date of this section. (E) This section shall not be construed to create a right to bring any civil action, or a judicial remedy under any principle of law or equity, based on the potential effect on climate caused wholly or partly by a greenhouse gas emission. This section also does not apply to or affect any of the following claims that are not based on climate effects: contract or warranty claims, consumer protection claims, product defect claims for physical injury, or local nuisance claims. Sec. 6101.162. (A) Except as otherwise required or permitted by state or federal law, a contract entered into by a conservancy district for the procurement of goods or services shall not include any of the following: (1) A provision that requires the conservancy district to indemnify or hold harmless another person; (2) A provision that names a venue for any action or dispute against the conservancy district other than a court of proper jurisdiction in the state; (3) A provision that requires the conservancy district to agree to limit the liability for any direct loss to the district for bodily injury, death, or damage to property of the district caused by the negligence, intentional or willful misconduct, fraudulent act, recklessness, or other tortious conduct of a person or a person's employees or agents, or a provision that otherwise imposes an indemnification obligation on the district; (4) A provision that requires the conservancy district to be bound by a term or condition that is unknown to the district at the time of signing a contract, that is not specifically negotiated with the district, that may be unilaterally changed by the other party, or that is electronically accepted by a district employee; (5) A provision that is inconsistent with the conservancy district's obligations under section 149.43 of the Revised Code; (6) A provision that limits the conservancy district's ability to recover the cost for a replacement contractor. (B) If a contract contains a term or condition described in division (A) of this section, the term or condition is void ab initio. The contract containing that term or condition otherwise is enforceable as if it did not contain such term or condition. (C) This section does not apply to a contract in effect before the effective date of this section or to the renewal or extension of a contract in effect before the effective date of this section. Section 2. That existing sections 153.503, 153.69, 153.693, 157.04, 157.05, 157.07, 157.08, and 157.09 of the Revised Code are hereby repealed. Section 3. That sections 157.01, 157.02, 157.03, 157.06, 157.10, and 157.11 of the Revised Code are hereby repealed. Section 4. The changes in sections 153.503, 153.69, and 153.693 of the Revised Code as amended by this act apply to a contract entered into on or after the effective date of this section and do not apply to a contract already in effect on the effective date of this section. Section 5. Section 2307.82 of the Revised Code, as enacted by this act, shall be known as the Agriculture, Energy Security, and Independence Act.
+As Concurred by the House
+136th General Assembly
+Regular Session Sub. H. B. No. 603
+2025-2026
+Representative Moore
+Cosponsors: Representatives Ritter, Johnson, Holmes, Robb Blasdel, Fischer,
+Bird, Salvo, Sigrist, Stephens, Williams, Willis
+Senators Schaffer, Chavez, Cirino, Landis, Patton
+To amend sections 153.503, 153.69, 153.693, 157.04, 1
+157.05, 157.07, 157.08, and 157.09; to amend, 2
+for the purpose of adopting new section numbers 3
+as indicated in parentheses, sections 157.04 4
+(157.06), 157.05 (157.07), 157.07 (157.08), 5
+157.08 (157.09), and 157.09 (157.10); to enact 6
+new sections 157.01, 157.02, 157.03, 157.04, 7
+157.05, and 157.11 and sections 157.021, 8
+2307.82, and 6101.162; and to repeal sections 9
+157.01, 157.02, 157.03, 157.06, 157.10, and 10
+157.11 of the Revised Code to prohibit a 11
+conservancy district's board of directors from 12
+including certain provisions, such as an 13
+indemnification clause, in a contract for the 14
+procurement of goods or services to update the 15
+Ohio Coordinate System to adhere to the National 16
+Spatial Reference System, to require a public 17
+authority or other party to a professional 18
+design services contract to note variations from 19
+an industry standard form, and to enact the 20
+Agriculture, Energy Security, and Independence 21
+Act. 22
+
+Sub. H. B. No. 603 Page 2
+As Concurred by the House
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO:
+Section 1. That sections 153.503, 153.69, 153.693, 157.04, 23
+157.05, 157.07, 157.08, and 157.09 be amended; sections 157.04 24
+(157.06), 157.05 (157.07), 157.07 (157.08), 157.08 (157.09), and 25
+157.09 (157.10) be amended for the purpose of adopting new 26
+section numbers as indicated in parentheses; and new sections 27
+157.01, 157.02, 157.03, 157.04, 157.05, and 157.11 and sections 28
+157.021, 2307.82, and 6101.162 of the Revised Code be enacted to 29
+read as follows: 30
+Sec. 153.503. (A) The Ohio facilities construction 31
+commission, pursuant to Chapter 119. of the Revised Code, shall 32
+adopt rules to do all of the following: 33
+(1) Prescribe the procedures and criteria for determining 34
+the best value selection of a construction manager at risk or 35
+design-build firm; 36
+(2) Set forth standards to be followed by construction 37
+managers at risk and design-build firms when establishing 38
+prequalification criteria pursuant to section 153.502 of the 39
+Revised Code; 40
+(3) Prescribe the form for the contract documents to be 41
+used by a construction manager at risk, design-build firm, or 42
+general contractor when entering into a subcontract; 43
+(4) Prescribe the form for the contract documents to be 44
+used by a public authority when entering into a contract with a 45
+construction manager at risk or , professional design firm, 46
+design-build firm, architect, engineer, or general contracting 47
+firm. 48
+
+Sub. H. B. No. 603 Page 3
+As Concurred by the House
+(B) The rules adopted under divisions (A)(3) and (4) of 49
+this section shall include a requirement that a public 50
+authority, construction manager at risk, professional design 51
+firm, design-build firm, architect, engineer, or general 52
+contracting firm utilizing a prescribed industry standard 53
+published contract or subcontract form shall provide the form in 54
+a manner that indicates any alteration to the standard form by 55
+striking through and underlining any changes to the original 56
+language of the standard form, by cross-referencing conditions 57
+that are supplemental to the standard form, or by including 58
+conditions that are supplemental to the standard form that 59
+cross-reference the section or sections of the standard form 60
+being altered. Failure to indicate an alteration to the original 61
+language of the standard form in the manner required above 62
+results in the alteration being void and without effect such 63
+that the original language prevails. 64
+Sec. 153.69. For every professional design services 65
+contract, each public authority planning to contract for 66
+professional design services shall evaluate the statements of 67
+qualifications submitted by professional design firms 68
+specifically regarding the project, and may hold discussions 69
+with individual firms to explore further the firms' statements 70
+of qualifications, the scope and nature of the services the 71
+firms would provide, and the various technical approaches the 72
+firms may take toward the project. Following this evaluation, 73
+the public authority shall: 74
+(A) Select and rank no fewer than three firms which it 75
+considers to be the most qualified to provide the required 76
+professional design services, except when the public authority 77
+determines in writing that fewer than three qualified firms are 78
+available in which case the public authority shall select and 79
+
+Sub. H. B. No. 603 Page 4
+As Concurred by the House
+rank those firms; 80
+(B) Negotiate a contract with the firm ranked most 81
+qualified to perform the required services at a compensation 82
+determined in writing to be fair and reasonable to the public 83
+authority. When utilizing an industry standard published 84
+professional design services contract form, the public authority 85
+shall provide the contract form in a manner that indicates any 86
+alteration to the standard form by striking through and 87
+underlining any changes to the original language of the standard 88
+form, by cross-referencing conditions that are supplemental to 89
+the standard form, or by including conditions that are 90
+supplemental to the standard form that cross-reference the 91
+section or sections of the standard form being altered. Failure 92
+to indicate an alteration to the original language of the 93
+standard form in the manner required above results in the 94
+alteration being void and without effect such that the original 95
+language prevails. Contract negotiations shall be directed 96
+toward: 97
+(1) Ensuring that the professional design firm and the 98
+agency have a mutual understanding of the essential requirements 99
+involved in providing the required services; 100
+(2) Determining that the firm will make available the 101
+necessary personnel, equipment, and facilities to perform the 102
+services within the required time; 103
+(3) Agreeing upon compensation which is fair and 104
+reasonable, taking into account the estimated value, scope, 105
+complexity, and nature of the services. 106
+(C) If a contract is negotiated with the firm ranked to 107
+perform the required services most qualified, the public 108
+
+Sub. H. B. No. 603 Page 5
+As Concurred by the House
+authority shall, if applicable under section 127.16 of the 109
+Revised Code, request approval of the board to make expenditures 110
+under the contract. 111
+(D) Upon failure to negotiate a contract with the firm 112
+ranked most qualified, the public authority shall inform the 113
+firm in writing of the termination of negotiations and may enter 114
+into negotiations with the firm ranked next most qualified. If 115
+negotiations again fail, the same procedure may be followed with 116
+each next most qualified firm selected and ranked pursuant to 117
+division (A) of this section, in order of ranking, until a 118
+contract is negotiated. 119
+(E) Should the public authority fail to negotiate a 120
+contract with any of the firms selected pursuant to division (A) 121
+of this section, the public authority may select and rank 122
+additional firms, based on their qualifications, and 123
+negotiations may continue as with the firms selected and ranked 124
+initially until a contract is negotiated. 125
+(F) Nothing in this section affects a public authority's 126
+right to accept or reject any or all proposals in whole or in 127
+part. 128
+Sec. 153.693. (A)(1) For every design-build contract, the 129
+public authority planning to contract for design-build services, 130
+in consultation with the criteria architect or engineer, shall 131
+evaluate the statements of qualifications submitted by design- 132
+build firms specifically regarding the project, including the 133
+design-build firm's proposed architect or engineer of record. 134
+(2) For projects valued at less than four million dollars, 135
+the public authority may require the design-build firm to submit 136
+a statement along with a pricing proposal described in division 137
+
+Sub. H. B. No. 603 Page 6
+As Concurred by the House
+(B)(2)(h) of this section. The public authority shall provide 138
+each design-build firm who desires to submit both a statement 139
+and a proposal a pre-proposal meeting to explore the proposals 140
+further, in which the public authority shall provide the design- 141
+build firm with a description of the project, including the 142
+scope and nature of the proposed services and potential 143
+technical approaches. After and only after the public authority 144
+ranks and selects firms under division (B)(1) of this section, 145
+the public authority shall review the pricing proposals 146
+submitted by selected firms under this division, and proceed 147
+under division (B)(3) of this section, continuing the selection 148
+process from there. 149
+(B) Following this evaluation, the public authority shall: 150
+(1) Select and rank not fewer than three firms which it 151
+considers to be the most qualified to provide the required 152
+design-build services, except that the public authority shall 153
+select and rank fewer than three firms when the public authority 154
+determines in writing that fewer than three qualified firms are 155
+available; 156
+(2) Provide each selected design-build firm with all of 157
+the following: 158
+(a) A description of the project and project delivery; 159
+(b) The design criteria produced by the criteria architect 160
+or engineer under section 153.692 of the Revised Code; 161
+(c) A preliminary project schedule; 162
+(d) A description of any preconstruction services; 163
+(e) A description of the proposed design services; 164
+(f) A description of a guaranteed maximum price, including 165
+
+Sub. H. B. No. 603 Page 7
+As Concurred by the House
+the estimated level of design on which such guaranteed maximum 166
+price is based; 167
+(g) The form of the design-build services contract. If 168
+using an industry standard published design-build services 169
+contract form, and if using an industry standard published 170
+architectural or engineering services contract form for services 171
+provided by the criteria architect or engineer or an architect 172
+or engineer of record, the public authority shall provide the 173
+form in a manner that indicates any alteration to the standard 174
+form by striking through and underlining any changes to the 175
+original language of the standard form, by cross-referencing 176
+conditions that are supplemental to the standard form, or by 177
+including conditions that are supplemental to the standard form 178
+that cross-reference the section or sections of the standard 179
+form being altered. If the public authority fails to indicate an 180
+alteration to the original language of the standard form, the 181
+alteration is void and without effect and the original language 182
+prevails. 183
+(h) Except for projects under division (A)(2) of this 184
+section, a request for a pricing proposal that shall be divided 185
+into a design services fee and a preconstruction and design- 186
+build services fee. The pricing proposal of each design-build 187
+firm shall include at least all of the following: 188
+(i) A list of key personnel and consultants for the 189
+project; 190
+(ii) Design concepts adhering to the design criteria 191
+produced by the criteria architect or engineer under section 192
+153.692 of the Revised Code; 193
+(iii) The design-build firm's statement of general 194
+
+Sub. H. B. No. 603 Page 8
+As Concurred by the House
+conditions and estimated contingency requirements; 195
+(iv) A preliminary project schedule. 196
+(3) Evaluate the pricing proposal submitted by each 197
+selected firm and, at its discretion, hold discussions with each 198
+firm to further investigate its pricing proposal, including the 199
+scope and nature of the firm's proposed services and potential 200
+technical approaches; 201
+(4) Rank the selected firms based on the public 202
+authority's evaluation of the value of each firm's pricing 203
+proposal, with such evaluation considering each firm's proposed 204
+costs and qualifications; 205
+(5) Enter into contract negotiations for design-build 206
+services with the design-build firm whose pricing proposal the 207
+public authority determines to be the best value under this 208
+section. 209
+(C) In complying with division (B)(5) of this section, 210
+contract negotiations shall be directed toward: 211
+(1) Ensuring that the design-build firm and the public 212
+authority mutually understand the essential requirements 213
+involved in providing the required design-build services, the 214
+provisions for the use of contingency funds, and the terms of 215
+the contract, including terms related to the possible 216
+distribution of savings in the final costs of the project; 217
+(2) Ensuring that the design-build firm shall be able to 218
+provide the necessary personnel, equipment, and facilities to 219
+perform the design-build services within the time required by 220
+the design-build construction contract; 221
+(3) Agreeing upon a procedure and schedule for determining 222
+
+Sub. H. B. No. 603 Page 9
+As Concurred by the House
+a guaranteed maximum price using an open book pricing method 223
+that shall represent the total maximum amount to be paid by the 224
+public authority to the design-build firm for the project and 225
+that shall include the costs of all work, the cost of its 226
+general conditions, the contingency, and the fee payable to the 227
+design-build firm. 228
+(D) If the public authority fails to negotiate a contract 229
+with the design-build firm whose pricing proposal the public 230
+authority determines to be the best value as determined under 231
+this section, the public authority shall inform the design-build 232
+firm in writing of the termination of negotiations. The public 233
+authority may then do the following: 234
+(1) Negotiate a contract with a design-build firm ranked 235
+next highest under this section following the negotiation 236
+procedure described in this section; 237
+(2) If negotiations fail with the design-build firm under 238
+division (D)(1) of this section, negotiate a contract with the 239
+design-build firm ranked next highest under this section 240
+following the negotiation procedure described in this section 241
+and continue negotiating with the design-build firms selected 242
+under this section in the order of their ranking until a 243
+contract is negotiated. 244
+(E) If the public authority fails to negotiate a contract 245
+with a design-build firm whose pricing proposal the public 246
+authority determines to be the best value as determined under 247
+this section, it may select additional design-build firms to 248
+provide pricing proposals to the public authority pursuant to 249
+this section or may select an alternative delivery method for 250
+the project. 251
+
+Sub. H. B. No. 603 Page 10
+As Concurred by the House
+(F) The public authority may provide a stipend for pricing 252
+proposals received from design-build firms. 253
+(G) Nothing in this section affects a public authority's 254
+right to accept or reject any or all proposals in whole or in 255
+part. 256
+Sec. 157.01. As used in this chapter : 257
+(A) "Conversions" means the relationship between metric 258
+units and foot units: 259
+(1) "International foot" means a distance equal to exactly 260
+0.3048 meters. 261
+(2) "U.S. survey foot" means a distance equal to 1200/3937 262
+meters. 263
+(B) "Height" means the coordinate value of the vertical 264
+elements of the NSRS expressed as feet or meters and identified 265
+as ellipsoid height, orthometric height, or dynamic height: 266
+(1) "Dynamic height" means the vertical distance of a 267
+point proportional to the value of geopotential energy along a 268
+surface. 269
+(2) "Ellipsoid height" means the distance from a point on 270
+the earth's surface to a reference ellipsoid, measured along a 271
+line perpendicular to the ellipsoid's surface, derived directly 272
+from global navigation satellite system receivers, which use the 273
+ellipsoid as a simple mathematical model to approximate the 274
+earth's shape. 275
+(3) "Orthometric height" means the vertical distance of a 276
+point above the geoid, which is the irregular surface of mean 277
+sea level extended under the continents, measured along a plumb 278
+line, perpendicular to the geoid, which is approximately 279
+
+Sub. H. B. No. 603 Page 11
+As Concurred by the House
+equivalent to the height above mean sea level. 280
+(C) "Metadata" means a set of data that describes and 281
+gives information about other data. "Metadata" includes the 282
+geodetic reference system utilized, applicable epoch, statement 283
+of positional accuracy of coordinates, methodology, and date of 284
+observation. 285
+(D) "National geodetic survey" means the agency located 286
+within the national ocean service of the national oceanic and 287
+atmospheric administration under the United States department of 288
+commerce or its successor agency. 289
+(E) "NSRS" means the national spatial reference system or 290
+its successor. 291
+Sec. 157.02. The system of plane coordinates known as the 292
+state plane coordinate system 2022, or its successors, that has 293
+been established by the national geodetic survey for defining 294
+and stating the horizontal positions or locations of points on, 295
+above, or below the surface of the earth within this state shall 296
+be known as the Ohio coordinate system. 297
+(A) The Ohio coordinate system shall consist of the 298
+following two layers of zones as defined by the national 299
+geodetic survey as part of the NSRS: 300
+(1) A single, statewide zone with full coverage of this 301
+state; 302
+(2) A set of smaller low-distortion projection zones based 303
+on county boundaries, that together provide the same coverage as 304
+the single statewide zone. 305
+(B) The defining parameters of the Ohio coordinate system, 306
+including zone definitions, are defined and published by the 307
+
+Sub. H. B. No. 603 Page 12
+As Concurred by the House
+national geodetic survey or its successors as part of the NSRS. 308
+Sec. 157.021. Geodetic coordinates include latitude, 309
+longitude, and ellipsoid height. The official geodetic datums to 310
+which geodetic coordinates are referenced within this state 311
+shall be defined by the NSRS, including latitude, longitude, 312
+ellipsoid height, orthometric height, and dynamic height. 313
+Sec. 157.03. (A) Pursuant to applicable geodetic standard s 314
+and in alignment with the directives of the national geodetic 315
+survey, the North American Pacific geopotential datum 2022, or 316
+the most current official vertical datum established by the 317
+national geodetic survey, shall be utilized for the 318
+determination of orthometric heights of terrestrial points 319
+within this state. 320
+(B) Legacy vertical datums, including the North American 321
+vertical datum of 1988 and the national geodetic vertical datum 322
+of 1929, may be retained solely for the purpose of maintaining 323
+historical or legacy datasets. In such cases, the responsible 324
+data custodian shall provide accurate and documented conversions 325
+from the legacy datum to the currently adopted vertical datum. 326
+Sec. 157.04. (A) The plane coordinates of a point on the 327
+earth's surface, to be used in expressing the position or 328
+location of the point in the appropriate zone of the Ohio 329
+coordinate system, shall consist of the following two distances, 330
+expressed in feet and decimals of a foot or meters and decimals 331
+of a meter, along with the metadata of the observations used to 332
+determine the coordinates: 333
+(1) The east or x-coordinate shall give the distance east 334
+of the Y axis. The Y axis of any zone shall be parallel with the 335
+central meridian of that zone. 336
+
+Sub. H. B. No. 603 Page 13
+As Concurred by the House
+(2) The north or y-coordinate shall give the distance 337
+north of the X axis. The X axis of any zone shall be at right 338
+angles to the central meridian of that zone. 339
+(B) The international foot shall be used for all foot 340
+distance and coordinate conversions utilizing horizontal 341
+coordinate systems tied to the state plane coordinate system 342
+2022 or later datums or adjustments. 343
+(C) The U.S. survey foot shall be used for all foot 344
+distance and coordinate conversions utilizing horizontal 345
+coordinate systems tied to datums previous to the state plane 346
+coordinate system 2022 datum. 347
+(D) The international foot shall be used for all foot 348
+distance and coordinate conversions utilizing orthometric 349
+heights tied to the North American Pacific geopotential datums 350
+2022 or later datums or adjustments. 351
+(E) The U.S. survey foot shall be used for all foot 352
+distance and coordinate conversions utilizing orthometric 353
+heights tied to legacy vertical datums or adjustments. 354
+Sec. 157.05. (A) All of the following shall be named in 355
+any land description, plat, map, report of survey, or other 356
+document in which coordinates based on the Ohio coordinate 357
+system are used: 358
+(1) The name of the zone as provided by the national 359
+geodetic survey; 360
+(2) The source geodetic datum, the adjustment date, and 361
+the decimal-year epoch date of the survey or coordinate 362
+derivation or calculation; 363
+(3) The metadata. 364
+
+Sub. H. B. No. 603 Page 14
+As Concurred by the House
+(B) All of the following shall be named in any land 365
+description, plat, map, report of survey, or other document in 366
+which orthometric heights are used: 367
+(1) The vertical datum and adjustment used; 368
+(2) The source of the orthometric height and date of the 369
+survey; 370
+(3) The metadata. 371
+Sec. 157.04 157.06. Plane co-ordinatescoordinates, used to 372
+reference and describe land boundary corners and made a part of 373
+the recorded description of such corners, shall be considered 374
+adequate evidence of the location of such corners in the absence 375
+of original physical monuments or other acceptable controlling 376
+evidence of original corner locations. In all instances where 377
+reference has been made to such co-ordinates plane coordinates 378
+in land surveys, the scale, sea level, and grid factors must 379
+also be stated for the survey lines used in computing ground 380
+distances and areas. 381
+Nothing in this chapter shall be construed to require a 382
+purchaser or mortgagee of real property to rely wholly on a land 383
+description, any part of which depends exclusively upon either 384
+the Ohio co-ordinate coordinate system. 385
+Sec. 157.05 157.07. When any tract of land extends from 386
+one zone into the other the co-ordinate coordinate zones 387
+established by section 157.01 157.02 of the Revised Code, the 388
+positions of all points on its boundaries may be referenced to 389
+either one of the two zones. 390
+Sec. 157.07 157.08. Co-ordinates based on either Ohio co- 391
+ordinate system and used to describe and locate positions of 392
+land boundary corners shall be surveyed and determined within a 393
+
+Sub. H. B. No. 603 Page 15
+As Concurred by the House
+maximum positional error of plus or minus 0.05 metres, except 394
+that it may be less than 0.05 metres if local land survey 395
+standards of practice for positional errors so dictate, with 396
+respect to the nearest horizontal control station established in 397
+conformity with the standards of accuracy and specifications for 398
+first and second-order geodetic surveying as prepared and 399
+published by the federal geodetic control committee of the 400
+United States department of commerce. The standards and 401
+specifications issued by the federal geodetic control committee 402
+in force on the date of such a survey conducted to describe and 403
+locate positions of land boundary corners shall apply. The 404
+publication by the United States department of commerce of 405
+existing control stations or the acceptance by the department of 406
+newly established control stations with intent to publish them 407
+shall constitute evidence of adherence to federal geodetic 408
+control committee specifications. These limitations may be 409
+modified by a duly authorized state government agency to comply 410
+with local conditions. 411
+Sec. 157.08 157.09. Extension of co-ordinate coordinate 412
+control by qualified surveyors for local co-ordinate coordinate 413
+control densification shall be executed in conformity with 414
+standards of accuracy and specifications for first or second- 415
+order geodetic surveys as prepared and published by the federal 416
+geodetic control committee of the United States department of 417
+commerce pursuant to section 157.07 157.08 of the Revised Code. 418
+Control monumentation for analysis of land boundaries, 419
+construction control, engineering design and planning, and 420
+photogrammetric survey control for such purposes shall be 421
+executed in conformity with the standards of accuracy and 422
+specifications for first, second, or third-order geodetic 423
+surveys as prepared and published by the federal geodetic 424
+
+Sub. H. B. No. 603 Page 16
+As Concurred by the House
+control committee in force on the date of such survey. 425
+Sec. 157.09 157.10. Distances, bearings, and areas 426
+computed indirectly from co-ordinates coordinates shall be 427
+considered acceptable measurement evidence for land and other 428
+surveys if such co-ordinates coordinates have been determined in 429
+accordance with sections 157.04157.06, 157.07157.08, and 157.08 430
+157.09 of the Revised Code. 431
+Sec. 157.11. In accordance with sections 157.01 to 157.10 432
+of the Revised Code, legacy coordinate systems including the 433
+Ohio coordinate system of 1983 and the Ohio coordinate system of 434
+1927 shall not be used after December 31, 2033, and the Ohio 435
+coordinate system shall be used after that date. Nothing in 436
+sections 157.01 to 157.10 of the Revised Code shall be construed 437
+to require that land descriptions using the Ohio coordinate 438
+system of 1983 and recorded before January 1, 2034, be conformed 439
+to the Ohio coordinate system. 440
+Sec. 2307.82. (A) As used in this section : 441
+(1) "Agricultural commodity" means, in either a natural or 442
+a processed state, any food, fiber, feed, or livestock. 443
+(2) "Covered product" means fossil fuels, petroleum 444
+products, natural gas, propane, biofuels, agricultural 445
+commodities, and products derived from such products, that are 446
+lawfully produced, processed, transported, stored, distributed, 447
+sold, or otherwise made available for lawful use. 448
+(3) "Greenhouse gas" means any of the following gases that 449
+are derived from human activity or a natural source: 450
+(a) Carbon dioxide; 451
+(b) Methane; 452
+
+Sub. H. B. No. 603 Page 17
+As Concurred by the House
+(c) Nitrous oxide; 453
+(d) Hydrofluorocarbons; 454
+(e) Perfluorocarbons; 455
+(f) Sulfur hexafluoride; 456
+(g) Nitrogen trifluoride. 457
+(4) "Livestock" has the same meaning as in section 901.70 458
+of the Revised Code. 459
+(5) "Tort action" has the same meaning as in section 460
+2307.60 of the Revised Code. 461
+(B) No person is liable in a tort action for injury, 462
+death, or loss to person or property from an alleged actual or 463
+potential effect on climate caused wholly or partly by 464
+greenhouse gas emissions, regardless of the type of action or 465
+relief sought. 466
+(C) Division (B) of this section does not apply if a court 467
+finds that the defendant violated any of the following: 468
+(1) A state or federal greenhouse gas emission limit; 469
+(2) An express term of a valid permit regarding greenhouse 470
+gas emissions issued by a state or federal agency with authority 471
+to issue such permit; 472
+(3) A state or federal environmental law or regulation 473
+establishing a standard or operational practice governing the 474
+emission, discharge, or storage of a covered product; 475
+(4) A federal or state worker protection law. 476
+(D) This section applies only to causes of action that 477
+accrue on or after the effective date of this section. 478
+
+Sub. H. B. No. 603 Page 18
+As Concurred by the House
+(E) This section shall not be construed to create a right 479
+to bring any civil action, or a judicial remedy under any 480
+principle of law or equity, based on the potential effect on 481
+climate caused wholly or partly by a greenhouse gas emission. 482
+This section also does not apply to or affect any of the 483
+following claims that are not based on climate effects: contract 484
+or warranty claims, consumer protection claims, product defect 485
+claims for physical injury, or local nuisance claims. 486
+Sec. 6101.162. (A) Except as otherwise required or 487
+permitted by state or federal law, a contract entered into by a 488
+conservancy district for the procurement of goods or services 489
+shall not include any of the following: 490
+(1) A provision that requires the conservancy district to 491
+indemnify or hold harmless another person; 492
+(2) A provision that names a venue for any action or 493
+dispute against the conservancy district other than a court of 494
+proper jurisdiction in the state; 495
+(3) A provision that requires the conservancy district to 496
+agree to limit the liability for any direct loss to the district 497
+for bodily injury, death, or damage to property of the district 498
+caused by the negligence, intentional or willful misconduct, 499
+fraudulent act, recklessness, or other tortious conduct of a 500
+person or a person's employees or agents, or a provision that 501
+otherwise imposes an indemnification obligation on the district; 502
+(4) A provision that requires the conservancy district to 503
+be bound by a term or condition that is unknown to the district 504
+at the time of signing a contract, that is not specifically 505
+negotiated with the district, that may be unilaterally changed 506
+by the other party, or that is electronically accepted by a 507
+
+Sub. H. B. No. 603 Page 19
+As Concurred by the House
+district employee; 508
+(5) A provision that is inconsistent with the conservancy 509
+district's obligations under section 149.43 of the Revised Code; 510
+(6) A provision that limits the conservancy district's 511
+ability to recover the cost for a replacement contractor. 512
+(B) If a contract contains a term or condition described 513
+in division (A) of this section, the term or condition is void 514
+ab initio. The contract containing that term or condition 515
+otherwise is enforceable as if it did not contain such term or 516
+condition. 517
+(C) This section does not apply to a contract in effect 518
+before the effective date of this section or to the renewal or 519
+extension of a contract in effect before the effective date of 520
+this section. 521
+Section 2. That existing sections 153.503, 153.69, 522
+153.693, 157.04, 157.05, 157.07, 157.08, and 157.09 of the 523
+Revised Code are hereby repealed. 524
+Section 3. That sections 157.01, 157.02, 157.03, 157.06, 525
+157.10, and 157.11 of the Revised Code are hereby repealed. 526
+Section 4. The changes in sections 153.503, 153.69, and 527
+153.693 of the Revised Code as amended by this act apply to a 528
+contract entered into on or after the effective date of this 529
+section and do not apply to a contract already in effect on the 530
+effective date of this section. 531
+Section 5. Section 2307.82 of the Revised Code, as enacted 532
+by this act, shall be known as the Agriculture, Energy Security, 533
+and Independence Act. 534

@@ -1,8 +1,43 @@
-Title: hb986_00_IN
+Title: 
 Official Title: 
 Source: versions - As Introduced
-Media Type: text/html
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
 
-hb986_00_IN As Introduced 136th General Assembly Regular Session	H. B. No. 986 2025-2026 Representative Stephens To enact sections 1115.30 and 1733.54 of the Revised Code to prohibit a credit union from acquiring an Ohio bank. BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO: Section 1. That sections 1115.30 and 1733.54 of the Revised Code be enacted to read as follows: Sec. 1115.30. Notwithstanding section 1733.412 of the Revised Code any other provision of the Revised Code to the contrary, a credit union chartered under Chapter 1733. of the Revised Code or a foreign credit union as defined in section 1733.01 of the Revised Code shall not acquire a bank chartered in this state or otherwise enter into a purchase and assumption agreement to purchase or acquire any of the assets or assume or acquire any of the liabilities of a bank chartered in this state as part of the subsequent dissolution or surrender of the bank's charter. Sec. 1733.54. Notwithstanding section 1733.412 of the Revised Code or any other provision of the Revised Code to the contrary, a credit union chartered under Chapter 1733. of the Revised Code or a foreign credit union shall not acquire a bank chartered in this state or otherwise enter into a purchase and assumption agreement to purchase or acquire any of the assets or assume or acquire any of the liabilities of a bank chartered in this state as part of the subsequent dissolution or surrender of the bank's charter.
+As Introduced
+136th General Assembly
+Regular Session H. B. No. 986
+2025-2026
+Representative Stephens
+To enact sections 1115.30 and 1733.54 of the 1
+Revised Code to prohibit a credit union from 2
+acquiring an Ohio bank. 3
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO:
+Section 1. That sections 1115.30 and 1733.54 of the 4
+Revised Code be enacted to read as follows: 5
+Sec. 1115.30. Notwithstanding section 1733.412 of the 6
+Revised Code any other provision of the Revised Code to the 7
+contrary, a credit union chartered under Chapter 1733. of the 8
+Revised Code or a foreign credit union as defined in section 9
+1733.01 of the Revised Code shall not acquire a bank chartered 10
+in this state or otherwise enter into a purchase and assumption 11
+agreement to purchase or acquire any of the assets or assume or 12
+acquire any of the liabilities of a bank chartered in this state 13
+as part of the subsequent dissolution or surrender of the bank's 14
+charter. 15
+Sec. 1733.54. Notwithstanding section 1733.412 of the 16
+Revised Code or any other provision of the Revised Code to the 17
+contrary, a credit union chartered under Chapter 1733. of the 18
+Revised Code or a foreign credit union shall not acquire a bank 19
+chartered in this state or otherwise enter into a purchase and 20
+
+H. B. No. 986 Page 2
+As Introduced
+assumption agreement to purchase or acquire any of the assets or 21
+assume or acquire any of the liabilities of a bank chartered in 22
+this state as part of the subsequent dissolution or surrender of 23
+the bank's charter. 24

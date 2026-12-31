@@ -1,10 +1,1414 @@
-Title: hb639_06_CH
+Title: 
 Official Title: 
 Source: versions - As Concurred by the House
-Media Type: text/html
-Extracted With: BeautifulSoup html.parser
-Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
 
 ================================================================================
 
-hb639_06_CH As Concurred by the House 136th General Assembly Regular Session	Sub. H. B. No. 639 2025-2026 Representatives Deeter, Click Cosponsors: Representatives King, Abrams, Brennan, Schmidt, Barhorst, Bird, Craig, Daniels, Fowler Arthur, John, Johnson, Kishman, Lampton, Lorenz, Manning, Mathews, A., Mathews, T., Miller, K., Richardson, Ritter, Robb Blasdel, Stephens, Swearingen, Williams, Willis, Young Senators Cirino, Gavarone, Johnson, Reineke, Romanchuk To amend sections 3704.01, 3704.03, 3704.031, 3704.0310, and 3704.09 and to enact section 3767.52 of the Revised Code to create a complete defense to certain nuisance claims regarding racing facilities and racetracks and to generally reenact current law provisions governing air nuisance rules and community air monitoring that were found inapplicable by the Franklin County Court of Common Pleas. BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO: Section 1. That sections 3704.01, 3704.03, 3704.031, 3704.0310, and 3704.09 be amended and section 3767.52 of the Revised Code be enacted to read as follows: Sec. 3704.01. As used in this chapter: (A) "Administrator" means the administrator of the United States environmental protection agency or the chief executive of any successor federal agency responsible for implementation of the federal Clean Air Act. (B) "Air contaminant" means particulate matter, dust, fumes, gas, mist, radionuclides, smoke, vapor, or odorous substances, or any combination thereof, but does not mean emissions from agricultural production activities, as defined in section 929.01 of the Revised Code, that are consistent with generally accepted agricultural practices, were established prior to adjacent nonagricultural activities, have no substantial, adverse effect on the public health, safety, or welfare, do not result from the negligent or other improper operations of any such agricultural activities, and would not be required to obtain a Title V permit. For the purposes of this chapter, agricultural production activities do not include the installation and operation of off-farm facilities for the storage or processing of agricultural products, including, but not limited to, alfalfa dehydrating facilities, rendering plants, and feed and grain mills, elevators, and terminals. (C) "Air contaminant source" means each separate operation or activity that results or may result in the emission of any air contaminant. (D) "Air pollution" means the presence in the ambient air of one or more air contaminants or any combination thereof in sufficient quantity and of such characteristics and duration as is or threatens to be injurious to human health or welfare, plant or animal life, or property, or as unreasonably interferes with the comfortable enjoyment of life or property. (E) "Ambient air" means that portion of the atmosphere outside of buildings and other enclosures, stacks, or ducts that surrounds human, plant, or animal life or property. (F) "Best available technology" means any combination of work practices, raw material specifications, throughput limitations, source design characteristics, an evaluation of the annualized cost per ton of pollutant removed, and air pollution control devices that have been previously demonstrated to the director of environmental protection to operate satisfactorily in this state or other states with similar air quality on substantially similar air pollution sources. (G) "Change within a permitted facility" means, within the context of the Title V permit program established under section 3704.036 of the Revised Code, a change that is limited by a federally enforceable provision of an applicable Title V permit and that does not include physical, production, or other changes that are neither addressed nor limited by the federally enforceable portion of a Title V permit unless the change would result in a violation of a federally enforceable requirement or a modification under Title I of the federal Clean Air Act or would be subject to any requirements under Title IV of that act. (H) "Community air monitoring" means any measurement or quantification of ambient air concentrations of an air contaminant, including both one-time monitoring events and multi-sampling events. "Community air monitoring" does not include any of the following: (1) Monitoring conducted using monitoring devices identified in the most recent approved version of the United States environmental protection agency's document entitled "List of Designated Reference and Equivalent Methods"; (2) Monitoring conducted using monitoring devices identified in the most recent approved version of the United State environmental protection agency's document entitled "Air Monitoring Network Plan" that are installed and operated in accordance with 40 C.F.R. 58 by the environmental protection agency or by a local air pollution control authority under the terms of a delegation agreement entered into under section 3704.111 of the Revised Code; (3) Any measurement or quantification of ambient air concentrations of an air contaminant that is specifically identified or described in and either required or allowed to be used for the particular air contaminant source or source category for which it is being used under any of the following: (a) The federal Clean Air Act; (b) Any implementation plan promulgated or approved before the effective date of this amendment; (c) Any permit, variance, or order issued before the effective date of this amendment or any renewal thereof after the effective date of this amendment; (d) Any other permit, variance, or order issued on or after the effective date of this amendment, if the use of the measurement system, testing equipment, tool, or process was proposed, requested, or voluntarily accepted by the air contaminant source or sources subject to that permit, variance, or order. (4) Any monitoring system installed and used by the environmental protection agency or by a local air pollution control authority under the terms of a delegation agreement entered into under section 3704.111 of the Revised Code, including, but not limited to, all of the following: (a) A monitoring system used to measure polyfluoroalkyl substances (PFAS) in ambient air or precipitation, using a technique approved for that purpose by the United States environmental protection agency; (b) A monitoring system used to measure contaminants identified by the American conference of governmental industrial hygienists using methodologies consistent with the procedures identified under method guidelines 1 and 2 of the United States occupational safety and health administration; (c) A monitoring system used to investigate and respond to any accidents, spills, or releases under the authority of any emergency response program developed and implemented under Chapter 3750. of the Revised Code or Chapter 3745-104 of the Administrative Code; (d) A monitoring system used to investigate any release that exceeds the reporting quantities under 40 C.F.R. 302; (e) A monitoring system used to measure any of the compounds identified under section 112(b) of the federal Clean Air Act or Chapter 3745-114 of the Administrative Code; (f) A monitoring system used under the national atmospheric deposition program; (g) A monitoring system used to measure contaminants consistent with the "National Emission Standards for Hazardous Air Pollutants from Petroleum Refineries," 40 C.F.R. 63, Subpart CC. (H) "Community air monitoring" means any measurement or quantification of ambient air concentrations of an air contaminant, including both one-time monitoring events and multi-sampling events. "Community air monitoring" does not include any of the following: (1) Monitoring conducted using monitoring devices identified in the most recent approved version of the United States environmental protection agency's document entitled "List of Designated Reference and Equivalent Methods"; (2) Monitoring conducted using monitoring devices identified in the most recent approved version of the United State environmental protection agency's document entitled "Air Monitoring Network Plan" that are installed and operated in accordance with 40 C.F.R. 58 by the environmental protection agency or by a local air pollution control authority under the terms of a delegation agreement entered into under section 3704.111 of the Revised Code; (3) Any measurement or quantification of ambient air concentrations of an air contaminant that is specifically identified or described in and either required or allowed to be used for the particular air contaminant source or source category for which it is being used under any of the following: (a) The federal Clean Air Act; (b) Any implementation plan promulgated or approved before the effective date of this amendment; (c) Any permit, variance, or order issued before the effective date of this amendment or any renewal thereof after the effective date of this amendment; (d) Any other permit, variance, or order issued on or after the effective date of this amendment, if the use of the measurement system, testing equipment, tool, or process was proposed, requested, or voluntarily accepted by the air contaminant source or sources subject to that permit, variance, or order. (4) Any monitoring system installed and used by the environmental protection agency or by a local air pollution control authority under the terms of a delegation agreement entered into under section 3704.111 of the Revised Code, including, but not limited to, all of the following: (a) A monitoring system used to measure polyfluoroalkyl substances (PFAS) in ambient air or precipitation, using a technique approved for that purpose by the United States environmental protection agency; (b) A monitoring system used to measure contaminants identified by the American conference of governmental industrial hygienists using methodologies consistent with the procedures identified under method guidelines 1 and 2 of the United States occupational safety and health administration; (c) A monitoring system used to investigate and respond to any accidents, spills, or releases under the authority of any emergency response program developed and implemented under Chapter 3750. of the Revised Code or Chapter 3745-104 of the Administrative Code; (d) A monitoring system used to investigate any release that exceeds the reporting quantities under 40 C.F.R. 302; (e) A monitoring system used to measure any of the compounds identified under section 112(b) of the federal Clean Air Act or Chapter 3745-114 of the Administrative Code; (f) A monitoring system used under the national atmospheric deposition program; (g) A monitoring system used to measure contaminants consistent with the "National Emission Standards for Hazardous Air Pollutants from Petroleum Refineries," 40 C.F.R. 63, Subpart CC. (I) "Emit" or "emission" means the release into the ambient air of an air contaminant. (J) "Emission limitation" and "emission standard" mean a requirement that limits the quantity, rate, or concentration of emissions of air contaminants, including any requirement relating to the operation or maintenance of an air contaminant source. (K) "Facility," for the purposes of the Title V permit program established under section 3704.036 of the Revised Code, means all of the emitting activities that are located on contiguous or adjacent properties that are under the control of the same person or persons or are under common control and that are in the same major group as described in the standard Industrial Classification Manual, 1987. (L) "Federal Clean Air Act" means "Air Quality Act of 1967," 81 Stat. 485, 42 U.S.C. 1857, as amended by "Clean Air Act Amendments of 1970," 84 Stat. 1676, 42 U.S.C. 1857, "Act of November 18, 1971," 85 Stat. 464, 42 U.S.C. 1857, "Act of April 9, 1973," 87 Stat. 11, 42 U.S.C. 1857, "Act of June 24, 1974," 88 Stat. 248, 42 U.S.C. 1857, "Clean Air Act Amendments of 1977," 91 Stat. 685, 42 U.S.C. 7401, "Safe Drinking Water Act Amendments of 1977," 91 Stat. 1393, 42 U.S.C. 7401, "Clean Air Act Amendments of 1990," 104 Stat. 2399, 42 U.S.C.A. 7401, and any other amendments that have been or may hereafter be adopted, or any supplements to those acts and laws of the United States that have been or may hereafter be enacted in substitution therefor, together with any regulations that have been or may hereafter be adopted by the administrator by virtue of and in accordance with those acts and laws. Reference to a particular title or section of the federal Clean Air Act includes any amendments that have been or may hereafter be enacted in substitution therefor and any regulations pertaining to the title or section that have been or may hereafter be adopted by the administrator by virtue of and in accordance with the federal Clean Air Act. (M) "Hazardous air pollutant" means any pollutant listed under section 112(b) of the federal Clean Air Act. (N) "Implementation plan" means a program for the prevention and abatement of air pollution in the state that has been promulgated or approved by the administrator pursuant to the federal Clean Air Act. (O) "Local air pollution control authority" includes all of the following unless terminated by the political subdivisions represented thereby: (1) All of the following agencies representing the following political subdivisions, as those agencies existed on July 1, 1993: (a) The Akron regional air quality management district representing Medina, Summit, and Portage counties; (b) The Canton city health department representing Stark county; (c) The Hamilton county department of environmental services, southwest Ohio air quality agency representing Butler, Warren, Hamilton, and Clermont counties; (d) The city of Cleveland division of the environment representing Cuyahoga county; (e) The regional air pollution control agency representing Darke, Preble, Miami, Montgomery, Clark, and Greene counties; (f) The Lake county general health district representing Lake and Geauga counties; (g) The Portsmouth city health department representing Brown, Adams, Scioto, and Lawrence counties; (h) The city of Toledo division of pollution control representing Lucas county and the city of Rossford in Wood county. (2) Any successor to an existing local air pollution control authority listed in division (O)(1) of this section that results from a change in the political subdivisions comprising the local air pollution control authority through the withdrawal of a political subdivision from membership in the local air pollution control authority or the inclusion of an additional political subdivision in the membership of the local air pollution control authority; (3) Any new local air pollution control authority established on or after July 1, 1993, by one or more political subdivisions of this state for the purposes of exercising the powers reserved to political subdivisions of this state under division (A) of section 3704.11 of the Revised Code. (P) "Person" means the federal government or any agency thereof, the state or any agency thereof, any political subdivision or any agency thereof, or any public or private corporation, individual, partnership, or other entity. (Q) "Research and development sources" means sources whose activities are conducted for nonprofit scientific or educational purposes; sources whose activities are conducted to test more efficient production processes or methods for preventing or reducing adverse environmental impacts, provided that the activities do not include the production of an intermediate or final product for sale or exchange for commercial profit, except in a de minimis manner; a research or laboratory source the primary purpose of which is to conduct research and development into new processes and products, that is operated under the close supervision of technically trained personnel, and that is not engaged in the manufacture of products for sale or exchange for commercial profit, except in a de minimis manner; the temporary use of normal production sources in a research and development mode to test the technical or commercial viability of alternative raw materials or production processes, provided that the use does not include the production of an intermediate or final product for sale or exchange for commercial profit, except in a de minimis manner; the experimental firing of any fuel or combination of fuels in a boiler, heater, furnace, or dryer for the purpose of conducting research and development of more efficient combustion or more effective prevention or control of air pollutant emissions, provided that, during those periods of research and development, the heat generated is not used for normal production purposes or for producing a product for sale or exchange for commercial profit, except in a de minimis manner; and such other similar sources as the director may prescribe by rule. (R) "Responsible official" means one of the following, as applicable: (1) For a corporation: a president, secretary, treasurer, or vice-president of the corporation in charge of a principal business function, any other person who performs similar policy or decision-making functions for the corporation, or a duly authorized representative of any such person if the representative is responsible for the overall operation of one or more manufacturing, production, or operating facilities applying for or subject to a Title V permit and if one of the following applies: (a) The facilities employ more than two hundred fifty individuals or have gross annual sales or expenditures exceeding twenty-five million dollars, in second quarter 1980 dollars; (b) The delegation of authority to the representative is approved in advance by the director. (2) For a partnership or sole proprietorship: a general partner or the proprietor, respectively. (3) For the federal government or any agency thereof, the state or any agency thereof, a political subdivision or any agency thereof, or any other public agency, either a principal executive officer or authorized elected official. For the purposes of this division, a principal executive officer of a federal agency includes the chief executive officer having responsibility for the overall operation of a principal geographic unit of the agency. (4) For affected sources, both of the following: (a) The designated representative insofar as actions, standards, requirements, or prohibitions under Title IV of the federal Clean Air Act or regulations adopted under it are concerned; (b) The designated representative for any other purposes under 40 C.F.R. part 70. (S) "Small business stationary source" means any building, structure, facility, or installation that emits any federally regulated air pollutant and is owned or operated by a person who employs one hundred or fewer individuals; is a small business concern as defined in the "Small Business Act," 72 Stat. 384 (1958), 15 U.S.C.A. 632, as amended; is not a major stationary source as defined in section 302(j) of the federal Clean Air Act; does not emit fifty tons or more per year of any federally regulated air pollutant or any hazardous air pollutant; and emits less than seventy-five tons per year of all federally regulated air pollutants. (T) "Title V permit" means an operating permit required to be issued by the state under section 502 of the federal Clean Air Act and issued under section 3704.036 of the Revised Code and rules adopted under it. (U) For the purposes of the Title V permit program established under this chapter and rules adopted under it, all terms defined in 40 C.F.R. part 70 have the same meaning as in that part. Sec. 3704.03. The director of environmental protection may do any of the following: (A) Develop programs for the prevention, control, and abatement of air pollution; (B) Advise, consult, contract, and cooperate with any governmental or private agency in the furtherance of the purposes of this chapter; (C) Encourage, participate in, or conduct studies, investigations, and research relating to air pollution, collect and disseminate information, and conduct education and training programs relating to the causes, prevention, control, and abatement of air pollution; (D) Adopt, modify, and rescind rules prescribing ambient air quality standards for the state as a whole or for various areas of the state that are consistent with and no more stringent than the national ambient air quality standards in effect under the federal Clean Air Act; (E) Adopt, modify, suspend, and rescind rules for the prevention, control, and abatement of air pollution, including rules prescribing for the state as a whole or for various areas of the state emission standards for air contaminants, and other necessary rules for the purpose of achieving and maintaining compliance with ambient air quality standards in all areas within the state as expeditiously as practicable, but not later than any deadlines applicable under the federal Clean Air Act; rules for the prevention or control of the emission of hazardous or toxic air contaminants; rules prescribing fugitive dust limitations and standards that are related, on an areawide basis, to attainment and maintenance of ambient air quality standards; rules prescribing shade, density, or opacity limitations and standards for emissions, provided that with regard to air contaminant sources for which there are particulate matter emission standards in addition to a shade, density, or opacity rule, upon demonstration by such a source of compliance with those other standards, the shade, density, or opacity rule shall provide for establishment of a shade, density, or opacity limitation for that source that does not require the source to reduce emissions below the level specified by those other standards; rules for the prevention or control of odors and air pollution nuisances; rules that prevent significant deterioration of air quality to the extent required by the federal Clean Air Act; rules for the protection of visibility as required by the federal Clean Air Act; and rules prescribing open burning limitations and standards. In adopting, modifying, suspending, or rescinding any such rules, the director, to the extent consistent with the federal Clean Air Act, shall hear and give consideration to evidence relating to all of the following: (1) Conditions calculated to result from compliance with the rules, the overall cost within this state of compliance with the rules, and their relation to benefits to the people of the state to be derived from that compliance; (2) The quantity and characteristics of air contaminants, the frequency and duration of their presence in the ambient air, and the dispersion and dilution of those contaminants; (3) Topography, prevailing wind directions and velocities, physical conditions, and other factors that may or may combine to affect air pollution. Consistent with division (K) of section 3704.036 of the Revised Code, the director shall consider alternative emission limits proposed by the owner or operator of an air contaminant source that is subject to an emission limit established in rules adopted under this division and shall accept those alternative emission limits that the director determines to be equivalent to emission limits established in rules adopted under this division. (F)(1) Adopt, modify, suspend, and rescind rules consistent with the purposes of this chapter prohibiting the location, installation, construction, or modification of any air contaminant source or any machine, equipment, device, apparatus, or physical facility intended primarily to prevent or control the emission of air contaminants unless an installation permit therefor has been obtained from the director or the director's authorized representative. (2)(a) Applications for installation permits shall be accompanied by plans, specifications, construction schedules, and such other pertinent information and data, including data on ambient air quality impact and a demonstration of best available technology, as the director may require. Installation permits shall be issued for a period specified by the director and are transferable. The director shall specify in each permit the applicable emission standards and that the permit is conditioned upon payment of the applicable fees as required by section 3745.11 of the Revised Code and upon the right of the director's authorized representatives to enter upon the premises of the person to whom the permit has been issued, at any reasonable time and subject to safety requirements of the person in control of the premises, for the purpose of determining compliance with such standards, this chapter, the rules adopted thereunder, and the conditions of any permit, variance, or order issued thereunder. Each proposed new or modified air contaminant source shall provide such notice of its proposed installation or modification to other states as is required under the federal Clean Air Act. Installation permits shall include the authorization to operate sources installed and operated in accordance with terms and conditions of the installation permits for a period not to exceed one year from commencement of operation, which authorization shall constitute an operating permit under division (G) of this section and rules adopted under it. No installation permit shall be required for activities that are subject to and in compliance with a plant-wide applicability limit issued by the director in accordance with rules adopted under this section. No installation permit shall be issued except in accordance with all requirements of this chapter and rules adopted thereunder. No application shall be denied or permit revoked or modified without a written order stating the findings upon which denial, revocation, or modification is based. A copy of the order shall be sent to the applicant or permit holder by certified mail. (b) An air contaminant source that is the subject of an installation permit shall be installed or modified in accordance with the permit not later than eighteen months after the permit's effective date at which point the permit shall terminate unless one of the following applies: (i) The owner or operator has undertaken a continuing program of installation or modification during the eighteen-month period. (ii) The owner or operator has entered into a binding contractual obligation to undertake and complete within a reasonable period of time a continuing program of installation or modification of the air contaminant source during the eighteen-month period. (iii) The director has extended the date by which the air contaminant source that is the subject of the installation permit must be installed or modified. (iv) The installation permit is the subject of an appeal by a party other than the owner or operator of the air contaminant source that is the subject of the installation permit, in which case the date of termination of the permit is not later than eighteen months after the effective date of the permit plus the number of days between the date in which the permit was appealed and the date on which all appeals concerning the permit have been resolved. (v) The installation permit has been superseded by a subsequent installation permit, in which case the original installation permit terminates on the effective date of the superseding installation permit. Division (F)(2)(b) of this section applies to an installation permit that has not terminated as of October 16, 2009. The director may adopt rules in accordance with Chapter 119. of the Revised Code for the purpose of establishing additional requirements that are necessary for the implementation of division (F)(2)(b) of this section. (3) Not later than two years after August 3, 2006, the director shall adopt a rule in accordance with Chapter 119. of the Revised Code specifying that a permit to install is required only for new or modified air contaminant sources that emit any of the following air contaminants: (a) An air contaminant or precursor of an air contaminant for which a national ambient air quality standard has been adopted under the federal Clean Air Act; (b) An air contaminant for which the air contaminant source is regulated under the federal Clean Air Act; (c) An air contaminant that presents, or may present, through inhalation or other routes of exposure, a threat of adverse human health effects, including, but not limited to, substances that are known to be, or may reasonably be anticipated to be, carcinogenic, mutagenic, teratogenic, or neurotoxic, that cause reproductive dysfunction, or that are acutely or chronically toxic, or a threat of adverse environmental effects whether through ambient concentrations, bioaccumulation, deposition, or otherwise, and that is identified in the rule by chemical name and chemical abstract service number. The director may modify the rule adopted under division (F)(3)(c) of this section for the purpose of adding or deleting air contaminants. For each air contaminant that is contained in or deleted from the rule adopted under division (F)(3)(c) of this section, the director shall include in a notice accompanying any proposed or final rule an explanation of the director's determination that the air contaminant meets the criteria established in that division and should be added to, or no longer meets the criteria and should be deleted from, the list of air contaminants. The explanation shall include an identification of the scientific evidence on which the director relied in making the determination. Until adoption of the rule under division (F)(3)(c) of this section, nothing shall affect the director's authority to issue, deny, modify, or revoke permits to install under this chapter and rules adopted under it. (4)(a) Applications for permits to install new or modified air contaminant sources shall contain sufficient information regarding air contaminants for which the director may require a permit to install to determine conformity with the environmental protection agency's document entitled "Review of New Sources of Air Toxics Emissions, Option A," dated May 1986, which the director shall use to evaluate toxic emissions from new or modified air contaminant sources. The director shall make copies of the document available to the public upon request at no cost and post the document on the environmental protection agency's web site. Any inconsistency between the document and division (F)(4) of this section shall be resolved in favor of division (F)(4) of this section. (b) The maximum acceptable ground level concentration of an air contaminant shall be calculated in accordance with the document entitled "Review of New Sources of Air Toxics Emissions, Option A." Modeling shall be conducted to determine the increase in the ground level concentration of an air contaminant beyond the facility's boundary caused by the emissions from a new or modified source that is the subject of an application for a permit to install. Modeling shall be based on the maximum hourly rate of emissions from the source using information including, but not limited to, any emission control devices or methods, operational restrictions, stack parameters, and emission dispersion devices or methods that may affect ground level concentrations, either individually or in combination. The director shall determine whether the activities for which a permit to install is sought will cause an increase in the ground level concentration of one or more relevant air contaminants beyond the facility's boundary by an amount in excess of the maximum acceptable ground level concentration. In making the determination as to whether the maximum acceptable ground level concentration will be exceeded, the director shall give consideration to the modeling conducted under division (F)(4)(b) of this section and other relevant information submitted by the applicant. (c) If the modeling conducted under division (F)(4)(b) of this section with respect to an application for a permit to install demonstrates that the maximum ground level concentration from a new or modified source will be greater than or equal to eighty per cent, but less than one hundred per cent of the maximum acceptable ground level concentration for an air contaminant, the director may establish terms and conditions in the permit to install for the air contaminant source that will require the owner or operator of the air contaminant source to maintain emissions of that air contaminant commensurate with the modeled level, which shall be expressed as allowable emissions per day. In order to calculate the allowable emissions per day, the director shall multiply the hourly emission rate modeled under division (F)(4)(b) of this section to determine the ground level concentration by the operating schedule that has been identified in the permit to install application. Terms and conditions imposed under division (F)(4)(c) of this section are not federally enforceable requirements and, if included in a Title V permit, shall be placed in the portion of the permit that is only enforceable by the state. (d) If the modeling conducted under division (F)(4)(b) of this section with respect to an application for a permit to install demonstrates that the maximum ground level concentration from a new or modified source will be less than eighty per cent of the maximum acceptable ground level concentration, the owner or operator of the source annually shall report to the director, on a form prescribed by the director, whether operations of the source are consistent with the information regarding the operations that was used to conduct the modeling with regard to the permit to install application. The annual report to the director shall be in lieu of an emission limit or other permit terms and conditions imposed pursuant to division (F)(4) of this section. The director may consider any significant departure from the operations of the source described in the permit to install application that results in greater emissions than the emissions rate modeled to determine the ground level concentration as a modification and require the owner or operator to submit a permit to install application for the increased emissions. The requirements established in division (F)(4)(d) of this section are not federally enforceable requirements and, if included in a Title V permit, shall be placed in the portion of the permit that is only enforceable by the state. (e) Division (F)(4) of this section and the document entitled "Review of New Sources of Air Toxics Emissions, Option A" shall not be included in the state implementation plan under section 110 of the federal Clean Air Act and do not apply to an air contaminant source that is subject to a maximum achievable control technology standard or residual risk standard under section 112 of the federal Clean Air Act, to a particular air contaminant identified under 40 C.F.R. 51.166, division (b)(23), for which the director has determined that the owner or operator of the source is required to install best available control technology for that particular air contaminant, or to a particular air contaminant for which the director has determined that the source is required to meet the lowest achievable emission rate, as defined in 40 C.F.R. part 51, Appendix S, for that particular air contaminant. (f)(i) Division (F)(4) of this section and the document entitled "Review of New Sources of Air Toxics Emissions, Option A" do not apply to parking lots, storage piles, storage tanks, transfer operations, grain silos, grain dryers, emergency generators, gasoline dispensing operations, air contaminant sources that emit air contaminants solely from the combustion of fossil fuels, or the emission of wood dust, sand, glass dust, coal dust, silica, and grain dust. (ii) Notwithstanding division (F)(4)(f)(i) of this section, the director may require an individual air contaminant source that is within one of the source categories identified in division (F)(4)(f)(i) of this section to submit information in an application for a permit to install a new or modified source in order to determine the source's conformity to the document if the director has information to conclude that the particular new or modified source will potentially cause an increase in ground level concentration beyond the facility's boundary that exceeds the maximum acceptable ground level concentration as set forth in the document. (iii) The director may adopt rules in accordance with Chapter 119. of the Revised Code that are consistent with the purposes of this chapter and that add to or delete from the source category exemptions established in division (F)(4)(f)(i) of this section. (5) Not later than one year after August 3, 2006, the director shall adopt rules in accordance with Chapter 119. of the Revised Code specifying activities that do not, by themselves, constitute beginning actual construction activities related to the installation or modification of an air contaminant source for which a permit to install is required such as the grading and clearing of land, on-site storage of portable parts and equipment, and the construction of foundations or buildings that do not themselves emit air contaminants. The rules also shall allow specified initial activities that are part of the installation or modification of an air contaminant source, such as the installation of electrical and other utilities for the source, prior to issuance of a permit to install, provided that the owner or operator of the source has filed a complete application for a permit to install, the director or the director's designee has determined that the application is complete, and the owner or operator of the source has notified the director that this activity will be undertaken prior to the issuance of a permit to install. Any activity that is undertaken by the source under those rules shall be at the risk of the owner or operator. The rules shall not apply to activities that are precluded prior to permit issuance under section 111, section 112, Part C of Title I, and Part D of Title I of the federal Clean Air Act. (G) Adopt, modify, suspend, and rescind rules prohibiting the operation or other use of any new, modified, or existing air contaminant source unless an operating permit has been obtained from the director or the director's authorized representative, or the air contaminant source is being operated in compliance with the conditions of a variance issued pursuant to division (H) of this section. Applications for operating permits shall be accompanied by such plans, specifications, and other pertinent information as the director may require. Operating permits may be issued for a period determined by the director not to exceed ten years, are renewable, and are transferable. The director shall specify in each operating permit that the permit is conditioned upon payment of the applicable fees as required by section 3745.11 of the Revised Code and upon the right of the director's authorized representatives to enter upon the premises of the person to whom the permit has been issued, at any reasonable time and subject to safety requirements of the person in control of the premises, for the purpose of determining compliance with this chapter, the rules adopted thereunder, and the conditions of any permit, variance, or order issued thereunder. Operating permits may be denied or revoked for failure to comply with this chapter or the rules adopted thereunder. An operating permit shall be issued only upon a showing satisfactory to the director or the director's representative that the air contaminant source is being operated in compliance with applicable emission standards and other rules or upon submission of a schedule of compliance satisfactory to the director for a source that is not in compliance with all applicable requirements at the time of permit issuance, provided that the compliance schedule shall be consistent with and at least as stringent as that contained in any judicial consent decree or administrative order to which the air contaminant source is subject. The rules shall provide for the issuance of conditional operating permits for such reasonable periods as the director may determine to allow the holder of an installation permit, who has constructed, installed, located, or modified a new air contaminant source in accordance with the provisions of an installation permit, to make adjustments or modifications necessary to enable the new air contaminant source to comply with applicable emission standards and other rules. Terms and conditions of operating permits issued pursuant to this division shall be federally enforceable for the purpose of establishing the potential to emit of a stationary source and shall be expressly designated as federally enforceable. Any such federally enforceable restrictions on a source's potential to emit shall include both an annual limit and a short-term limit of not more than thirty days for each pollutant to be restricted together with adequate methods for establishing compliance with the restrictions. In other respects, operating permits issued pursuant to this division are enforceable as state law only. No application shall be denied or permit revoked or modified without a written order stating the findings upon which denial, revocation, or modification is based. A copy of the order shall be sent to the applicant or permit holder by certified mail. (H) Adopt, modify, and rescind rules governing the issuance, revocation, modification, or denial of variances that authorize emissions in excess of the applicable emission standards. No variance shall be issued except pursuant to those rules. The rules shall prescribe conditions and criteria in furtherance of the purposes of this chapter and consistent with the federal Clean Air Act governing eligibility for issuance of variances, which shall include all of the following: (1) Provisions requiring consistency of emissions authorized by a variance with timely attainment and maintenance of ambient air quality standards; (2) Provisions prescribing the classes and categories of air contaminants and air contaminant sources for which variances may be issued; (3) Provisions defining the circumstances under which an applicant shall demonstrate that compliance with applicable emission standards is technically infeasible, economically unreasonable, or impossible because of conditions beyond the control of the applicant; (4) Other provisions prescribed in furtherance of the goals of this chapter. The rules shall prohibit the issuance of variances from any emission limitation that was applicable to a source pursuant to an installation permit and shall prohibit issuance of variances that conflict with the federal Clean Air Act. Applications for variances shall be accompanied by such information as the director may require. In issuing variances, the director may order the person to whom a variance is issued to furnish plans and specifications and such other information and data, including interim reports, as the director may require and to proceed to take such action within such time as the director may determine to be appropriate and reasonable to prevent, control, or abate the person's existing emissions of air contaminants. The director shall specify in each variance that the variance is conditioned upon payment of the applicable fees as required by section 3745.11 of the Revised Code and upon the right of the director's authorized representatives to enter upon the premises of the person to whom the variance has been issued, at any reasonable time and subject to safety requirements of the person in control of the premises, for the purpose of determining compliance with this chapter, the rules adopted thereunder, and the conditions of any permit, variance, or order issued thereunder. The director may hold a public hearing on an application for a variance or renewal thereof at a location in the county where the variance is sought. The director shall give not less than twenty days' notice of the hearing to the applicant by certified mail or another type of mail accompanied by a receipt. The director also shall cause at least one publication of notice in a newspaper with general circulation in the county where the variance is sought or may instead provide public notice by publication on the environmental protection agency's web site. The director shall keep available for public inspection at the principal office of the environmental protection agency a current schedule of pending applications for variances and a current schedule of pending variance hearings. The director shall make a complete stenographic record or electronic record of testimony and other evidence submitted at the hearing. The director shall make a written determination to issue, renew, or deny the variance and shall enter the determination and the basis therefor into the record of the hearing. The director shall issue, renew, or deny an application for a variance or renewal thereof, or issue a proposed action upon the application pursuant to section 3745.07 of the Revised Code, within six months of the date upon which the director receives a complete application with all pertinent information and data required by the director. Any variance granted pursuant to rules adopted under this division shall be for a period specified by the director, not to exceed three years, and may be renewed from time to time on such terms and for such periods, not to exceed three years each, as the director determines to be appropriate. A variance may be revoked, or renewal denied, for failure to comply with conditions specified in the variance. No variance shall be issued, denied, revoked, or modified without a written order stating the findings upon which the issuance, denial, revocation, or modification is based. A copy of the order shall be sent to the applicant or variance holder by certified mail. (I) Require the owner or operator of an air contaminant source to install, employ, maintain, and operate such emissions, ambient air quality, meteorological, or other monitoring devices or methods as the director shall prescribe; to sample those emissions at such locations, at such intervals, and in such manner as the director prescribes; to maintain records and file periodic reports with the director containing information as to location, size, and height of emission outlets, rate, duration, and composition of emissions, and any other pertinent information the director prescribes; and to provide such written notice to other states as the director shall prescribe. In requiring monitoring devices, records, and reports, the director, to the extent consistent with the federal Clean Air Act, shall give consideration to technical feasibility and economic reasonableness and allow reasonable time for compliance. For sources where a specific monitoring, record-keeping, or reporting requirement is specified for a particular air contaminant from a particular air contaminant source in an applicable regulation adopted by the United States environmental protection agency under the federal Clean Air Act or in an applicable rule adopted by the director, the director shall not impose an additional requirement in a permit that is a different monitoring, record-keeping, or reporting requirement other than the requirement specified in the applicable regulation or rule for that air contaminant except as otherwise agreed to by the owner or operator of the air contaminant source and the director. For sources where no specific monitoring requirement is specified for a particular air contaminant from a particular air contaminant source in an applicable regulation adopted by the United States environmental protection agency under the federal Clean Air Act or in an applicable rule adopted by the director, the director shall not impose a monitoring requirement in a permit that requires community air monitoring, except as otherwise agreed to by the owner or air operator of the air contaminant source and the director. If two or more regulations or rules impose different monitoring, record-keeping, or reporting requirements for the same air contaminant from the same air contaminant source, the director may impose permit terms and conditions that consolidate or streamline the monitoring, record-keeping, or reporting requirements in a manner that conforms with each applicable requirement. To the extent consistent with the federal Clean Air Act and except as otherwise agreed to by the owner or operator of an air contaminant source and the director, the director shall not require an operating restriction that has the practical effect of increasing the stringency of an existing applicable emission limitation or standard. (J) Establish, operate, and maintain monitoring stations and other devices designed to measure air pollution and enter into contracts with any public or private agency for the establishment, operation, or maintenance of such stations and devices, except that the director shall not enter into contracts with any private agency for the establishment, operation, or maintenance of community air monitoring where the intended use of the data produced by such monitoring stations and other devices would violate divisions (B) or (C) of section 3704.09 of the Revised Code; (I) Require the owner or operator of an air contaminant source to install, employ, maintain, and operate such emissions, ambient air quality, meteorological, or other monitoring devices or methods as the director shall prescribe; to sample those emissions at such locations, at such intervals, and in such manner as the director prescribes; to maintain records and file periodic reports with the director containing information as to location, size, and height of emission outlets, rate, duration, and composition of emissions, and any other pertinent information the director prescribes; and to provide such written notice to other states as the director shall prescribe. In requiring monitoring devices, records, and reports, the director, to the extent consistent with the federal Clean Air Act, shall give consideration to technical feasibility and economic reasonableness and allow reasonable time for compliance. For sources where a specific monitoring, record-keeping, or reporting requirement is specified for a particular air contaminant from a particular air contaminant source in an applicable regulation adopted by the United States environmental protection agency under the federal Clean Air Act or in an applicable rule adopted by the director, the director shall not impose an additional requirement in a permit that is a different monitoring, record-keeping, or reporting requirement other than the requirement specified in the applicable regulation or rule for that air contaminant except as otherwise agreed to by the owner or operator of the air contaminant source and the director. For sources where no specific monitoring requirement is specified for a particular air contaminant from a particular air contaminant source in an applicable regulation adopted by the United States environmental protection agency under the federal Clean Air Act or in an applicable rule adopted by the director, the director shall not impose a monitoring requirement in a permit that requires community air monitoring, except as otherwise agreed to by the owner or air operator of the air contaminant source and the director. If two or more regulations or rules impose different monitoring, record-keeping, or reporting requirements for the same air contaminant from the same air contaminant source, the director may impose permit terms and conditions that consolidate or streamline the monitoring, record-keeping, or reporting requirements in a manner that conforms with each applicable requirement. To the extent consistent with the federal Clean Air Act and except as otherwise agreed to by the owner or operator of an air contaminant source and the director, the director shall not require an operating restriction that has the practical effect of increasing the stringency of an existing applicable emission limitation or standard. (J) Establish, operate, and maintain monitoring stations and other devices designed to measure air pollution and enter into contracts with any public or private agency for the establishment, operation, or maintenance of such stations and devices, except that the director shall not enter into contracts with any private agency for the establishment, operation, or maintenance of community air monitoring where the intended use of the data produced by such monitoring stations and other devices would violate division (B) or (C) of section 3704.09 of the Revised Code; (K) By rule adopt procedures for giving reasonable public notice and conducting public hearings on any plans for the prevention, control, and abatement of air pollution that the director is required to submit to the federal government; (L) Through any employee, agent, or authorized representative of the director or the environmental protection agency, enter upon private or public property, including improvements thereon, at any reasonable time, to make inspections, take samples, conduct tests, and examine records or reports pertaining to any emission of air contaminants and any monitoring equipment or methods and to determine if there are any actual or potential emissions from such premises and, if so, to determine the sources, amounts, contents, and extent of those emissions, or to ascertain whether there is compliance with this chapter, any orders issued or rules adopted thereunder, or any other determination of the director. The director, at reasonable times, may have access to and copy any such records. If entry or inspection authorized by this division is refused, hindered, or thwarted, the director or the director's authorized representative may by affidavit apply for, and any judge of a court of record may issue, an appropriate inspection warrant necessary to achieve the purposes of this chapter within the court's territorial jurisdiction. (M) Accept and administer gifts or grants from the federal government and from any other source, public or private, for carrying out any of the functions under this chapter; (N) Obtain necessary scientific, technical, and laboratory services; (O) Establish advisory boards in accordance with section 121.13 of the Revised Code; (P) Delegate to any city or general health district or political subdivision of the state any of the director's enforcement and monitoring powers and duties, other than rule-making powers, as the director elects to delegate, and in addition employ, compensate, and prescribe the powers and duties of such officers, employees, and consultants as are necessary to enable the director to exercise the authority and perform duties imposed upon the director by law. Technical and other services shall be performed, insofar as practical, by personnel of the environmental protection agency. (Q) Certify to the government of the United States or any agency thereof that an industrial air pollution facility is in conformity with the state program or requirements for control of air pollution whenever such certificate is required for a taxpayer pursuant to any federal law or requirements; (R) Issue, modify, or revoke orders requiring abatement of or prohibiting emissions that violate applicable emission standards or other requirements of this chapter and rules adopted thereunder, or requiring emission control devices or measures in order to comply with applicable emission standards or other requirements of this chapter and rules adopted thereunder. Any such order shall require compliance with applicable emission standards by a specified date and shall not conflict with any requirement of the federal Clean Air Act. In the making of such orders, the director, to the extent consistent with the federal Clean Air Act, shall give consideration to, and base the determination on, evidence relating to the technical feasibility and economic reasonableness of compliance with such orders and their relation to benefits to the people of the state to be derived from such compliance. If, under the federal Clean Air Act, any such order shall provide for the posting of a bond or surety to secure compliance with the order as a condition of issuance of the order, the order shall so provide, but only to the extent required by the federal Clean Air Act. (S) To the extent provided by the federal Clean Air Act, adopt, modify, and rescind rules providing for the administrative assessment and collection of monetary penalties, not in excess of those required pursuant to the federal Clean Air Act, for failure to comply with any emission limitation or standard, compliance schedule, or other requirement of any rule, order, permit, or variance issued or adopted under this chapter or required under the applicable implementation plan whether or not the source is subject to a federal or state consent decree. The director may require the submission of compliance schedules, calculations of penalties for noncompliance, and related information. Any orders, payments, sanctions, or other requirements imposed pursuant to rules adopted under this division shall be in addition to any other permits, orders, payments, sanctions, or other requirements established under this chapter and shall not affect any civil or criminal enforcement proceedings brought under any provision of this chapter or any other provision of state or local law. This division does not apply to any requirement of this chapter regarding the prevention or abatement of odors. (T) Require new or modified air contaminant sources to install best available technology, but only in accordance with this division. With respect to permits issued pursuant to division (F) of this section beginning three years after August 3, 2006, best available technology for air contaminant sources and air contaminants emitted by those sources that are subject to standards adopted under section 112, Part C of Title I, and Part D of Title I of the federal Clean Air Act shall be equivalent to and no more stringent than those standards. For an air contaminant or precursor of an air contaminant for which a national ambient air quality standard has been adopted under the federal Clean Air Act, best available technology only shall be required to the extent required by rules adopted under Chapter 119. of the Revised Code for permit to install applications filed three or more years after August 3, 2006. Best available technology requirements established in rules adopted under this division shall be expressed only in one of the following ways that is most appropriate for the applicable source or source categories: (1) Work practices; (2) Source design characteristics or design efficiency of applicable air contaminant control devices; (3) Raw material specifications or throughput limitations averaged over a twelve-month rolling period; (4) Monthly allowable emissions averaged over a twelve-month rolling period. Best available technology requirements shall not apply to an air contaminant source that has the potential to emit, taking into account air pollution controls installed on the source, less than ten tons per year of emissions of an air contaminant or precursor of an air contaminant for which a national ambient air quality standard has been adopted under the federal Clean Air Act. In addition, best available technology requirements established in rules adopted under this division shall not apply to any existing, new, or modified air contaminant source that is subject to a plant-wide applicability limit that has been approved by the director. Further, best available technology requirements established in rules adopted under this division shall not apply to general permits issued prior to January 1, 2006, under rules adopted under this chapter. For permits to install issued three or more years after August 3, 2006, any new or modified air contaminant source that has the potential to emit, taking into account air pollution controls installed on the source, ten or more tons per year of volatile organic compounds or nitrogen oxides shall meet, at a minimum, the requirements of any applicable reasonably available control technology rule in effect as of January 1, 2006, regardless of the location of the source. (U) Consistent with section 507 of the federal Clean Air Act, adopt, modify, suspend, and rescind rules for the establishment of a small business stationary source technical and environmental compliance assistance program as provided in section 3704.18 of the Revised Code; (V) Provide for emissions trading, marketable permits, auctions of emission rights, and economic incentives that would reduce the cost or increase the efficiency of achieving a specified level of environmental protection; (W) Provide for the construction of an air contaminant source prior to obtaining a permit to install pursuant to division (F) of this section if the applicant demonstrates that the source will be installed to comply with all applicable emission limits and will not adversely affect public health or safety or the environment and if the director determines that such an action will avoid an unreasonable hardship on the owner or operator of the source. Any such determination shall be consistent with the federal Clean Air Act. (X) Exercise all incidental powers, including adoption of rules, required to carry out this chapter. The environmental protection agency shall develop a plan to control air pollution resulting from state-operated facilities and property. Sec. 3704.031. (A) Except as provided in division (B) of this section, prior to issuance or renewal of a permit or a variance under division (F), (G), or (H) of section 3704.03 of the Revised Code, the director of environmental protection may require the applicant to install such equipment and conduct such tests and analyses as the director finds reasonable and necessary to determine adequately the amount and content of any emissions from such sources, the ambient air quality at the proposed site and in areas that may be affected by emissions from such sources, and any violation or potential violation of Chapter 3704. of the Revised Code, or the regulations or orders promulgated thereunder. (B) Prior to the issuance or renewal of a permit or a variance under division (F), (G), or (H) of section 3704.03 of the Revised Code, the director shall not require an applicant to conduct community air monitoring. (B) Prior to the issuance or renewal of a permit or a variance under division (F), (G), or (H) of section 3704.03 of the Revised Code, the director shall not require an applicant to conduct community air monitoring. Sec. 3704.0310. (A) As used in this section: (1) "Air nuisance rule" means a rule adopted by the director of environmental protection that declares any of the following to be a public nuisance: (a) The emission or escape into the open air from any source or sources whatsoever, of smoke, ashes, dust, dirt, grime, acids, fumes, gases, vapors, or any other substances or combinations of substances, in such manner or in such amounts as to endanger the health, safety, or welfare of the public, or cause unreasonable injury or damage to property; (b) The emission or escape into the open air from any source or sources of odors whatsoever that is subject to regulation under Chapter 3704. of the Revised Code and is operated in such a manner to emit such amounts of odor as to endanger the health, safety, or welfare of the public, or cause unreasonable injury or damage to property; (c) Activities that are substantially similar to those described in divisions (A)(1)(a) and (b) of this section. (2) "State implementation plan" means the state implementation plan regarding national ambient air quality standards required to be submitted under section 110 of the "Clean Air Act," 42 U.S.C. 7410. (B) If the state implementation plan includes an air nuisance rule, the director of environmental protection shall remove the air nuisance rule from the plan and take such steps as are necessary to do so. On and after the effective date of this section, the director shall not include an air nuisance rule in the state implementation plan or rely upon an air nuisance rule to implement or enforce ambient air quality standards adopted pursuant to the federal Clean Air Act. (A) As used in this section: (1) "Air nuisance rule" means a rule adopted by the director of environmental protection that declares any of the following to be a public nuisance: (a) The emission or escape into the open air from any source or sources whatsoever, of smoke, ashes, dust, dirt, grime, acids, fumes, gases, vapors, or any other substances or combinations of substances, in such manner or in such amounts as to endanger the health, safety, or welfare of the public, or cause unreasonable injury or damage to property; (b) The emission or escape into the open air from any source or sources of odors whatsoever that is subject to regulation under Chapter 3704. of the Revised Code and is operated in such a manner to emit such amounts of odor as to endanger the health, safety, or welfare of the public, or cause unreasonable injury or damage to property; (c) Activities that are substantially similar to those described in divisions (A)(1)(a) and (b) of this section. (2) "State implementation plan" means the state implementation plan regarding national ambient air quality standards required to be submitted under section 110 of the "Clean Air Act," 42 U.S.C. 7410. (B) If the state implementation plan includes an air nuisance rule, the director of environmental protection shall remove the air nuisance rule from the plan and take such steps as are necessary to do so, including supporting any federal rule that proposes the removal of or removes the air nuisance rule from the plan. On and after the effective date of this section, the director shall not include an air nuisance rule in the state implementation plan or rely upon an air nuisance rule to implement or enforce ambient air quality standards adopted pursuant to the federal Clean Air Act. Sec. 3704.09. (A) Determinations made by the director of environmental protection or other persons acting under sections 3704.03 and 3704.04 of the Revised Code shall not be used as evidence in civil actions nor create any presumption of law or finding of fact which shall inure to or be for the benefit of any person other than the state, and sections 3704.01 to 3704.07 of the Revised Code do not create, enlarge, or abrogate existing private rights. Nothing in Chapter 3704. of the Revised Code shall be construed to abridge, limit, or otherwise impair the right of any person to damages or other relief on account of injury to persons or property and to maintain any action or other appropriate proceedings therefor. (B) Data produced from community air monitoring shall not be used as evidence to support either of the following: (1) A fine, penalty, or notice of violation against any person for violations of or noncompliance with the federal Clean Air Act, this chapter, the rules adopted thereunder, or any other applicable law, rule, or regulation for which the state has primary enforcement authority; (2) An administrative, regulatory, or judicial enforcement action, lawsuit, or proceeding for violations of or noncompliance with the federal Clean Air Act, this chapter, the rules adopted thereunder, or any other applicable law, rule, or regulation for which the state has primary enforcement authority. (C) Data produced from community air monitoring shall not be considered or relied upon by the environmental protection agency or a local air pollution control authority in any rulemaking action or in any action relating to the issuance of an installation permit or operating permit unless such consideration or reliance is requested by the owner or operator of the air contaminant source requesting the permit. (B) Data produced from community air monitoring shall not be used as evidence to support either of the following: (1) A fine, penalty, or notice of violation against any person for violations of or noncompliance with the federal Clean Air Act, this chapter, the rules adopted thereunder, or any other applicable law, rule, or regulation for which the state has primary enforcement authority; (2) An administrative, regulatory, or judicial enforcement action, lawsuit, or proceeding for violations of or noncompliance with the federal Clean Air Act, this chapter, the rules adopted thereunder, or any other applicable law, rule, or regulation for which the state has primary enforcement authority. (C) Data produced from community air monitoring shall not be considered or relied upon by the environmental protection agency or a local air pollution control authority in any rulemaking action or in any action relating to the issuance of an installation permit or operating permit unless such consideration or reliance is requested by the owner or operator of the air contaminant source requesting the permit. Sec. 3767.52. (A) As used in this section: (1) "Area of the racing facility and racetrack" means an area that is located within a five-mile radius of the perimeter of the property or contiguous group of properties where a racing facility and racetrack is located. (2) "Building" has the same meaning as in section 3781.06 of the Revised Code. (3) "Ordinary and anticipated activities" include noise, dust, traffic, lighting, and any other activities typically associated with the lawful operation of a racing facility and racetrack. (4) "Racing facility and racetrack" means a designated area or facility where competitive vehicle and motorsport races are conducted, including the track, spectator areas, garages, and any associated grounds, buildings, or appurtenances used to operate the races. (B) In a civil action for nuisances involving a racing facility and racetrack arising on or after the effective date of this section that is brought by a person who owns real property within the area of the racing facility and racetrack, it is a complete defense if all of the following are met: (1) The person either purchased the real property or constructed a building on the real property after the date that the racing facility and racetrack completed construction. (2) The racing facility and racetrack is lawfully operating. (3) The nuisance claim is based on ordinary and anticipated activities of the racing facility and racetrack. (C)(1) The complete defense under this section applies regardless of any lawful changes to the configuration or technology of the racing facility and racetrack or the type of racing conducted at the racing facility and racetrack. (2) The complete defense under this section applies regardless of any lawful decrease in the size or scope of the racing facility and racetrack. (3) The complete defense under this section applies regardless of a lawful increase in the size or scope of the racing facility and racetrack only if the increase is reasonable considering the nature of the area of the racing facility and racetrack and the standards of the industry in which the racing facility and racetrack operates. (D) This section shall not be construed to exempt a racing facility and racetrack from compliance with state or federal environmental laws or health and safety regulations or from a claim based on physical damage or personal injury. (E) No county or township may adopt or enforce a resolution that conflicts with this section. Section 2. That existing sections 3704.01, 3704.03, 3704.031, 3704.0310, and 3704.09 of the Revised Code are hereby repealed.
+As Concurred by the House
+136th General Assembly
+Regular Session Sub. H. B. No. 639
+2025-2026
+Representatives Deeter, Click
+Cosponsors: Representatives King, Abrams, Brennan, Schmidt, Barhorst, Bird,
+Craig, Daniels, Fowler Arthur, John, Johnson, Kishman, Lampton, Lorenz,
+Manning, Mathews, A., Mathews, T., Miller, K., Richardson, Ritter, Robb Blasdel,
+Stephens, Swearingen, Williams, Willis, Young
+Senators Cirino, Gavarone, Johnson, Reineke, Romanchuk
+To amend sections 3704.01, 3704.03, 3704.031, 1
+3704.0310, and 3704.09 and to enact section 2
+3767.52 of the Revised Code to create a complete 3
+defense to certain nuisance claims regarding 4
+racing facilities and racetracks and to 5
+generally reenact current law provisions 6
+governing air nuisance rules and community air 7
+monitoring that were found inapplicable by the 8
+Franklin County Court of Common Pleas. 9
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF OHIO:
+Section 1. That sections 3704.01, 3704.03, 3704.031, 10
+3704.0310, and 3704.09 be amended and section 3767.52 of the 11
+Revised Code be enacted to read as follows: 12
+Sec. 3704.01. As used in this chapter: 13
+(A) "Administrator" means the administrator of the United 14
+States environmental protection agency or the chief executive of 15
+any successor federal agency responsible for implementation of 16
+
+Sub. H. B. No. 639 Page 2
+As Concurred by the House
+the federal Clean Air Act. 17
+(B) "Air contaminant" means particulate matter, dust, 18
+fumes, gas, mist, radionuclides, smoke, vapor, or odorous 19
+substances, or any combination thereof, but does not mean 20
+emissions from agricultural production activities, as defined in 21
+section 929.01 of the Revised Code, that are consistent with 22
+generally accepted agricultural practices, were established 23
+prior to adjacent nonagricultural activities, have no 24
+substantial, adverse effect on the public health, safety, or 25
+welfare, do not result from the negligent or other improper 26
+operations of any such agricultural activities, and would not be 27
+required to obtain a Title V permit. For the purposes of this 28
+chapter, agricultural production activities do not include the 29
+installation and operation of off-farm facilities for the 30
+storage or processing of agricultural products, including, but 31
+not limited to, alfalfa dehydrating facilities, rendering 32
+plants, and feed and grain mills, elevators, and terminals. 33
+(C) "Air contaminant source" means each separate operation 34
+or activity that results or may result in the emission of any 35
+air contaminant. 36
+(D) "Air pollution" means the presence in the ambient air 37
+of one or more air contaminants or any combination thereof in 38
+sufficient quantity and of such characteristics and duration as 39
+is or threatens to be injurious to human health or welfare, 40
+plant or animal life, or property, or as unreasonably interferes 41
+with the comfortable enjoyment of life or property. 42
+(E) "Ambient air" means that portion of the atmosphere 43
+outside of buildings and other enclosures, stacks, or ducts that 44
+surrounds human, plant, or animal life or property. 45
+
+Sub. H. B. No. 639 Page 3
+As Concurred by the House
+(F) "Best available technology" means any combination of 46
+work practices, raw material specifications, throughput 47
+limitations, source design characteristics, an evaluation of the 48
+annualized cost per ton of pollutant removed, and air pollution 49
+control devices that have been previously demonstrated to the 50
+director of environmental protection to operate satisfactorily 51
+in this state or other states with similar air quality on 52
+substantially similar air pollution sources. 53
+(G) "Change within a permitted facility" means, within the 54
+context of the Title V permit program established under section 55
+3704.036 of the Revised Code, a change that is limited by a 56
+federally enforceable provision of an applicable Title V permit 57
+and that does not include physical, production, or other changes 58
+that are neither addressed nor limited by the federally 59
+enforceable portion of a Title V permit unless the change would 60
+result in a violation of a federally enforceable requirement or 61
+a modification under Title I of the federal Clean Air Act or 62
+would be subject to any requirements under Title IV of that act. 63
+(H) "Community air monitoring" means any measurement or 64
+quantification of ambient air concentrations of an air 65
+contaminant, including both one-time monitoring events and 66
+multi-sampling events. "Community air monitoring" does not 67
+include any of the following: 68
+(1) Monitoring conducted using monitoring devices 69
+identified in the most recent approved version of the United 70
+States environmental protection agency's document entitled "List 71
+of Designated Reference and Equivalent Methods"; 72
+(2) Monitoring conducted using monitoring devices 73
+identified in the most recent approved version of the United 74
+State environmental protection agency's document entitled "Air 75
+
+Sub. H. B. No. 639 Page 4
+As Concurred by the House
+Monitoring Network Plan" that are installed and operated in 76
+accordance with 40 C.F.R. 58 by the environmental protection 77
+agency or by a local air pollution control authority under the 78
+terms of a delegation agreement entered into under section 79
+3704.111 of the Revised Code; 80
+(3) Any measurement or quantification of ambient air 81
+concentrations of an air contaminant that is specifically 82
+identified or described in and either required or allowed to be 83
+used for the particular air contaminant source or source 84
+category for which it is being used under any of the following: 85
+(a) The federal Clean Air Act; 86
+(b) Any implementation plan promulgated or approved before 87
+the effective date of this amendment; 88
+(c) Any permit, variance, or order issued before the 89
+effective date of this amendment or any renewal thereof after 90
+the effective date of this amendment; 91
+(d) Any other permit, variance, or order issued on or 92
+after the effective date of this amendment, if the use of the 93
+measurement system, testing equipment, tool, or process was 94
+proposed, requested, or voluntarily accepted by the air 95
+contaminant source or sources subject to that permit, variance, 96
+or order. 97
+(4) Any monitoring system installed and used by the 98
+environmental protection agency or by a local air pollution 99
+control authority under the terms of a delegation agreement 100
+entered into under section 3704.111 of the Revised Code, 101
+including, but not limited to, all of the following: 102
+(a) A monitoring system used to measure polyfluoroalkyl 103
+substances (PFAS) in ambient air or precipitation, using a 104
+
+Sub. H. B. No. 639 Page 5
+As Concurred by the House
+technique approved for that purpose by the United States 105
+environmental protection agency; 106
+(b) A monitoring system used to measure contaminants 107
+identified by the American conference of governmental industrial 108
+hygienists using methodologies consistent with the procedures 109
+identified under method guidelines 1 and 2 of the United States 110
+occupational safety and health administration; 111
+(c) A monitoring system used to investigate and respond to 112
+any accidents, spills, or releases under the authority of any 113
+emergency response program developed and implemented under 114
+Chapter 3750. of the Revised Code or Chapter 3745-104 of the 115
+Administrative Code; 116
+(d) A monitoring system used to investigate any release 117
+that exceeds the reporting quantities under 40 C.F.R. 302; 118
+(e) A monitoring system used to measure any of the 119
+compounds identified under section 112(b) of the federal Clean 120
+Air Act or Chapter 3745-114 of the Administrative Code; 121
+(f) A monitoring system used under the national 122
+atmospheric deposition program; 123
+(g) A monitoring system used to measure contaminants 124
+consistent with the "National Emission Standards for Hazardous 125
+Air Pollutants from Petroleum Refineries," 40 C.F.R. 63, Subpart 126
+CC. 127
+(H) "Community air monitoring" means any measurement or 128
+quantification of ambient air concentrations of an air 129
+contaminant, including both one-time monitoring events and 130
+multi-sampling events. "Community air monitoring" does not 131
+include any of the following: 132
+
+Sub. H. B. No. 639 Page 6
+As Concurred by the House
+(1) Monitoring conducted using monitoring devices 133
+identified in the most recent approved version of the United 134
+States environmental protection agency's document entitled "List 135
+of Designated Reference and Equivalent Methods"; 136
+(2) Monitoring conducted using monitoring devices 137
+identified in the most recent approved version of the United 138
+State environmental protection agency's document entitled "Air 139
+Monitoring Network Plan" that are installed and operated in 140
+accordance with 40 C.F.R. 58 by the environmental protection 141
+agency or by a local air pollution control authority under the 142
+terms of a delegation agreement entered into under section 143
+3704.111 of the Revised Code; 144
+(3) Any measurement or quantification of ambient air 145
+concentrations of an air contaminant that is specifically 146
+identified or described in and either required or allowed to be 147
+used for the particular air contaminant source or source 148
+category for which it is being used under any of the following: 149
+(a) The federal Clean Air Act; 150
+(b) Any implementation plan promulgated or approved before 151
+the effective date of this amendment; 152
+(c) Any permit, variance, or order issued before the 153
+effective date of this amendment or any renewal thereof after 154
+the effective date of this amendment; 155
+(d) Any other permit, variance, or order issued on or 156
+after the effective date of this amendment, if the use of the 157
+measurement system, testing equipment, tool, or process was 158
+proposed, requested, or voluntarily accepted by the air 159
+contaminant source or sources subject to that permit, variance, 160
+or order. 161
+
+Sub. H. B. No. 639 Page 7
+As Concurred by the House
+(4) Any monitoring system installed and used by the 162
+environmental protection agency or by a local air pollution 163
+control authority under the terms of a delegation agreement 164
+entered into under section 3704.111 of the Revised Code, 165
+including, but not limited to, all of the following: 166
+(a) A monitoring system used to measure polyfluoroalkyl 167
+substances (PFAS) in ambient air or precipitation, using a 168
+technique approved for that purpose by the United States 169
+environmental protection agency; 170
+(b) A monitoring system used to measure contaminants 171
+identified by the American conference of governmental industrial 172
+hygienists using methodologies consistent with the procedures 173
+identified under method guidelines 1 and 2 of the United States 174
+occupational safety and health administration; 175
+(c) A monitoring system used to investigate and respond to 176
+any accidents, spills, or releases under the authority of any 177
+emergency response program developed and implemented under 178
+Chapter 3750. of the Revised Code or Chapter 3745-104 of the 179
+Administrative Code; 180
+(d) A monitoring system used to investigate any release 181
+that exceeds the reporting quantities under 40 C.F.R. 302; 182
+(e) A monitoring system used to measure any of the 183
+compounds identified under section 112(b) of the federal Clean 184
+Air Act or Chapter 3745-114 of the Administrative Code; 185
+(f) A monitoring system used under the national 186
+atmospheric deposition program; 187
+(g) A monitoring system used to measure contaminants 188
+consistent with the "National Emission Standards for Hazardous 189
+Air Pollutants from Petroleum Refineries," 40 C.F.R. 63, Subpart 190
+
+Sub. H. B. No. 639 Page 8
+As Concurred by the House
+CC. 191
+(I) "Emit" or "emission" means the release into the 192
+ambient air of an air contaminant. 193
+(J) "Emission limitation" and "emission standard" mean a 194
+requirement that limits the quantity, rate, or concentration of 195
+emissions of air contaminants, including any requirement 196
+relating to the operation or maintenance of an air contaminant 197
+source. 198
+(K) "Facility," for the purposes of the Title V permit 199
+program established under section 3704.036 of the Revised Code, 200
+means all of the emitting activities that are located on 201
+contiguous or adjacent properties that are under the control of 202
+the same person or persons or are under common control and that 203
+are in the same major group as described in the standard 204
+Industrial Classification Manual, 1987. 205
+(L) "Federal Clean Air Act" means "Air Quality Act of 206
+1967," 81 Stat. 485, 42 U.S.C. 1857, as amended by "Clean Air 207
+Act Amendments of 1970," 84 Stat. 1676, 42 U.S.C. 1857, "Act of 208
+November 18, 1971," 85 Stat. 464, 42 U.S.C. 1857, "Act of April 209
+9, 1973," 87 Stat. 11, 42 U.S.C. 1857, "Act of June 24, 1974," 210
+88 Stat. 248, 42 U.S.C. 1857, "Clean Air Act Amendments of 211
+1977," 91 Stat. 685, 42 U.S.C. 7401, "Safe Drinking Water Act 212
+Amendments of 1977," 91 Stat. 1393, 42 U.S.C. 7401, "Clean Air 213
+Act Amendments of 1990," 104 Stat. 2399, 42 U.S.C.A. 7401, and 214
+any other amendments that have been or may hereafter be adopted, 215
+or any supplements to those acts and laws of the United States 216
+that have been or may hereafter be enacted in substitution 217
+therefor, together with any regulations that have been or may 218
+hereafter be adopted by the administrator by virtue of and in 219
+accordance with those acts and laws. Reference to a particular 220
+
+Sub. H. B. No. 639 Page 9
+As Concurred by the House
+title or section of the federal Clean Air Act includes any 221
+amendments that have been or may hereafter be enacted in 222
+substitution therefor and any regulations pertaining to the 223
+title or section that have been or may hereafter be adopted by 224
+the administrator by virtue of and in accordance with the 225
+federal Clean Air Act. 226
+(M) "Hazardous air pollutant" means any pollutant listed 227
+under section 112(b) of the federal Clean Air Act. 228
+(N) "Implementation plan" means a program for the 229
+prevention and abatement of air pollution in the state that has 230
+been promulgated or approved by the administrator pursuant to 231
+the federal Clean Air Act. 232
+(O) "Local air pollution control authority" includes all 233
+of the following unless terminated by the political subdivisions 234
+represented thereby: 235
+(1) All of the following agencies representing the 236
+following political subdivisions, as those agencies existed on 237
+July 1, 1993: 238
+(a) The Akron regional air quality management district 239
+representing Medina, Summit, and Portage counties; 240
+(b) The Canton city health department representing Stark 241
+county; 242
+(c) The Hamilton county department of environmental 243
+services, southwest Ohio air quality agency representing Butler, 244
+Warren, Hamilton, and Clermont counties; 245
+(d) The city of Cleveland division of the environment 246
+representing Cuyahoga county; 247
+(e) The regional air pollution control agency representing 248
+
+Sub. H. B. No. 639 Page 10
+As Concurred by the House
+Darke, Preble, Miami, Montgomery, Clark, and Greene counties; 249
+(f) The Lake county general health district representing 250
+Lake and Geauga counties; 251
+(g) The Portsmouth city health department representing 252
+Brown, Adams, Scioto, and Lawrence counties; 253
+(h) The city of Toledo division of pollution control 254
+representing Lucas county and the city of Rossford in Wood 255
+county. 256
+(2) Any successor to an existing local air pollution 257
+control authority listed in division (O)(1) of this section that 258
+results from a change in the political subdivisions comprising 259
+the local air pollution control authority through the withdrawal 260
+of a political subdivision from membership in the local air 261
+pollution control authority or the inclusion of an additional 262
+political subdivision in the membership of the local air 263
+pollution control authority; 264
+(3) Any new local air pollution control authority 265
+established on or after July 1, 1993, by one or more political 266
+subdivisions of this state for the purposes of exercising the 267
+powers reserved to political subdivisions of this state under 268
+division (A) of section 3704.11 of the Revised Code. 269
+(P) "Person" means the federal government or any agency 270
+thereof, the state or any agency thereof, any political 271
+subdivision or any agency thereof, or any public or private 272
+corporation, individual, partnership, or other entity. 273
+(Q) "Research and development sources" means sources whose 274
+activities are conducted for nonprofit scientific or educational 275
+purposes; sources whose activities are conducted to test more 276
+efficient production processes or methods for preventing or 277
+
+Sub. H. B. No. 639 Page 11
+As Concurred by the House
+reducing adverse environmental impacts, provided that the 278
+activities do not include the production of an intermediate or 279
+final product for sale or exchange for commercial profit, except 280
+in a de minimis manner; a research or laboratory source the 281
+primary purpose of which is to conduct research and development 282
+into new processes and products, that is operated under the 283
+close supervision of technically trained personnel, and that is 284
+not engaged in the manufacture of products for sale or exchange 285
+for commercial profit, except in a de minimis manner; the 286
+temporary use of normal production sources in a research and 287
+development mode to test the technical or commercial viability 288
+of alternative raw materials or production processes, provided 289
+that the use does not include the production of an intermediate 290
+or final product for sale or exchange for commercial profit, 291
+except in a de minimis manner; the experimental firing of any 292
+fuel or combination of fuels in a boiler, heater, furnace, or 293
+dryer for the purpose of conducting research and development of 294
+more efficient combustion or more effective prevention or 295
+control of air pollutant emissions, provided that, during those 296
+periods of research and development, the heat generated is not 297
+used for normal production purposes or for producing a product 298
+for sale or exchange for commercial profit, except in a de 299
+minimis manner; and such other similar sources as the director 300
+may prescribe by rule. 301
+(R) "Responsible official" means one of the following, as 302
+applicable: 303
+(1) For a corporation: a president, secretary, treasurer, 304
+or vice-president of the corporation in charge of a principal 305
+business function, any other person who performs similar policy 306
+or decision-making functions for the corporation, or a duly 307
+authorized representative of any such person if the 308
+
+Sub. H. B. No. 639 Page 12
+As Concurred by the House
+representative is responsible for the overall operation of one 309
+or more manufacturing, production, or operating facilities 310
+applying for or subject to a Title V permit and if one of the 311
+following applies: 312
+(a) The facilities employ more than two hundred fifty 313
+individuals or have gross annual sales or expenditures exceeding 314
+twenty-five million dollars, in second quarter 1980 dollars; 315
+(b) The delegation of authority to the representative is 316
+approved in advance by the director. 317
+(2) For a partnership or sole proprietorship: a general 318
+partner or the proprietor, respectively. 319
+(3) For the federal government or any agency thereof, the 320
+state or any agency thereof, a political subdivision or any 321
+agency thereof, or any other public agency, either a principal 322
+executive officer or authorized elected official. For the 323
+purposes of this division, a principal executive officer of a 324
+federal agency includes the chief executive officer having 325
+responsibility for the overall operation of a principal 326
+geographic unit of the agency. 327
+(4) For affected sources, both of the following: 328
+(a) The designated representative insofar as actions, 329
+standards, requirements, or prohibitions under Title IV of the 330
+federal Clean Air Act or regulations adopted under it are 331
+concerned; 332
+(b) The designated representative for any other purposes 333
+under 40 C.F.R. part 70. 334
+(S) "Small business stationary source" means any building, 335
+structure, facility, or installation that emits any federally 336
+
+Sub. H. B. No. 639 Page 13
+As Concurred by the House
+regulated air pollutant and is owned or operated by a person who 337
+employs one hundred or fewer individuals; is a small business 338
+concern as defined in the "Small Business Act," 72 Stat. 384 339
+(1958), 15 U.S.C.A. 632, as amended; is not a major stationary 340
+source as defined in section 302(j) of the federal Clean Air 341
+Act; does not emit fifty tons or more per year of any federally 342
+regulated air pollutant or any hazardous air pollutant; and 343
+emits less than seventy-five tons per year of all federally 344
+regulated air pollutants. 345
+(T) "Title V permit" means an operating permit required to 346
+be issued by the state under section 502 of the federal Clean 347
+Air Act and issued under section 3704.036 of the Revised Code 348
+and rules adopted under it. 349
+(U) For the purposes of the Title V permit program 350
+established under this chapter and rules adopted under it, all 351
+terms defined in 40 C.F.R. part 70 have the same meaning as in 352
+that part. 353
+Sec. 3704.03. The director of environmental protection may 354
+do any of the following: 355
+(A) Develop programs for the prevention, control, and 356
+abatement of air pollution; 357
+(B) Advise, consult, contract, and cooperate with any 358
+governmental or private agency in the furtherance of the 359
+purposes of this chapter; 360
+(C) Encourage, participate in, or conduct studies, 361
+investigations, and research relating to air pollution, collect 362
+and disseminate information, and conduct education and training 363
+programs relating to the causes, prevention, control, and 364
+abatement of air pollution; 365
+
+Sub. H. B. No. 639 Page 14
+As Concurred by the House
+(D) Adopt, modify, and rescind rules prescribing ambient 366
+air quality standards for the state as a whole or for various 367
+areas of the state that are consistent with and no more 368
+stringent than the national ambient air quality standards in 369
+effect under the federal Clean Air Act; 370
+(E) Adopt, modify, suspend, and rescind rules for the 371
+prevention, control, and abatement of air pollution, including 372
+rules prescribing for the state as a whole or for various areas 373
+of the state emission standards for air contaminants, and other 374
+necessary rules for the purpose of achieving and maintaining 375
+compliance with ambient air quality standards in all areas 376
+within the state as expeditiously as practicable, but not later 377
+than any deadlines applicable under the federal Clean Air Act; 378
+rules for the prevention or control of the emission of hazardous 379
+or toxic air contaminants; rules prescribing fugitive dust 380
+limitations and standards that are related, on an areawide 381
+basis, to attainment and maintenance of ambient air quality 382
+standards; rules prescribing shade, density, or opacity 383
+limitations and standards for emissions, provided that with 384
+regard to air contaminant sources for which there are 385
+particulate matter emission standards in addition to a shade, 386
+density, or opacity rule, upon demonstration by such a source of 387
+compliance with those other standards, the shade, density, or 388
+opacity rule shall provide for establishment of a shade, 389
+density, or opacity limitation for that source that does not 390
+require the source to reduce emissions below the level specified 391
+by those other standards; rules for the prevention or control of 392
+odors and air pollution nuisances; rules that prevent 393
+significant deterioration of air quality to the extent required 394
+by the federal Clean Air Act; rules for the protection of 395
+visibility as required by the federal Clean Air Act; and rules 396
+
+Sub. H. B. No. 639 Page 15
+As Concurred by the House
+prescribing open burning limitations and standards. In adopting, 397
+modifying, suspending, or rescinding any such rules, the 398
+director, to the extent consistent with the federal Clean Air 399
+Act, shall hear and give consideration to evidence relating to 400
+all of the following: 401
+(1) Conditions calculated to result from compliance with 402
+the rules, the overall cost within this state of compliance with 403
+the rules, and their relation to benefits to the people of the 404
+state to be derived from that compliance; 405
+(2) The quantity and characteristics of air contaminants, 406
+the frequency and duration of their presence in the ambient air, 407
+and the dispersion and dilution of those contaminants; 408
+(3) Topography, prevailing wind directions and velocities, 409
+physical conditions, and other factors that may or may combine 410
+to affect air pollution. 411
+Consistent with division (K) of section 3704.036 of the 412
+Revised Code, the director shall consider alternative emission 413
+limits proposed by the owner or operator of an air contaminant 414
+source that is subject to an emission limit established in rules 415
+adopted under this division and shall accept those alternative 416
+emission limits that the director determines to be equivalent to 417
+emission limits established in rules adopted under this 418
+division. 419
+(F)(1) Adopt, modify, suspend, and rescind rules 420
+consistent with the purposes of this chapter prohibiting the 421
+location, installation, construction, or modification of any air 422
+contaminant source or any machine, equipment, device, apparatus, 423
+or physical facility intended primarily to prevent or control 424
+the emission of air contaminants unless an installation permit 425
+
+Sub. H. B. No. 639 Page 16
+As Concurred by the House
+therefor has been obtained from the director or the director's 426
+authorized representative. 427
+(2)(a) Applications for installation permits shall be 428
+accompanied by plans, specifications, construction schedules, 429
+and such other pertinent information and data, including data on 430
+ambient air quality impact and a demonstration of best available 431
+technology, as the director may require. Installation permits 432
+shall be issued for a period specified by the director and are 433
+transferable. The director shall specify in each permit the 434
+applicable emission standards and that the permit is conditioned 435
+upon payment of the applicable fees as required by section 436
+3745.11 of the Revised Code and upon the right of the director's 437
+authorized representatives to enter upon the premises of the 438
+person to whom the permit has been issued, at any reasonable 439
+time and subject to safety requirements of the person in control 440
+of the premises, for the purpose of determining compliance with 441
+such standards, this chapter, the rules adopted thereunder, and 442
+the conditions of any permit, variance, or order issued 443
+thereunder. Each proposed new or modified air contaminant source 444
+shall provide such notice of its proposed installation or 445
+modification to other states as is required under the federal 446
+Clean Air Act. Installation permits shall include the 447
+authorization to operate sources installed and operated in 448
+accordance with terms and conditions of the installation permits 449
+for a period not to exceed one year from commencement of 450
+operation, which authorization shall constitute an operating 451
+permit under division (G) of this section and rules adopted 452
+under it. 453
+No installation permit shall be required for activities 454
+that are subject to and in compliance with a plant-wide 455
+applicability limit issued by the director in accordance with 456
+
+Sub. H. B. No. 639 Page 17
+As Concurred by the House
+rules adopted under this section. 457
+No installation permit shall be issued except in 458
+accordance with all requirements of this chapter and rules 459
+adopted thereunder. No application shall be denied or permit 460
+revoked or modified without a written order stating the findings 461
+upon which denial, revocation, or modification is based. A copy 462
+of the order shall be sent to the applicant or permit holder by 463
+certified mail. 464
+(b) An air contaminant source that is the subject of an 465
+installation permit shall be installed or modified in accordance 466
+with the permit not later than eighteen months after the 467
+permit's effective date at which point the permit shall 468
+terminate unless one of the following applies: 469
+(i) The owner or operator has undertaken a continuing 470
+program of installation or modification during the eighteen- 471
+month period. 472
+(ii) The owner or operator has entered into a binding 473
+contractual obligation to undertake and complete within a 474
+reasonable period of time a continuing program of installation 475
+or modification of the air contaminant source during the 476
+eighteen-month period. 477
+(iii) The director has extended the date by which the air 478
+contaminant source that is the subject of the installation 479
+permit must be installed or modified. 480
+(iv) The installation permit is the subject of an appeal 481
+by a party other than the owner or operator of the air 482
+contaminant source that is the subject of the installation 483
+permit, in which case the date of termination of the permit is 484
+not later than eighteen months after the effective date of the 485
+
+Sub. H. B. No. 639 Page 18
+As Concurred by the House
+permit plus the number of days between the date in which the 486
+permit was appealed and the date on which all appeals concerning 487
+the permit have been resolved. 488
+(v) The installation permit has been superseded by a 489
+subsequent installation permit, in which case the original 490
+installation permit terminates on the effective date of the 491
+superseding installation permit. 492
+Division (F)(2)(b) of this section applies to an 493
+installation permit that has not terminated as of October 16, 494
+2009. 495
+The director may adopt rules in accordance with Chapter 496
+119. of the Revised Code for the purpose of establishing 497
+additional requirements that are necessary for the 498
+implementation of division (F)(2)(b) of this section. 499
+(3) Not later than two years after August 3, 2006, the 500
+director shall adopt a rule in accordance with Chapter 119. of 501
+the Revised Code specifying that a permit to install is required 502
+only for new or modified air contaminant sources that emit any 503
+of the following air contaminants: 504
+(a) An air contaminant or precursor of an air contaminant 505
+for which a national ambient air quality standard has been 506
+adopted under the federal Clean Air Act; 507
+(b) An air contaminant for which the air contaminant 508
+source is regulated under the federal Clean Air Act; 509
+(c) An air contaminant that presents, or may present, 510
+through inhalation or other routes of exposure, a threat of 511
+adverse human health effects, including, but not limited to, 512
+substances that are known to be, or may reasonably be 513
+anticipated to be, carcinogenic, mutagenic, teratogenic, or 514
+
+Sub. H. B. No. 639 Page 19
+As Concurred by the House
+neurotoxic, that cause reproductive dysfunction, or that are 515
+acutely or chronically toxic, or a threat of adverse 516
+environmental effects whether through ambient concentrations, 517
+bioaccumulation, deposition, or otherwise, and that is 518
+identified in the rule by chemical name and chemical abstract 519
+service number. 520
+The director may modify the rule adopted under division 521
+(F)(3)(c) of this section for the purpose of adding or deleting 522
+air contaminants. For each air contaminant that is contained in 523
+or deleted from the rule adopted under division (F)(3)(c) of 524
+this section, the director shall include in a notice 525
+accompanying any proposed or final rule an explanation of the 526
+director's determination that the air contaminant meets the 527
+criteria established in that division and should be added to, or 528
+no longer meets the criteria and should be deleted from, the 529
+list of air contaminants. The explanation shall include an 530
+identification of the scientific evidence on which the director 531
+relied in making the determination. Until adoption of the rule 532
+under division (F)(3)(c) of this section, nothing shall affect 533
+the director's authority to issue, deny, modify, or revoke 534
+permits to install under this chapter and rules adopted under 535
+it. 536
+(4)(a) Applications for permits to install new or modified 537
+air contaminant sources shall contain sufficient information 538
+regarding air contaminants for which the director may require a 539
+permit to install to determine conformity with the environmental 540
+protection agency's document entitled "Review of New Sources of 541
+Air Toxics Emissions, Option A," dated May 1986, which the 542
+director shall use to evaluate toxic emissions from new or 543
+modified air contaminant sources. The director shall make copies 544
+of the document available to the public upon request at no cost 545
+
+Sub. H. B. No. 639 Page 20
+As Concurred by the House
+and post the document on the environmental protection agency's 546
+web site. Any inconsistency between the document and division 547
+(F)(4) of this section shall be resolved in favor of division 548
+(F)(4) of this section. 549
+(b) The maximum acceptable ground level concentration of 550
+an air contaminant shall be calculated in accordance with the 551
+document entitled "Review of New Sources of Air Toxics 552
+Emissions, Option A." Modeling shall be conducted to determine 553
+the increase in the ground level concentration of an air 554
+contaminant beyond the facility's boundary caused by the 555
+emissions from a new or modified source that is the subject of 556
+an application for a permit to install. Modeling shall be based 557
+on the maximum hourly rate of emissions from the source using 558
+information including, but not limited to, any emission control 559
+devices or methods, operational restrictions, stack parameters, 560
+and emission dispersion devices or methods that may affect 561
+ground level concentrations, either individually or in 562
+combination. The director shall determine whether the activities 563
+for which a permit to install is sought will cause an increase 564
+in the ground level concentration of one or more relevant air 565
+contaminants beyond the facility's boundary by an amount in 566
+excess of the maximum acceptable ground level concentration. In 567
+making the determination as to whether the maximum acceptable 568
+ground level concentration will be exceeded, the director shall 569
+give consideration to the modeling conducted under division (F) 570
+(4)(b) of this section and other relevant information submitted 571
+by the applicant. 572
+(c) If the modeling conducted under division (F)(4)(b) of 573
+this section with respect to an application for a permit to 574
+install demonstrates that the maximum ground level concentration 575
+from a new or modified source will be greater than or equal to 576
+
+Sub. H. B. No. 639 Page 21
+As Concurred by the House
+eighty per cent, but less than one hundred per cent of the 577
+maximum acceptable ground level concentration for an air 578
+contaminant, the director may establish terms and conditions in 579
+the permit to install for the air contaminant source that will 580
+require the owner or operator of the air contaminant source to 581
+maintain emissions of that air contaminant commensurate with the 582
+modeled level, which shall be expressed as allowable emissions 583
+per day. In order to calculate the allowable emissions per day, 584
+the director shall multiply the hourly emission rate modeled 585
+under division (F)(4)(b) of this section to determine the ground 586
+level concentration by the operating schedule that has been 587
+identified in the permit to install application. Terms and 588
+conditions imposed under division (F)(4)(c) of this section are 589
+not federally enforceable requirements and, if included in a 590
+Title V permit, shall be placed in the portion of the permit 591
+that is only enforceable by the state. 592
+(d) If the modeling conducted under division (F)(4)(b) of 593
+this section with respect to an application for a permit to 594
+install demonstrates that the maximum ground level concentration 595
+from a new or modified source will be less than eighty per cent 596
+of the maximum acceptable ground level concentration, the owner 597
+or operator of the source annually shall report to the director, 598
+on a form prescribed by the director, whether operations of the 599
+source are consistent with the information regarding the 600
+operations that was used to conduct the modeling with regard to 601
+the permit to install application. The annual report to the 602
+director shall be in lieu of an emission limit or other permit 603
+terms and conditions imposed pursuant to division (F)(4) of this 604
+section. The director may consider any significant departure 605
+from the operations of the source described in the permit to 606
+install application that results in greater emissions than the 607
+
+Sub. H. B. No. 639 Page 22
+As Concurred by the House
+emissions rate modeled to determine the ground level 608
+concentration as a modification and require the owner or 609
+operator to submit a permit to install application for the 610
+increased emissions. The requirements established in division 611
+(F)(4)(d) of this section are not federally enforceable 612
+requirements and, if included in a Title V permit, shall be 613
+placed in the portion of the permit that is only enforceable by 614
+the state. 615
+(e) Division (F)(4) of this section and the document 616
+entitled "Review of New Sources of Air Toxics Emissions, Option 617
+A" shall not be included in the state implementation plan under 618
+section 110 of the federal Clean Air Act and do not apply to an 619
+air contaminant source that is subject to a maximum achievable 620
+control technology standard or residual risk standard under 621
+section 112 of the federal Clean Air Act, to a particular air 622
+contaminant identified under 40 C.F.R. 51.166, division (b)(23), 623
+for which the director has determined that the owner or operator 624
+of the source is required to install best available control 625
+technology for that particular air contaminant, or to a 626
+particular air contaminant for which the director has determined 627
+that the source is required to meet the lowest achievable 628
+emission rate, as defined in 40 C.F.R. part 51, Appendix S, for 629
+that particular air contaminant. 630
+(f)(i) Division (F)(4) of this section and the document 631
+entitled "Review of New Sources of Air Toxics Emissions, Option 632
+A" do not apply to parking lots, storage piles, storage tanks, 633
+transfer operations, grain silos, grain dryers, emergency 634
+generators, gasoline dispensing operations, air contaminant 635
+sources that emit air contaminants solely from the combustion of 636
+fossil fuels, or the emission of wood dust, sand, glass dust, 637
+coal dust, silica, and grain dust. 638
+
+Sub. H. B. No. 639 Page 23
+As Concurred by the House
+(ii) Notwithstanding division (F)(4)(f)(i) of this 639
+section, the director may require an individual air contaminant 640
+source that is within one of the source categories identified in 641
+division (F)(4)(f)(i) of this section to submit information in 642
+an application for a permit to install a new or modified source 643
+in order to determine the source's conformity to the document if 644
+the director has information to conclude that the particular new 645
+or modified source will potentially cause an increase in ground 646
+level concentration beyond the facility's boundary that exceeds 647
+the maximum acceptable ground level concentration as set forth 648
+in the document. 649
+(iii) The director may adopt rules in accordance with 650
+Chapter 119. of the Revised Code that are consistent with the 651
+purposes of this chapter and that add to or delete from the 652
+source category exemptions established in division (F)(4)(f)(i) 653
+of this section. 654
+(5) Not later than one year after August 3, 2006, the 655
+director shall adopt rules in accordance with Chapter 119. of 656
+the Revised Code specifying activities that do not, by 657
+themselves, constitute beginning actual construction activities 658
+related to the installation or modification of an air 659
+contaminant source for which a permit to install is required 660
+such as the grading and clearing of land, on-site storage of 661
+portable parts and equipment, and the construction of 662
+foundations or buildings that do not themselves emit air 663
+contaminants. The rules also shall allow specified initial 664
+activities that are part of the installation or modification of 665
+an air contaminant source, such as the installation of 666
+electrical and other utilities for the source, prior to issuance 667
+of a permit to install, provided that the owner or operator of 668
+the source has filed a complete application for a permit to 669
+
+Sub. H. B. No. 639 Page 24
+As Concurred by the House
+install, the director or the director's designee has determined 670
+that the application is complete, and the owner or operator of 671
+the source has notified the director that this activity will be 672
+undertaken prior to the issuance of a permit to install. Any 673
+activity that is undertaken by the source under those rules 674
+shall be at the risk of the owner or operator. The rules shall 675
+not apply to activities that are precluded prior to permit 676
+issuance under section 111, section 112, Part C of Title I, and 677
+Part D of Title I of the federal Clean Air Act. 678
+(G) Adopt, modify, suspend, and rescind rules prohibiting 679
+the operation or other use of any new, modified, or existing air 680
+contaminant source unless an operating permit has been obtained 681
+from the director or the director's authorized representative, 682
+or the air contaminant source is being operated in compliance 683
+with the conditions of a variance issued pursuant to division 684
+(H) of this section. Applications for operating permits shall be 685
+accompanied by such plans, specifications, and other pertinent 686
+information as the director may require. Operating permits may 687
+be issued for a period determined by the director not to exceed 688
+ten years, are renewable, and are transferable. The director 689
+shall specify in each operating permit that the permit is 690
+conditioned upon payment of the applicable fees as required by 691
+section 3745.11 of the Revised Code and upon the right of the 692
+director's authorized representatives to enter upon the premises 693
+of the person to whom the permit has been issued, at any 694
+reasonable time and subject to safety requirements of the person 695
+in control of the premises, for the purpose of determining 696
+compliance with this chapter, the rules adopted thereunder, and 697
+the conditions of any permit, variance, or order issued 698
+thereunder. Operating permits may be denied or revoked for 699
+failure to comply with this chapter or the rules adopted 700
+
+Sub. H. B. No. 639 Page 25
+As Concurred by the House
+thereunder. An operating permit shall be issued only upon a 701
+showing satisfactory to the director or the director's 702
+representative that the air contaminant source is being operated 703
+in compliance with applicable emission standards and other rules 704
+or upon submission of a schedule of compliance satisfactory to 705
+the director for a source that is not in compliance with all 706
+applicable requirements at the time of permit issuance, provided 707
+that the compliance schedule shall be consistent with and at 708
+least as stringent as that contained in any judicial consent 709
+decree or administrative order to which the air contaminant 710
+source is subject. The rules shall provide for the issuance of 711
+conditional operating permits for such reasonable periods as the 712
+director may determine to allow the holder of an installation 713
+permit, who has constructed, installed, located, or modified a 714
+new air contaminant source in accordance with the provisions of 715
+an installation permit, to make adjustments or modifications 716
+necessary to enable the new air contaminant source to comply 717
+with applicable emission standards and other rules. Terms and 718
+conditions of operating permits issued pursuant to this division 719
+shall be federally enforceable for the purpose of establishing 720
+the potential to emit of a stationary source and shall be 721
+expressly designated as federally enforceable. Any such 722
+federally enforceable restrictions on a source's potential to 723
+emit shall include both an annual limit and a short-term limit 724
+of not more than thirty days for each pollutant to be restricted 725
+together with adequate methods for establishing compliance with 726
+the restrictions. In other respects, operating permits issued 727
+pursuant to this division are enforceable as state law only. No 728
+application shall be denied or permit revoked or modified 729
+without a written order stating the findings upon which denial, 730
+revocation, or modification is based. A copy of the order shall 731
+be sent to the applicant or permit holder by certified mail. 732
+
+Sub. H. B. No. 639 Page 26
+As Concurred by the House
+(H) Adopt, modify, and rescind rules governing the 733
+issuance, revocation, modification, or denial of variances that 734
+authorize emissions in excess of the applicable emission 735
+standards. 736
+No variance shall be issued except pursuant to those 737
+rules. The rules shall prescribe conditions and criteria in 738
+furtherance of the purposes of this chapter and consistent with 739
+the federal Clean Air Act governing eligibility for issuance of 740
+variances, which shall include all of the following: 741
+(1) Provisions requiring consistency of emissions 742
+authorized by a variance with timely attainment and maintenance 743
+of ambient air quality standards; 744
+(2) Provisions prescribing the classes and categories of 745
+air contaminants and air contaminant sources for which variances 746
+may be issued; 747
+(3) Provisions defining the circumstances under which an 748
+applicant shall demonstrate that compliance with applicable 749
+emission standards is technically infeasible, economically 750
+unreasonable, or impossible because of conditions beyond the 751
+control of the applicant; 752
+(4) Other provisions prescribed in furtherance of the 753
+goals of this chapter. 754
+The rules shall prohibit the issuance of variances from 755
+any emission limitation that was applicable to a source pursuant 756
+to an installation permit and shall prohibit issuance of 757
+variances that conflict with the federal Clean Air Act. 758
+Applications for variances shall be accompanied by such 759
+information as the director may require. In issuing variances, 760
+the director may order the person to whom a variance is issued 761
+
+Sub. H. B. No. 639 Page 27
+As Concurred by the House
+to furnish plans and specifications and such other information 762
+and data, including interim reports, as the director may require 763
+and to proceed to take such action within such time as the 764
+director may determine to be appropriate and reasonable to 765
+prevent, control, or abate the person's existing emissions of 766
+air contaminants. The director shall specify in each variance 767
+that the variance is conditioned upon payment of the applicable 768
+fees as required by section 3745.11 of the Revised Code and upon 769
+the right of the director's authorized representatives to enter 770
+upon the premises of the person to whom the variance has been 771
+issued, at any reasonable time and subject to safety 772
+requirements of the person in control of the premises, for the 773
+purpose of determining compliance with this chapter, the rules 774
+adopted thereunder, and the conditions of any permit, variance, 775
+or order issued thereunder. 776
+The director may hold a public hearing on an application 777
+for a variance or renewal thereof at a location in the county 778
+where the variance is sought. The director shall give not less 779
+than twenty days' notice of the hearing to the applicant by 780
+certified mail or another type of mail accompanied by a receipt. 781
+The director also shall cause at least one publication of notice 782
+in a newspaper with general circulation in the county where the 783
+variance is sought or may instead provide public notice by 784
+publication on the environmental protection agency's web site. 785
+The director shall keep available for public inspection at the 786
+principal office of the environmental protection agency a 787
+current schedule of pending applications for variances and a 788
+current schedule of pending variance hearings. The director 789
+shall make a complete stenographic record or electronic record 790
+of testimony and other evidence submitted at the hearing. The 791
+director shall make a written determination to issue, renew, or 792
+
+Sub. H. B. No. 639 Page 28
+As Concurred by the House
+deny the variance and shall enter the determination and the 793
+basis therefor into the record of the hearing. The director 794
+shall issue, renew, or deny an application for a variance or 795
+renewal thereof, or issue a proposed action upon the application 796
+pursuant to section 3745.07 of the Revised Code, within six 797
+months of the date upon which the director receives a complete 798
+application with all pertinent information and data required by 799
+the director. 800
+Any variance granted pursuant to rules adopted under this 801
+division shall be for a period specified by the director, not to 802
+exceed three years, and may be renewed from time to time on such 803
+terms and for such periods, not to exceed three years each, as 804
+the director determines to be appropriate. A variance may be 805
+revoked, or renewal denied, for failure to comply with 806
+conditions specified in the variance. No variance shall be 807
+issued, denied, revoked, or modified without a written order 808
+stating the findings upon which the issuance, denial, 809
+revocation, or modification is based. A copy of the order shall 810
+be sent to the applicant or variance holder by certified mail. 811
+(I) Require the owner or operator of an air contaminant 812
+source to install, employ, maintain, and operate such emissions, 813
+ambient air quality, meteorological, or other monitoring devices 814
+or methods as the director shall prescribe; to sample those 815
+emissions at such locations, at such intervals, and in such 816
+manner as the director prescribes; to maintain records and file 817
+periodic reports with the director containing information as to 818
+location, size, and height of emission outlets, rate, duration, 819
+and composition of emissions, and any other pertinent 820
+information the director prescribes; and to provide such written 821
+notice to other states as the director shall prescribe. In 822
+requiring monitoring devices, records, and reports, the 823
+
+Sub. H. B. No. 639 Page 29
+As Concurred by the House
+director, to the extent consistent with the federal Clean Air 824
+Act, shall give consideration to technical feasibility and 825
+economic reasonableness and allow reasonable time for 826
+compliance. For sources where a specific monitoring, record- 827
+keeping, or reporting requirement is specified for a particular 828
+air contaminant from a particular air contaminant source in an 829
+applicable regulation adopted by the United States environmental 830
+protection agency under the federal Clean Air Act or in an 831
+applicable rule adopted by the director, the director shall not 832
+impose an additional requirement in a permit that is a different 833
+monitoring, record-keeping, or reporting requirement other than 834
+the requirement specified in the applicable regulation or rule 835
+for that air contaminant except as otherwise agreed to by the 836
+owner or operator of the air contaminant source and the 837
+director. For sources where no specific monitoring requirement 838
+is specified for a particular air contaminant from a particular 839
+air contaminant source in an applicable regulation adopted by 840
+the United States environmental protection agency under the 841
+federal Clean Air Act or in an applicable rule adopted by the 842
+director, the director shall not impose a monitoring requirement 843
+in a permit that requires community air monitoring, except as 844
+otherwise agreed to by the owner or air operator of the air 845
+contaminant source and the director. If two or more regulations 846
+or rules impose different monitoring, record-keeping, or 847
+reporting requirements for the same air contaminant from the 848
+same air contaminant source, the director may impose permit 849
+terms and conditions that consolidate or streamline the 850
+monitoring, record-keeping, or reporting requirements in a 851
+manner that conforms with each applicable requirement. To the 852
+extent consistent with the federal Clean Air Act and except as 853
+otherwise agreed to by the owner or operator of an air 854
+contaminant source and the director, the director shall not 855
+
+Sub. H. B. No. 639 Page 30
+As Concurred by the House
+require an operating restriction that has the practical effect 856
+of increasing the stringency of an existing applicable emission 857
+limitation or standard. 858
+(J) Establish, operate, and maintain monitoring stations 859
+and other devices designed to measure air pollution and enter 860
+into contracts with any public or private agency for the 861
+establishment, operation, or maintenance of such stations and 862
+devices, except that the director shall not enter into contracts 863
+with any private agency for the establishment, operation, or 864
+maintenance of community air monitoring where the intended use 865
+of the data produced by such monitoring stations and other 866
+devices would violate divisions (B) or (C) of section 3704.09 of 867
+the Revised Code; 868
+(I) Require the owner or operator of an air contaminant 869
+source to install, employ, maintain, and operate such emissions, 870
+ambient air quality, meteorological, or other monitoring devices 871
+or methods as the director shall prescribe; to sample those 872
+emissions at such locations, at such intervals, and in such 873
+manner as the director prescribes; to maintain records and file 874
+periodic reports with the director containing information as to 875
+location, size, and height of emission outlets, rate, duration, 876
+and composition of emissions, and any other pertinent 877
+information the director prescribes; and to provide such written 878
+notice to other states as the director shall prescribe. In 879
+requiring monitoring devices, records, and reports, the 880
+director, to the extent consistent with the federal Clean Air 881
+Act, shall give consideration to technical feasibility and 882
+economic reasonableness and allow reasonable time for 883
+compliance. For sources where a specific monitoring, record- 884
+keeping, or reporting requirement is specified for a particular 885
+air contaminant from a particular air contaminant source in an 886
+
+Sub. H. B. No. 639 Page 31
+As Concurred by the House
+applicable regulation adopted by the United States environmental 887
+protection agency under the federal Clean Air Act or in an 888
+applicable rule adopted by the director, the director shall not 889
+impose an additional requirement in a permit that is a different 890
+monitoring, record-keeping, or reporting requirement other than 891
+the requirement specified in the applicable regulation or rule 892
+for that air contaminant except as otherwise agreed to by the 893
+owner or operator of the air contaminant source and the 894
+director. For sources where no specific monitoring requirement 895
+is specified for a particular air contaminant from a particular 896
+air contaminant source in an applicable regulation adopted by 897
+the United States environmental protection agency under the 898
+federal Clean Air Act or in an applicable rule adopted by the 899
+director, the director shall not impose a monitoring requirement 900
+in a permit that requires community air monitoring, except as 901
+otherwise agreed to by the owner or air operator of the air 902
+contaminant source and the director. If two or more regulations 903
+or rules impose different monitoring, record-keeping, or 904
+reporting requirements for the same air contaminant from the 905
+same air contaminant source, the director may impose permit 906
+terms and conditions that consolidate or streamline the 907
+monitoring, record-keeping, or reporting requirements in a 908
+manner that conforms with each applicable requirement. To the 909
+extent consistent with the federal Clean Air Act and except as 910
+otherwise agreed to by the owner or operator of an air 911
+contaminant source and the director, the director shall not 912
+require an operating restriction that has the practical effect 913
+of increasing the stringency of an existing applicable emission 914
+limitation or standard. 915
+(J) Establish, operate, and maintain monitoring stations 916
+and other devices designed to measure air pollution and enter 917
+
+Sub. H. B. No. 639 Page 32
+As Concurred by the House
+into contracts with any public or private agency for the 918
+establishment, operation, or maintenance of such stations and 919
+devices, except that the director shall not enter into contracts 920
+with any private agency for the establishment, operation, or 921
+maintenance of community air monitoring where the intended use 922
+of the data produced by such monitoring stations and other 923
+devices would violate division (B) or (C) of section 3704.09 of 924
+the Revised Code; 925
+(K) By rule adopt procedures for giving reasonable public 926
+notice and conducting public hearings on any plans for the 927
+prevention, control, and abatement of air pollution that the 928
+director is required to submit to the federal government; 929
+(L) Through any employee, agent, or authorized 930
+representative of the director or the environmental protection 931
+agency, enter upon private or public property, including 932
+improvements thereon, at any reasonable time, to make 933
+inspections, take samples, conduct tests, and examine records or 934
+reports pertaining to any emission of air contaminants and any 935
+monitoring equipment or methods and to determine if there are 936
+any actual or potential emissions from such premises and, if so, 937
+to determine the sources, amounts, contents, and extent of those 938
+emissions, or to ascertain whether there is compliance with this 939
+chapter, any orders issued or rules adopted thereunder, or any 940
+other determination of the director. The director, at reasonable 941
+times, may have access to and copy any such records. If entry or 942
+inspection authorized by this division is refused, hindered, or 943
+thwarted, the director or the director's authorized 944
+representative may by affidavit apply for, and any judge of a 945
+court of record may issue, an appropriate inspection warrant 946
+necessary to achieve the purposes of this chapter within the 947
+court's territorial jurisdiction. 948
+
+Sub. H. B. No. 639 Page 33
+As Concurred by the House
+(M) Accept and administer gifts or grants from the federal 949
+government and from any other source, public or private, for 950
+carrying out any of the functions under this chapter; 951
+(N) Obtain necessary scientific, technical, and laboratory 952
+services; 953
+(O) Establish advisory boards in accordance with section 954
+121.13 of the Revised Code; 955
+(P) Delegate to any city or general health district or 956
+political subdivision of the state any of the director's 957
+enforcement and monitoring powers and duties, other than rule- 958
+making powers, as the director elects to delegate, and in 959
+addition employ, compensate, and prescribe the powers and duties 960
+of such officers, employees, and consultants as are necessary to 961
+enable the director to exercise the authority and perform duties 962
+imposed upon the director by law. Technical and other services 963
+shall be performed, insofar as practical, by personnel of the 964
+environmental protection agency. 965
+(Q) Certify to the government of the United States or any 966
+agency thereof that an industrial air pollution facility is in 967
+conformity with the state program or requirements for control of 968
+air pollution whenever such certificate is required for a 969
+taxpayer pursuant to any federal law or requirements; 970
+(R) Issue, modify, or revoke orders requiring abatement of 971
+or prohibiting emissions that violate applicable emission 972
+standards or other requirements of this chapter and rules 973
+adopted thereunder, or requiring emission control devices or 974
+measures in order to comply with applicable emission standards 975
+or other requirements of this chapter and rules adopted 976
+thereunder. Any such order shall require compliance with 977
+
+Sub. H. B. No. 639 Page 34
+As Concurred by the House
+applicable emission standards by a specified date and shall not 978
+conflict with any requirement of the federal Clean Air Act. In 979
+the making of such orders, the director, to the extent 980
+consistent with the federal Clean Air Act, shall give 981
+consideration to, and base the determination on, evidence 982
+relating to the technical feasibility and economic 983
+reasonableness of compliance with such orders and their relation 984
+to benefits to the people of the state to be derived from such 985
+compliance. If, under the federal Clean Air Act, any such order 986
+shall provide for the posting of a bond or surety to secure 987
+compliance with the order as a condition of issuance of the 988
+order, the order shall so provide, but only to the extent 989
+required by the federal Clean Air Act. 990
+(S) To the extent provided by the federal Clean Air Act, 991
+adopt, modify, and rescind rules providing for the 992
+administrative assessment and collection of monetary penalties, 993
+not in excess of those required pursuant to the federal Clean 994
+Air Act, for failure to comply with any emission limitation or 995
+standard, compliance schedule, or other requirement of any rule, 996
+order, permit, or variance issued or adopted under this chapter 997
+or required under the applicable implementation plan whether or 998
+not the source is subject to a federal or state consent decree. 999
+The director may require the submission of compliance schedules, 1000
+calculations of penalties for noncompliance, and related 1001
+information. Any orders, payments, sanctions, or other 1002
+requirements imposed pursuant to rules adopted under this 1003
+division shall be in addition to any other permits, orders, 1004
+payments, sanctions, or other requirements established under 1005
+this chapter and shall not affect any civil or criminal 1006
+enforcement proceedings brought under any provision of this 1007
+chapter or any other provision of state or local law. This 1008
+
+Sub. H. B. No. 639 Page 35
+As Concurred by the House
+division does not apply to any requirement of this chapter 1009
+regarding the prevention or abatement of odors. 1010
+(T) Require new or modified air contaminant sources to 1011
+install best available technology, but only in accordance with 1012
+this division. With respect to permits issued pursuant to 1013
+division (F) of this section beginning three years after August 1014
+3, 2006, best available technology for air contaminant sources 1015
+and air contaminants emitted by those sources that are subject 1016
+to standards adopted under section 112, Part C of Title I, and 1017
+Part D of Title I of the federal Clean Air Act shall be 1018
+equivalent to and no more stringent than those standards. For an 1019
+air contaminant or precursor of an air contaminant for which a 1020
+national ambient air quality standard has been adopted under the 1021
+federal Clean Air Act, best available technology only shall be 1022
+required to the extent required by rules adopted under Chapter 1023
+119. of the Revised Code for permit to install applications 1024
+filed three or more years after August 3, 2006. 1025
+Best available technology requirements established in 1026
+rules adopted under this division shall be expressed only in one 1027
+of the following ways that is most appropriate for the 1028
+applicable source or source categories: 1029
+(1) Work practices; 1030
+(2) Source design characteristics or design efficiency of 1031
+applicable air contaminant control devices; 1032
+(3) Raw material specifications or throughput limitations 1033
+averaged over a twelve-month rolling period; 1034
+(4) Monthly allowable emissions averaged over a twelve- 1035
+month rolling period. 1036
+Best available technology requirements shall not apply to 1037
+
+Sub. H. B. No. 639 Page 36
+As Concurred by the House
+an air contaminant source that has the potential to emit, taking 1038
+into account air pollution controls installed on the source, 1039
+less than ten tons per year of emissions of an air contaminant 1040
+or precursor of an air contaminant for which a national ambient 1041
+air quality standard has been adopted under the federal Clean 1042
+Air Act. In addition, best available technology requirements 1043
+established in rules adopted under this division shall not apply 1044
+to any existing, new, or modified air contaminant source that is 1045
+subject to a plant-wide applicability limit that has been 1046
+approved by the director. Further, best available technology 1047
+requirements established in rules adopted under this division 1048
+shall not apply to general permits issued prior to January 1, 1049
+2006, under rules adopted under this chapter. 1050
+For permits to install issued three or more years after 1051
+August 3, 2006, any new or modified air contaminant source that 1052
+has the potential to emit, taking into account air pollution 1053
+controls installed on the source, ten or more tons per year of 1054
+volatile organic compounds or nitrogen oxides shall meet, at a 1055
+minimum, the requirements of any applicable reasonably available 1056
+control technology rule in effect as of January 1, 2006, 1057
+regardless of the location of the source. 1058
+(U) Consistent with section 507 of the federal Clean Air 1059
+Act, adopt, modify, suspend, and rescind rules for the 1060
+establishment of a small business stationary source technical 1061
+and environmental compliance assistance program as provided in 1062
+section 3704.18 of the Revised Code; 1063
+(V) Provide for emissions trading, marketable permits, 1064
+auctions of emission rights, and economic incentives that would 1065
+reduce the cost or increase the efficiency of achieving a 1066
+specified level of environmental protection; 1067
+
+Sub. H. B. No. 639 Page 37
+As Concurred by the House
+(W) Provide for the construction of an air contaminant 1068
+source prior to obtaining a permit to install pursuant to 1069
+division (F) of this section if the applicant demonstrates that 1070
+the source will be installed to comply with all applicable 1071
+emission limits and will not adversely affect public health or 1072
+safety or the environment and if the director determines that 1073
+such an action will avoid an unreasonable hardship on the owner 1074
+or operator of the source. Any such determination shall be 1075
+consistent with the federal Clean Air Act. 1076
+(X) Exercise all incidental powers, including adoption of 1077
+rules, required to carry out this chapter. 1078
+The environmental protection agency shall develop a plan 1079
+to control air pollution resulting from state-operated 1080
+facilities and property. 1081
+Sec. 3704.031. (A) Except as provided in division (B) of 1082
+this section, prior to issuance or renewal of a permit or a 1083
+variance under division (F), (G), or (H) of section 3704.03 of 1084
+the Revised Code, the director of environmental protection may 1085
+require the applicant to install such equipment and conduct such 1086
+tests and analyses as the director finds reasonable and 1087
+necessary to determine adequately the amount and content of any 1088
+emissions from such sources, the ambient air quality at the 1089
+proposed site and in areas that may be affected by emissions 1090
+from such sources, and any violation or potential violation of 1091
+Chapter 3704. of the Revised Code, or the regulations or orders 1092
+promulgated thereunder. 1093
+(B) Prior to the issuance or renewal of a permit or a 1094
+variance under division (F), (G), or (H) of section 3704.03 of 1095
+the Revised Code, the director shall not require an applicant to 1096
+conduct community air monitoring. 1097
+
+Sub. H. B. No. 639 Page 38
+As Concurred by the House
+(B) Prior to the issuance or renewal of a permit or a 1098
+variance under division (F), (G), or (H) of section 3704.03 of 1099
+the Revised Code, the director shall not require an applicant to 1100
+conduct community air monitoring. 1101
+Sec. 3704.0310. (A) As used in this section: 1102
+(1) "Air nuisance rule" means a rule adopted by the 1103
+director of environmental protection that declares any of the 1104
+following to be a public nuisance: 1105
+(a) The emission or escape into the open air from any 1106
+source or sources whatsoever, of smoke, ashes, dust, dirt, 1107
+grime, acids, fumes, gases, vapors, or any other substances or 1108
+combinations of substances, in such manner or in such amounts as 1109
+to endanger the health, safety, or welfare of the public, or 1110
+cause unreasonable injury or damage to property; 1111
+(b) The emission or escape into the open air from any 1112
+source or sources of odors whatsoever that is subject to 1113
+regulation under Chapter 3704. of the Revised Code and is 1114
+operated in such a manner to emit such amounts of odor as to 1115
+endanger the health, safety, or welfare of the public, or cause 1116
+unreasonable injury or damage to property; 1117
+(c) Activities that are substantially similar to those 1118
+described in divisions (A)(1)(a) and (b) of this section. 1119
+(2) "State implementation plan" means the state 1120
+implementation plan regarding national ambient air quality 1121
+standards required to be submitted under section 110 of the 1122
+"Clean Air Act," 42 U.S.C. 7410. 1123
+(B) If the state implementation plan includes an air 1124
+nuisance rule, the director of environmental protection shall 1125
+remove the air nuisance rule from the plan and take such steps 1126
+
+Sub. H. B. No. 639 Page 39
+As Concurred by the House
+as are necessary to do so. 1127
+On and after the effective date of this section, the 1128
+director shall not include an air nuisance rule in the state 1129
+implementation plan or rely upon an air nuisance rule to 1130
+implement or enforce ambient air quality standards adopted 1131
+pursuant to the federal Clean Air Act. 1132
+(A) As used in this section: 1133
+(1) "Air nuisance rule" means a rule adopted by the 1134
+director of environmental protection that declares any of the 1135
+following to be a public nuisance: 1136
+(a) The emission or escape into the open air from any 1137
+source or sources whatsoever, of smoke, ashes, dust, dirt, 1138
+grime, acids, fumes, gases, vapors, or any other substances or 1139
+combinations of substances, in such manner or in such amounts as 1140
+to endanger the health, safety, or welfare of the public, or 1141
+cause unreasonable injury or damage to property; 1142
+(b) The emission or escape into the open air from any 1143
+source or sources of odors whatsoever that is subject to 1144
+regulation under Chapter 3704. of the Revised Code and is 1145
+operated in such a manner to emit such amounts of odor as to 1146
+endanger the health, safety, or welfare of the public, or cause 1147
+unreasonable injury or damage to property; 1148
+(c) Activities that are substantially similar to those 1149
+described in divisions (A)(1)(a) and (b) of this section. 1150
+(2) "State implementation plan" means the state 1151
+implementation plan regarding national ambient air quality 1152
+standards required to be submitted under section 110 of the 1153
+"Clean Air Act," 42 U.S.C. 7410. 1154
+
+Sub. H. B. No. 639 Page 40
+As Concurred by the House
+(B) If the state implementation plan includes an air 1155
+nuisance rule, the director of environmental protection shall 1156
+remove the air nuisance rule from the plan and take such steps 1157
+as are necessary to do so, including supporting any federal rule 1158
+that proposes the removal of or removes the air nuisance rule 1159
+from the plan. 1160
+On and after the effective date of this section, the 1161
+director shall not include an air nuisance rule in the state 1162
+implementation plan or rely upon an air nuisance rule to 1163
+implement or enforce ambient air quality standards adopted 1164
+pursuant to the federal Clean Air Act. 1165
+Sec. 3704.09. (A) Determinations made by the director of 1166
+environmental protection or other persons acting under sections 1167
+3704.03 and 3704.04 of the Revised Code shall not be used as 1168
+evidence in civil actions nor create any presumption of law or 1169
+finding of fact which shall inure to or be for the benefit of 1170
+any person other than the state, and sections 3704.01 to 3704.07 1171
+of the Revised Code do not create, enlarge, or abrogate existing 1172
+private rights. Nothing in Chapter 3704. of the Revised Code 1173
+shall be construed to abridge, limit, or otherwise impair the 1174
+right of any person to damages or other relief on account of 1175
+injury to persons or property and to maintain any action or 1176
+other appropriate proceedings therefor. 1177
+(B) Data produced from community air monitoring shall not 1178
+be used as evidence to support either of the following: 1179
+(1) A fine, penalty, or notice of violation against any 1180
+person for violations of or noncompliance with the federal Clean 1181
+Air Act, this chapter, the rules adopted thereunder, or any 1182
+other applicable law, rule, or regulation for which the state 1183
+has primary enforcement authority; 1184
+
+Sub. H. B. No. 639 Page 41
+As Concurred by the House
+(2) An administrative, regulatory, or judicial enforcement 1185
+action, lawsuit, or proceeding for violations of or 1186
+noncompliance with the federal Clean Air Act, this chapter, the 1187
+rules adopted thereunder, or any other applicable law, rule, or 1188
+regulation for which the state has primary enforcement 1189
+authority. 1190
+(C) Data produced from community air monitoring shall not 1191
+be considered or relied upon by the environmental protection 1192
+agency or a local air pollution control authority in any 1193
+rulemaking action or in any action relating to the issuance of 1194
+an installation permit or operating permit unless such 1195
+consideration or reliance is requested by the owner or operator 1196
+of the air contaminant source requesting the permit. 1197
+(B) Data produced from community air monitoring shall not 1198
+be used as evidence to support either of the following: 1199
+(1) A fine, penalty, or notice of violation against any 1200
+person for violations of or noncompliance with the federal Clean 1201
+Air Act, this chapter, the rules adopted thereunder, or any 1202
+other applicable law, rule, or regulation for which the state 1203
+has primary enforcement authority; 1204
+(2) An administrative, regulatory, or judicial enforcement 1205
+action, lawsuit, or proceeding for violations of or 1206
+noncompliance with the federal Clean Air Act, this chapter, the 1207
+rules adopted thereunder, or any other applicable law, rule, or 1208
+regulation for which the state has primary enforcement 1209
+authority. 1210
+(C) Data produced from community air monitoring shall not 1211
+be considered or relied upon by the environmental protection 1212
+agency or a local air pollution control authority in any 1213
+
+Sub. H. B. No. 639 Page 42
+As Concurred by the House
+rulemaking action or in any action relating to the issuance of 1214
+an installation permit or operating permit unless such 1215
+consideration or reliance is requested by the owner or operator 1216
+of the air contaminant source requesting the permit. 1217
+Sec. 3767.52. (A) As used in this section : 1218
+(1) "Area of the racing facility and racetrack" means an 1219
+area that is located within a five-mile radius of the perimeter 1220
+of the property or contiguous group of properties where a racing 1221
+facility and racetrack is located. 1222
+(2) "Building" has the same meaning as in section 3781.06 1223
+of the Revised Code. 1224
+(3) "Ordinary and anticipated activities" include noise, 1225
+dust, traffic, lighting, and any other activities typically 1226
+associated with the lawful operation of a racing facility and 1227
+racetrack. 1228
+(4) "Racing facility and racetrack" means a designated 1229
+area or facility where competitive vehicle and motorsport races 1230
+are conducted, including the track, spectator areas, garages, 1231
+and any associated grounds, buildings, or appurtenances used to 1232
+operate the races. 1233
+(B) In a civil action for nuisances involving a racing 1234
+facility and racetrack arising on or after the effective date of 1235
+this section that is brought by a person who owns real property 1236
+within the area of the racing facility and racetrack, it is a 1237
+complete defense if all of the following are met: 1238
+(1) The person either purchased the real property or 1239
+constructed a building on the real property after the date that 1240
+the racing facility and racetrack completed construction. 1241
+
+Sub. H. B. No. 639 Page 43
+As Concurred by the House
+(2) The racing facility and racetrack is lawfully 1242
+operating. 1243
+(3) The nuisance claim is based on ordinary and 1244
+anticipated activities of the racing facility and racetrack. 1245
+(C)(1) The complete defense under this section applies 1246
+regardless of any lawful changes to the configuration or 1247
+technology of the racing facility and racetrack or the type of 1248
+racing conducted at the racing facility and racetrack. 1249
+(2) The complete defense under this section applies 1250
+regardless of any lawful decrease in the size or scope of the 1251
+racing facility and racetrack. 1252
+(3) The complete defense under this section applies 1253
+regardless of a lawful increase in the size or scope of the 1254
+racing facility and racetrack only if the increase is reasonable 1255
+considering the nature of the area of the racing facility and 1256
+racetrack and the standards of the industry in which the racing 1257
+facility and racetrack operates. 1258
+(D) This section shall not be construed to exempt a racing 1259
+facility and racetrack from compliance with state or federal 1260
+environmental laws or health and safety regulations or from a 1261
+claim based on physical damage or personal injury. 1262
+(E) No county or township may adopt or enforce a 1263
+resolution that conflicts with this section. 1264
+Section 2. That existing sections 3704.01, 3704.03, 1265
+3704.031, 3704.0310, and 3704.09 of the Revised Code are hereby 1266
+repealed. 1267
